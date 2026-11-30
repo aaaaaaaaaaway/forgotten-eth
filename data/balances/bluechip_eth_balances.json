@@ -1,9 +1,9 @@
 {
   "contract": "0xabefec93451a2cd5d864ff7b0b1604dfc60e9688",
   "balance_source": "eth",
-  "contract_eth_balance": 52.056396,
-  "total_eth_in_balances": 34.363097,
-  "addresses_with_balance": 656,
+  "contract_eth_balance": 52.056249,
+  "total_eth_in_balances": 34.362934,
+  "addresses_with_balance": 653,
   "coverage_pct": 66.01,
   "scan_date": "2026-09-20 01:43:39 UTC",
   "description": "ETH balances in defunct BlueChip contract",
@@ -29,13 +29,13 @@
       "total_eth": 1.921519
     },
     "<0.01 ETH": {
-      "count": 578,
-      "total_eth": 0.630283
+      "count": 575,
+      "total_eth": 0.63012
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 720,
-  "last_event_refresh": "2026-11-04 15:23:21 UTC",
+  "last_event_refresh": "2026-11-27 20:23:05 UTC",
   "balances": [
     {
       "rank": 1,
@@ -3015,8 +3015,9 @@
     {
       "rank": 496,
       "address": "0xc3dbe72f8f368239a169d5d3df2c6ae7e13eb755",
-      "balance_wei": "62354660629638",
-      "balance_eth": 0.000062354660629638
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 497,
@@ -3063,8 +3064,9 @@
     {
       "rank": 504,
       "address": "0xbd985bf557503e55c06ac99dc2d918036a81f692",
-      "balance_wei": "52618961018260",
-      "balance_eth": 0.00005261896101826
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 505,
@@ -3081,8 +3083,9 @@
     {
       "rank": 507,
       "address": "0xefdaac2c99ac722515f069763d74ec84dbf294e5",
-      "balance_wei": "47828235568715",
-      "balance_eth": 0.000047828235568715
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 508,

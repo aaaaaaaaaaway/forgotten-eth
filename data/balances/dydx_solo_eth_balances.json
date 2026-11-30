@@ -2,9 +2,9 @@
   "contract": "0x1E0447b19BB6EcFdAe1e4AE1694b0C3659614e4e",
   "balance_source": "token",
   "contract_eth_balance": 1692.68707138,
-  "total_eth_in_balances": 1602.942362,
-  "addresses_with_balance": 16204,
-  "coverage_pct": 94.7,
+  "total_eth_in_balances": 1601.278797,
+  "addresses_with_balance": 16188,
+  "coverage_pct": 94.6,
   "scan_date": "2026-08-06 11:26:53 UTC",
   "description": "dYdX's original Solo Margin lending and margin-trading contract. The v1/v2 web app was retired when dYdX moved to StarkEx and then to its own chain, but Solo itself was never wound down: it still holds the WETH, USDC and DAI its suppliers deposited, and every balance remains withdrawable by its owner. Positions are held in numbered sub-accounts rather than against a plain address, so a single wallet may have several separate balances to claim.",
   "meta": {
@@ -5712,8 +5712,8 @@
     },
     {
       "address": "0xd55d6cb27a0be2aa7bde1c62b942f12015f44032",
-      "balance_eth": 1.0008441423653347,
-      "balance_wei": "1000844142365334749",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -5722,7 +5722,8 @@
           "amount": 1.0008441423653347,
           "amount_raw": "1000844142365334749"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x902176fb7364a74fef1973e902e4f003697c4d8a",
@@ -11712,8 +11713,8 @@
     },
     {
       "address": "0x279989eeebb466cfb036954559a27fd3b82a96ad",
-      "balance_eth": 0.3695427804577658,
-      "balance_wei": "369542780457765741",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "24024464189162874487157229878198977507332492142457095088146005265234883966698",
@@ -11729,7 +11730,8 @@
           "amount": 7.32583921e-10,
           "amount_raw": "732583921"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x61571ddc731f7381114718df354bd5d525044bbe",
@@ -31504,8 +31506,8 @@
     },
     {
       "address": "0x73e98d816da09e3bdf9479162c61947284b53eb3",
-      "balance_eth": 0.10002063687744726,
-      "balance_wei": "100020636877447270",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -31514,7 +31516,8 @@
           "amount": 0.10002063687744726,
           "amount_raw": "100020636877447270"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xb43b8b43de2e59a2b44caa2910e31a4e835d4068",
@@ -33640,8 +33643,8 @@
     },
     {
       "address": "0x6f41a7e236e5efad9d1ce792ec79d7c352c94e9b",
-      "balance_eth": 0.08924051842234264,
-      "balance_wei": "89240518422342633",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -33650,7 +33653,8 @@
           "amount": 0.08924051842234264,
           "amount_raw": "89240518422342633"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xb80643b7c92d8cd22c95040f7c1692c019654adf",
@@ -52357,8 +52361,8 @@
     },
     {
       "address": "0x4b519171da9cb818b8b55ed79dc905720f02d020",
-      "balance_eth": 0.04000930337634486,
-      "balance_wei": "40009303376344860",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -52374,7 +52378,8 @@
           "amount": 0.000140254398791425,
           "amount_raw": "140254398791425"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x2efaa5b5179da4a377eb9a5ab821f8797d2a846b",
@@ -58561,8 +58566,8 @@
     },
     {
       "address": "0xdc08e9b7cdf158944a4f640d0f0b7dc3943d9ed5",
-      "balance_eth": 0.03000682925976663,
-      "balance_wei": "30006829259766634",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -58571,7 +58576,8 @@
           "amount": 0.030006829259766634,
           "amount_raw": "30006829259766634"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x744280bd523229b7bb0d4af66749e74eae300934",
@@ -77477,8 +77483,8 @@
     },
     {
       "address": "0x1dd59350ed9b8202555b5e15933abf747443db9e",
-      "balance_eth": 0.01800421613082771,
-      "balance_wei": "18004216130827710",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -77494,7 +77500,8 @@
           "amount": 785.636204,
           "amount_raw": "785636204"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xcb6627d5be49e34ffe325ae6d251d1c127c041aa",
@@ -103945,8 +103952,8 @@
     },
     {
       "address": "0xea07d4d7dabd7446a94af550f25bdb46af19ef43",
-      "balance_eth": 0.009358130478999596,
-      "balance_wei": "9358130478999595",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -103969,7 +103976,8 @@
           "amount": 0.017655079364914898,
           "amount_raw": "17655079364914897"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x4fb9b6b2722887cdba2ea7779f39128d27a2acb2",
@@ -115181,8 +115189,8 @@
     },
     {
       "address": "0x9978bd2d11d0b53908b4a70e8cd32cc6cc451197",
-      "balance_eth": 0.005027758245565799,
-      "balance_wei": "5027758245565799",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -115191,7 +115199,8 @@
           "amount": 0.005027758245565799,
           "amount_raw": "5027758245565799"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xab1e8b2032d6d240df9bedb471f2fbd7ac314fca",
@@ -146853,8 +146862,8 @@
     },
     {
       "address": "0xde2ed75a3eff615d1057cec7d77122ebd1aaa8b4",
-      "balance_eth": 0.000822419026236311,
-      "balance_wei": "822419026236311",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -146870,7 +146879,8 @@
           "amount": 0.01825679138386669,
           "amount_raw": "18256791383866691"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x631f29bfe141c6094e2f4b065820a26263b53c11",
@@ -152153,8 +152163,8 @@
     },
     {
       "address": "0x0c0a51d9ce6ed561264278d8e3f288cde037b73d",
-      "balance_eth": 0.000301263932765388,
-      "balance_wei": "301263932765388",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -152163,7 +152173,8 @@
           "amount": 0.000301263932765388,
           "amount_raw": "301263932765388"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xeaab09090477a3ba997a803e1cd7c9e449cfb08b",
@@ -154911,8 +154922,8 @@
     },
     {
       "address": "0xa1cb381905464e207e05f39121ae1b2057bad727",
-      "balance_eth": 0.000186055806342004,
-      "balance_wei": "186055806342004",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -154921,7 +154932,8 @@
           "amount": 0.000186055806342004,
           "amount_raw": "186055806342004"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x50a51feff953ed5a6597dfba81809cb9d04a826a",
@@ -167561,8 +167573,8 @@
     },
     {
       "address": "0x84d13b2f2617fbd1ec2bd51aec0dea4eaa5335d4",
-      "balance_eth": 0.000100021350059195,
-      "balance_wei": "100021350059195",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -167571,7 +167583,8 @@
           "amount": 0.000100021350059195,
           "amount_raw": "100021350059195"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x71f8b22f3c71a9b326964c2c164f3e5cd870d9a2",
@@ -167589,8 +167602,8 @@
     },
     {
       "address": "0x765afd55d22f04c5192ad4d378e7cd770c7b9370",
-      "balance_eth": 0.000100020971309159,
-      "balance_wei": "100020971309159",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -167599,7 +167612,8 @@
           "amount": 0.000100020971309159,
           "amount_raw": "100020971309159"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xc6db91222dcba45d332dede1170a07d9ec214003",
@@ -187682,8 +187696,8 @@
     },
     {
       "address": "0x739d1af9f8971d75ae76e539b090a51209273bf5",
-      "balance_eth": 9.59341494827e-7,
-      "balance_wei": "959341494827",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -187699,7 +187713,8 @@
           "amount": 3.431662,
           "amount_raw": "3431662"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x4092e676f7c00ffae06cd838748c7941e4be72f4",
@@ -250060,8 +250075,8 @@
     },
     {
       "address": "0x1430a9ca5612d0d41ede466f3b3b440dbfc4ffe1",
-      "balance_eth": 6.7108878e-11,
-      "balance_wei": "67108878",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -250077,7 +250092,8 @@
           "amount": 0.004646519778849172,
           "amount_raw": "4646519778849172"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xbb986c090e09a3e8cd7f3afcd0c27b24152ec8a5",
@@ -260565,7 +260581,8 @@
           "amount": 525.219256,
           "amount_raw": "525219256"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x11a6df669582b9f085e38f2e947e82cb1f2ea9df",
@@ -261629,7 +261646,8 @@
           "amount": 0.223188,
           "amount_raw": "223188"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x14810ffb5432413bec98d4cdc62d5f9bfc71c3b2",
@@ -297062,7 +297080,8 @@
           "amount": 0.09888899024136677,
           "amount_raw": "98888990241366774"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x741c99e11fcb22a132b593b1e655fc60c302cc98",
@@ -301655,7 +301674,8 @@
           "amount": 0.4184666659758786,
           "amount_raw": "418466665975878596"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x81b72371db9d900cb371bf5a6766c1835e1bf894",
@@ -343040,7 +343060,8 @@
           "amount": 197.45496,
           "amount_raw": "197454960"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xebc33273eb595128dd1e9fd89c6245e5f402f385",
@@ -352450,7 +352471,8 @@
           "amount": 0.24919246302647502,
           "amount_raw": "249192463026475019"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x04ae9f4bf86b8cbfc0b7b0197a01a7e8a913af65",
@@ -357233,7 +357255,8 @@
           "amount": 0.24722326517340476,
           "amount_raw": "247223265173404762"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x1134d51c87d1fb3648e526495551602177e9b592",
@@ -358976,7 +358999,8 @@
           "amount": 334.1926759030105,
           "amount_raw": "334192675903010550180"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x16be24199085f85345ecc96fdd62d5140aac50de",
@@ -385051,7 +385075,8 @@
           "amount": 0.1529603723655181,
           "amount_raw": "152960372365518103"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x5a0090de44408fb529aaeaec6567c681fd8eaa10",
@@ -385205,7 +385230,8 @@
           "amount": 579.3026747094801,
           "amount_raw": "579302674709480100657"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x5a7d5649c076f37788a66aaacce1e518b93321a9",
@@ -393928,7 +393954,8 @@
           "amount": 1.448824150521885,
           "amount_raw": "1448824150521884986"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x713457f9a19f9f7a89291fc2d1365501904ea00e",
@@ -398767,7 +398794,8 @@
           "amount": 0.17943290563704914,
           "amount_raw": "179432905637049144"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x7e7cd3fe7d0b7c507e1cc86e1f65a42515fa3312",
@@ -401148,7 +401176,8 @@
           "amount": 21.95040925153198,
           "amount_raw": "21950409251531981207"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x846cfd59e5833ac421dc4b5233abd72fd5afc1a3",
@@ -405929,7 +405958,8 @@
           "amount": 21.24302913962167,
           "amount_raw": "21243029139621669680"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x91a127fa8e3cd51be7a9526f142c29167a79e39e",
@@ -406769,7 +406799,8 @@
           "amount": 5.2697216745997535,
           "amount_raw": "5269721674599753247"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x939efdc76e1f1891ad6d6f908cf28569e62d82b8",
@@ -416298,7 +416329,8 @@
           "amount": 0.33020462637084047,
           "amount_raw": "330204626370840478"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xae0a5b27b82f7239364e05a3373162fb30910afa",
@@ -419140,7 +419172,8 @@
           "amount": 10.163618469044955,
           "amount_raw": "10163618469044956061"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xb5823c3b01b3cab24206c6eb0ae1bae3ff33ca79",
@@ -420547,7 +420580,8 @@
           "amount": 21.24289384639496,
           "amount_raw": "21242893846394958783"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xb9414acd587bb8c5a4f299026f967d78a32f47d2",
@@ -424987,7 +425021,8 @@
           "amount": 20.419416419845028,
           "amount_raw": "20419416419845027665"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xc3d226d9771c05807c9759c80fb907e70ca39327",
@@ -429703,7 +429738,8 @@
           "amount": 27.757194717975594,
           "amount_raw": "27757194717975593683"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xd0272ac47977143bdfcd4235681f2d5ba774e03a",
@@ -432181,7 +432217,8 @@
           "amount": 21.242873300241037,
           "amount_raw": "21242873300241036527"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xd6aed166d414fcae6ed8d31b558025f8a191b099",
@@ -438209,7 +438246,8 @@
           "amount": 21.245045174932695,
           "amount_raw": "21245045174932694502"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xe5f9100d628e1e108db3dfefb080396d6ab13c7d",
@@ -438622,7 +438660,8 @@
           "amount": 0.18654692013237428,
           "amount_raw": "186546920132374272"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xe716bf1b465ac9a21d8d478c80e777309ca746ea",
@@ -441382,7 +441421,8 @@
           "amount": 106.96730123005479,
           "amount_raw": "106967301230054784937"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xee5308d0b36693da7cc515499fb72566052d75ef",
@@ -448507,5 +448547,5 @@
       ]
     }
   ],
-  "last_event_refresh": "2026-11-12 19:23:06 UTC"
+  "last_event_refresh": "2026-11-30 12:23:07 UTC"
 }

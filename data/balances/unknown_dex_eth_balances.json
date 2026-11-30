@@ -1,9 +1,9 @@
 {
   "contract": "0x4d55f76ce2dbbae7b48661bef9bd144ce0c9091b",
   "balance_source": "eth",
-  "contract_eth_balance": 2479.081515,
-  "total_eth_in_balances": 2478.949395,
-  "addresses_with_balance": 2592,
+  "contract_eth_balance": 2479.05789,
+  "total_eth_in_balances": 2478.925769,
+  "addresses_with_balance": 2589,
   "coverage_pct": 99.99,
   "scan_date": "2026-08-23 01:43:05 UTC",
   "description": "ETH balances in defunct EnclavesDEX contract",
@@ -25,12 +25,12 @@
       "total_eth": 97.72301
     },
     "0.01-0.1 ETH": {
-      "count": 180,
-      "total_eth": 7.45642
+      "count": 179,
+      "total_eth": 7.432982
     },
     "<0.01 ETH": {
-      "count": 1996,
-      "total_eth": 0.255702
+      "count": 1994,
+      "total_eth": 0.255515
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
@@ -3184,8 +3184,9 @@
     {
       "rank": 525,
       "address": "0x8528a11a119011ab3b4f8cb5bdd98cff8fc9afc2",
-      "balance_wei": "23438407487071365",
-      "balance_eth": 0.023438407487071364
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 526,
@@ -4121,8 +4122,9 @@
     {
       "rank": 681,
       "address": "0xbc952e978e9fe6bd5a00920909f9d2b1f1741bb8",
-      "balance_wei": "99989038413106",
-      "balance_eth": 0.000099989038413106
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 682,
@@ -4139,8 +4141,9 @@
     {
       "rank": 684,
       "address": "0x1162c82aaa727814d78833565f5eebeb69335ef2",
-      "balance_wei": "87229285554314",
-      "balance_eth": 0.000087229285554314
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 685,
@@ -15603,5 +15606,5 @@
       "balance_eth": 1e-16
     }
   ],
-  "last_event_refresh": "2026-10-03 15:23:09 UTC"
+  "last_event_refresh": "2026-11-22 21:23:05 UTC"
 }

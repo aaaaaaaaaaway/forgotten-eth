@@ -1,10 +1,10 @@
 {
   "contract": "0xdb4837c9d84315abcde80a865f15178f86db3966",
   "balance_source": "eth",
-  "contract_eth_balance": 2.67947408,
-  "total_eth_in_balances": 1.44249066,
-  "addresses_with_balance": 143,
-  "coverage_pct": 53.83,
+  "contract_eth_balance": 2.678353,
+  "total_eth_in_balances": 1.436138,
+  "addresses_with_balance": 142,
+  "coverage_pct": 53.62,
   "scan_date": "2026-03-18 14:33:16 UTC",
   "description": "ETH balances in defunct LOCKEDiN contract",
   "distribution": {
@@ -29,13 +29,13 @@
       "total_eth": 0.273064
     },
     "<0.01 ETH": {
-      "count": 133,
-      "total_eth": 0.093384
+      "count": 131,
+      "total_eth": 0.087528
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 159,
-  "last_event_refresh": "2026-10-30T11:24:32Z",
+  "last_event_refresh": "2026-11-21 07:23:05 UTC",
   "balances": [
     {
       "rank": 1,
@@ -319,8 +319,9 @@
     {
       "rank": 47,
       "address": "0xebb8757abc85f4842781ccf9c76b8d85955681e1",
-      "balance_wei": "609309329582715",
-      "balance_eth": 0.000609309329582715
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 48,

@@ -4,23 +4,35 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct Ethmall contract",
   "scan_date": "2026-03-17 21:58:37 UTC",
-  "contract_eth_balance": "1.035120273694549144",
+  "contract_eth_balance": 1.035041,
   "total_addresses_scanned": 70,
-  "addresses_with_balance": 23,
-  "total_eth_in_balances": 1.0285512027233317,
+  "addresses_with_balance": 22,
+  "total_eth_in_balances": 1.028472,
   "coverage_pct": 99.37,
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "1-10 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "0.1-1 ETH": {
       "count": 4,
-      "total_eth": 0.9359154160155612
+      "total_eth": 0.935916
     },
     "0.01-0.1 ETH": {
       "count": 2,
       "total_eth": 0.09
     },
     "<0.01 ETH": {
-      "count": 17,
-      "total_eth": 0.0026357867077705733
+      "count": 16,
+      "total_eth": 0.002556
     }
   },
   "balances": [
@@ -99,8 +111,9 @@
     {
       "rank": 13,
       "address": "0xC2d37eb832d8B74aFd6dbA1e4FeAC544ae78a27b",
-      "balance_wei": "79603228000000",
-      "balance_eth": "0.000079603228000000"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 14,
@@ -162,5 +175,6 @@
       "balance_wei": "400000",
       "balance_eth": "0.000000000000400000"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-11-24 13:23:06 UTC"
 }

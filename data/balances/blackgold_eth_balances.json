@@ -1,10 +1,10 @@
 {
   "contract": "0xf72b0b36723f60402cccad7f4358acf2ad474c17",
   "balance_source": "eth",
-  "contract_eth_balance": 6.01444208,
-  "total_eth_in_balances": 8.24639763,
-  "addresses_with_balance": 506,
-  "coverage_pct": 137.11,
+  "contract_eth_balance": 6.014339,
+  "total_eth_in_balances": 8.239272,
+  "addresses_with_balance": 505,
+  "coverage_pct": 136.99,
   "scan_date": "2026-08-30 01:43:42 UTC",
   "description": "ETH balances in defunct BlackGoldEthereum contract",
   "distribution": {
@@ -29,13 +29,13 @@
       "total_eth": 2.150507
     },
     "<0.01 ETH": {
-      "count": 430,
-      "total_eth": 0.287036
+      "count": 429,
+      "total_eth": 0.286933
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 539,
-  "last_event_refresh": "2026-09-22 16:31:27 UTC",
+  "last_event_refresh": "2026-11-18 15:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -1794,8 +1794,9 @@
     {
       "rank": 293,
       "address": "0x708213e54975e7aab8ea59829e5f0b7cf26fa8e1",
-      "balance_wei": "103065232688807",
-      "balance_eth": 0.000103065232688807
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 294,

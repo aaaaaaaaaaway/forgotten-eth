@@ -1,9 +1,9 @@
 {
   "contract": "0xe65f525ec48c7e95654b9824ecc358454ea9185e",
   "balance_source": "eth",
-  "contract_eth_balance": 92.728958,
-  "total_eth_in_balances": 27.159658,
-  "addresses_with_balance": 465,
+  "contract_eth_balance": 92.728909,
+  "total_eth_in_balances": 27.15961,
+  "addresses_with_balance": 464,
   "coverage_pct": 29.29,
   "scan_date": "2026-09-06 01:43:43 UTC",
   "description": "ETH balances in defunct AceDapp contract",
@@ -29,8 +29,8 @@
       "total_eth": 1.719313
     },
     "<0.01 ETH": {
-      "count": 375,
-      "total_eth": 0.503262
+      "count": 374,
+      "total_eth": 0.503213
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
@@ -2249,8 +2249,9 @@
     {
       "rank": 368,
       "address": "0x0d399e06891d51ec936aaf84f16b1172d65c03f9",
-      "balance_wei": "48506506384126",
-      "balance_eth": 0.000048506506384126
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 369,
@@ -2883,5 +2884,5 @@
       "balance_eth": 3.78181788e-10
     }
   ],
-  "last_event_refresh": "2026-11-04 15:23:22 UTC"
+  "last_event_refresh": "2026-11-25 06:10:19 UTC"
 }

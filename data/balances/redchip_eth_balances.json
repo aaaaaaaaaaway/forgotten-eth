@@ -1,10 +1,10 @@
 {
   "contract": "0xcd2de0bd5347f617f832442ebcc1c23a4d618847",
   "balance_source": "eth",
-  "contract_eth_balance": 10.89610038,
-  "total_eth_in_balances": 9.09612269,
-  "addresses_with_balance": 186,
-  "coverage_pct": 83.48,
+  "contract_eth_balance": 10.896025,
+  "total_eth_in_balances": 9.047777,
+  "addresses_with_balance": 185,
+  "coverage_pct": 83.04,
   "scan_date": "2026-03-19 21:23:36 UTC",
   "description": "ETH balances in defunct RedChip contract",
   "distribution": {
@@ -29,13 +29,13 @@
       "total_eth": 0.598668
     },
     "<0.01 ETH": {
-      "count": 149,
-      "total_eth": 0.120348
+      "count": 147,
+      "total_eth": 0.119244
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 244,
-  "last_event_refresh": "2026-10-30T23:24:56Z",
+  "last_event_refresh": "2026-11-18 15:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -848,8 +848,9 @@
     {
       "rank": 135,
       "address": "0xdbbff2bf2f4a817d7face691547db7823ef281d7",
-      "balance_wei": "74891422470908",
-      "balance_eth": 0.000074891422470908
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 136,

@@ -4,11 +4,11 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct StrongHold contract",
   "scan_date": "2026-03-19 09:29:53 UTC",
-  "contract_eth_balance": 2.339117,
+  "contract_eth_balance": 2.339067,
   "total_addresses_scanned": 423,
-  "addresses_with_balance": 382,
-  "total_eth_in_balances": 1.101483,
-  "coverage_pct": 47.09,
+  "addresses_with_balance": 381,
+  "total_eth_in_balances": 1.10126,
+  "coverage_pct": 47.08,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -31,8 +31,8 @@
       "total_eth": 0.724106
     },
     "<0.01 ETH": {
-      "count": 363,
-      "total_eth": 0.121354
+      "count": 362,
+      "total_eth": 0.121131
     }
   },
   "balances": [
@@ -514,8 +514,9 @@
     {
       "rank": 80,
       "address": "0x8f759f6bc20fdb4926e1e5ee52f82f3a787b3486",
-      "balance_wei": "223135470574384",
-      "balance_eth": "0.000223135470574384"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 81,
@@ -2336,5 +2337,5 @@
       "balance_eth": "0.000000000000000005"
     }
   ],
-  "last_event_refresh": "2026-09-30 23:23:05 UTC"
+  "last_event_refresh": "2026-11-25 06:10:19 UTC"
 }

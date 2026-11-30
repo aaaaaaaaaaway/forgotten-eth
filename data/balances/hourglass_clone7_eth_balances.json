@@ -4,11 +4,11 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct Hourglass Clone G contract",
   "scan_date": "2026-03-19 21:24:04 UTC",
-  "contract_eth_balance": 2.27805,
+  "contract_eth_balance": 1.888542,
   "total_addresses_scanned": 74,
-  "addresses_with_balance": 67,
-  "total_eth_in_balances": 2.139424,
-  "coverage_pct": 93.91,
+  "addresses_with_balance": 66,
+  "total_eth_in_balances": 1.792725,
+  "coverage_pct": 94.93,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -23,8 +23,8 @@
       "total_eth": 0
     },
     "0.1-1 ETH": {
-      "count": 3,
-      "total_eth": 2.031439
+      "count": 2,
+      "total_eth": 1.68474
     },
     "0.01-0.1 ETH": {
       "count": 2,
@@ -51,8 +51,9 @@
     {
       "rank": 3,
       "address": "0x24b23bb643082026227e945c7833b81426057b10",
-      "balance_wei": "346699490549410959",
-      "balance_eth": "0.346699490549410960"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 4,
@@ -446,5 +447,5 @@
       "balance_eth": "0.000000000245555373"
     }
   ],
-  "last_event_refresh": "2026-10-25 14:23:06 UTC"
+  "last_event_refresh": "2026-11-24 18:09:53 UTC"
 }

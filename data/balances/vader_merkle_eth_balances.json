@@ -1,11 +1,11 @@
 {
   "contract": "0xf5644345a5a9dc14076b58802dc908b83e62b0e1",
   "balance_source": "weth",
-  "contract_eth_balance": 28.96706,
-  "total_eth_in_balances": 28.916636,
-  "addresses_with_balance": 6432,
+  "contract_eth_balance": 28.944467,
+  "total_eth_in_balances": 28.894042,
+  "addresses_with_balance": 6428,
   "coverage_pct": 99.83,
-  "scan_date": "2026-11-13 17:31:02 UTC",
+  "scan_date": "2026-11-20 23:32:31 UTC",
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -24,12 +24,12 @@
       "total_eth": 0.945559
     },
     "0.01-0.1 ETH": {
-      "count": 829,
-      "total_eth": 17.223968
+      "count": 828,
+      "total_eth": 17.206507
     },
     "<0.01 ETH": {
-      "count": 5600,
-      "total_eth": 10.74712
+      "count": 5597,
+      "total_eth": 10.74199
     }
   },
   "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
@@ -20248,8 +20248,8 @@
     },
     {
       "address": "0xd51cb479c26d304a32b3a1be5a5ab8331f227c57",
-      "balance_eth": 0.0174616,
-      "balance_wei": "17461596061330220",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "merkle_proof": [
         "0x73b9a3c4c7742b9593d28a76db131fa3bd9bbe916717dc7bcbb813463701a9e1",
         "0x012b8b53e5edff15d8d84f87247f5ce5d2de966ceb7f7e6963a03ea68e01b543",
@@ -20264,7 +20264,8 @@
         "0x061cd9630fc806b94da3df105cd3617db22addf632443eda718ba6938ddf42dc",
         "0x1a12a16c3207ba4d1f5ce97df99e4cab0937678c8b0b9b8a8573263bff30e7e2",
         "0x83f9f7b5f4cd54d48c39acf53dc5f25add6163f19f3dfec1c6beefc5e1640503"
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x1213742480629621703939b2214a37e7e5a92ee5",
@@ -42059,8 +42060,8 @@
     },
     {
       "address": "0xc6dc34460a78ac388ea2f7f4dffa3dde7591837e",
-      "balance_eth": 0.00468365,
-      "balance_wei": "4683654479136204",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "merkle_proof": [
         "0x627a835c045d42cd2c31ef3028e44760e342de89e92ef51a97f4ae7d56edf3da",
         "0x1e806bd378d8d4ef7bce1ec8d131d8034cb6be810d2c121ba8e1d20828adc148",
@@ -42075,7 +42076,8 @@
         "0xa14cd4ab21fedada0e0fb145a43387486cde743af9de97c905db1a334a5672f8",
         "0x8a9312858b8e9f98caa5a18ce35210142b6140ea6fb537d912deb52adbcbad02",
         "0x7c88558f8d37ef6f014de0021d54070b793018685ffa805cee26035d9579c041"
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xf6836d198a6a3a64f7103316f2e36b23ff990992",
@@ -117322,8 +117324,8 @@
     },
     {
       "address": "0xe21caafe2e5bb0003b2478b45a794002a6ff3327",
-      "balance_eth": 0.00029939,
-      "balance_wei": "299387290300896",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "merkle_proof": [
         "0x45045117886c00a28434e06f613b76b450543f055474bac112771cae49db8c7f",
         "0xd4927f9f223906a2edc425ab3c45c34dc74fb1d3f38744f168cb766712c4b393",
@@ -117338,7 +117340,8 @@
         "0x87b8e7242750890d42ec02b00a6268600acd39843ca9d431c338a864d24c691f",
         "0x5a2c44f3bf65f94306a634666c3dcaa5c75c81e1df6eb613c80e066d96376195",
         "0x83f9f7b5f4cd54d48c39acf53dc5f25add6163f19f3dfec1c6beefc5e1640503"
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x2962141242900c31adf5b0b588b540d12be15261",
@@ -128262,8 +128265,8 @@
     },
     {
       "address": "0xb9af82442df1f358554d9c38464d9c7251949304",
-      "balance_eth": 0.0001489,
-      "balance_wei": "148902568033293",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "merkle_proof": [
         "0xd4fff0847c87db7f477cbf077e4cd0c1b7c7e485fd3bd855c461d44fd7d838ff",
         "0x9fa86e4b23097cb1878b435c772d7f4f7520493f975aa88b0da3d4ccb43c4075",
@@ -128278,7 +128281,8 @@
         "0xa14cd4ab21fedada0e0fb145a43387486cde743af9de97c905db1a334a5672f8",
         "0x8a9312858b8e9f98caa5a18ce35210142b6140ea6fb537d912deb52adbcbad02",
         "0x7c88558f8d37ef6f014de0021d54070b793018685ffa805cee26035d9579c041"
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x1e61953276b45271f439a99efe37a14ca1c550c5",
@@ -140837,5 +140841,5 @@
       ]
     }
   ],
-  "last_event_refresh": "2026-11-13 18:23:06 UTC"
+  "last_event_refresh": "2026-11-29 01:23:06 UTC"
 }

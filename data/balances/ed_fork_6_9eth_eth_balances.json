@@ -1,9 +1,9 @@
 {
   "contract": "0xc5138d4bd0ec5c51b6b6bdfcb8528ad9c333af97",
   "balance_source": "eth",
-  "contract_eth_balance": 6.915916,
-  "total_eth_in_balances": 6.915485,
-  "addresses_with_balance": 216,
+  "contract_eth_balance": 6.91584,
+  "total_eth_in_balances": 6.915409,
+  "addresses_with_balance": 215,
   "coverage_pct": 99.99,
   "scan_date": "2026-03-17 22:02:05 UTC",
   "description": "ETH balances in defunct ED Fork (0xc513) contract",
@@ -29,13 +29,13 @@
       "total_eth": 0.884746
     },
     "<0.01 ETH": {
-      "count": 177,
-      "total_eth": 0.118556
+      "count": 176,
+      "total_eth": 0.118479
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 459,
-  "last_event_refresh": "2026-11-13 12:23:06 UTC",
+  "last_event_refresh": "2026-11-22 12:17:48 UTC",
   "balances": [
     {
       "rank": 1,
@@ -1002,8 +1002,9 @@
     {
       "rank": 161,
       "address": "0x1fb8634e90afe63e7f70516eb6b0fe135b1b8321",
-      "balance_wei": "76217357534480",
-      "balance_eth": 0.00007621735753448
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 162,

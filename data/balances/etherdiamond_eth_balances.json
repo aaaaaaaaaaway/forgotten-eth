@@ -1,10 +1,10 @@
 {
   "contract": "0x4af078e47490c0e761a3de260952d9eb4a6ad693",
   "balance_source": "eth",
-  "contract_eth_balance": 2.77484223,
-  "total_eth_in_balances": 2.42811347,
-  "addresses_with_balance": 66,
-  "coverage_pct": 87.5,
+  "contract_eth_balance": 2.603412,
+  "total_eth_in_balances": 2.248048,
+  "addresses_with_balance": 64,
+  "coverage_pct": 86.35,
   "scan_date": "2026-04-01 07:13:31 UTC",
   "description": "ETH balances in defunct EtherDiamond contract",
   "distribution": {
@@ -21,21 +21,21 @@
       "total_eth": 0
     },
     "0.1-1 ETH": {
-      "count": 7,
-      "total_eth": 1.876489
+      "count": 6,
+      "total_eth": 1.705328
     },
     "0.01-0.1 ETH": {
       "count": 9,
       "total_eth": 0.520535
     },
     "<0.01 ETH": {
-      "count": 50,
-      "total_eth": 0.02229
+      "count": 49,
+      "total_eth": 0.022186
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 86,
-  "last_event_refresh": "2026-11-13T05:32:13Z",
+  "last_event_refresh": "2026-11-28 14:23:05 UTC",
   "balances": [
     {
       "rank": 1,
@@ -71,8 +71,9 @@
     {
       "rank": 6,
       "address": "0x5b0b20044c22ae35096e06baf4a813a73e91f0bd",
-      "balance_wei": "171161150507807657",
-      "balance_eth": 0.17116115050780767
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 7,
@@ -289,8 +290,9 @@
     {
       "rank": 42,
       "address": "0x11ba6c4732b1a7f30dea51c23b8ed4c1f88dcd57",
-      "balance_wei": "104020330689234",
-      "balance_eth": 0.000104020330689234
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 44,

@@ -1,11 +1,11 @@
 {
   "contract": "0x20dd9e22d22dd0a6ef74a520cb08303b5fad5de7",
   "balance_source": "token",
-  "contract_eth_balance": 125.92301162,
-  "total_eth_in_balances": 125.92301162,
+  "contract_eth_balance": 125.923012,
+  "total_eth_in_balances": 125.923011,
   "addresses_with_balance": 108,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-13 17:32:12 UTC",
+  "scan_date": "2026-11-20 23:33:38 UTC",
   "description": "Hegic WBTC Pool writeWBTC holders with currently available WBTC withdrawable via withdraw(amount,maxBurn). Amounts use availableBalance(), not totalBalance(), because full pro-rata total pool withdrawals can revert while part of the pool remains unavailable.",
   "meta": {
     "candidate_source": "Dune query 7676670 / execution 01KTKJ2AC4CPYGZCEQ5EB6P33Z",
@@ -118,8 +118,8 @@
     },
     {
       "address": "0xe05a29e9dadf816e3cdc6b3edb0f55132b780f5d",
-      "balance_eth": 0.07432537861480927,
-      "balance_wei": "74325378614809274",
+      "balance_eth": 0.074325,
+      "balance_wei": "74325000000000000",
       "token_balances": {
         "WBTC": "197523"
       },
@@ -1544,5 +1544,6 @@
       "nominal_total_wbtc_raw": "3",
       "nominal_total_wbtc": "0.00000003"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-11-23 20:23:06 UTC"
 }

@@ -1,10 +1,10 @@
 {
   "contract": "0xd8d48e52f39ab2d169c8b562c53589e6c71ac4d3",
   "balance_source": "eth",
-  "contract_eth_balance": 4.77536587,
-  "total_eth_in_balances": 4.78245285,
-  "addresses_with_balance": 842,
-  "coverage_pct": 100.15,
+  "contract_eth_balance": 4.772275,
+  "total_eth_in_balances": 4.773961,
+  "addresses_with_balance": 838,
+  "coverage_pct": 100.04,
   "scan_date": "2026-09-20 01:43:06 UTC",
   "description": "ETH balances in defunct EtherC contract",
   "distribution": {
@@ -29,13 +29,13 @@
       "total_eth": 1.726547
     },
     "<0.01 ETH": {
-      "count": 767,
-      "total_eth": 0.856601
+      "count": 762,
+      "total_eth": 0.84811
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 2823,
-  "last_event_refresh": "2026-10-25T11:23:08Z",
+  "last_event_refresh": "2026-11-28 01:23:05 UTC",
   "balances": [
     {
       "rank": 1,
@@ -1176,8 +1176,9 @@
     {
       "rank": 190,
       "address": "0xbc8b71122d059db508782326bfb05c1e992be8bf",
-      "balance_wei": "2000000000000000",
-      "balance_eth": 0.002
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 191,
@@ -1741,8 +1742,9 @@
     {
       "rank": 284,
       "address": "0xaadfefe64f5aff4d27a5191eccb74009ae0d4b83",
-      "balance_wei": "952000000000000",
-      "balance_eth": 0.000952
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 285,
@@ -3943,8 +3945,9 @@
     {
       "rank": 650,
       "address": "0x3f6c211e04bcca48dbdc6540a3b2f9792fa35e15",
-      "balance_wei": "70300000000000",
-      "balance_eth": 0.0000703
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 651,
@@ -3955,8 +3958,9 @@
     {
       "rank": 652,
       "address": "0x3d254ae8707ef450b196bad028dda1f1570491e6",
-      "balance_wei": "69221000000000",
-      "balance_eth": 0.000069221
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 653,

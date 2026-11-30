@@ -1,10 +1,10 @@
 {
   "contract": "0xd6c037be7fa60587e174db7a6710f7635d2971e7",
   "balance_source": "eth",
-  "contract_eth_balance": 84.964029,
-  "total_eth_in_balances": 80.699601,
-  "addresses_with_balance": 123,
-  "coverage_pct": 94.98,
+  "contract_eth_balance": 84.104029,
+  "total_eth_in_balances": 79.839601,
+  "addresses_with_balance": 122,
+  "coverage_pct": 94.93,
   "scan_date": "2026-09-20 01:43:11 UTC",
   "description": "ETH balances in defunct CryptoPhunks Marketplace contract",
   "distribution": {
@@ -21,8 +21,8 @@
       "total_eth": 45.78
     },
     "0.1-1 ETH": {
-      "count": 64,
-      "total_eth": 34.4279
+      "count": 63,
+      "total_eth": 33.5679
     },
     "0.01-0.1 ETH": {
       "count": 21,
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 7553,
-  "last_event_refresh": "2026-10-24 17:23:06 UTC",
+  "last_event_refresh": "2026-11-25 20:23:05 UTC",
   "balances": [
     {
       "rank": 1,
@@ -191,8 +191,9 @@
     {
       "rank": 26,
       "address": "0x4e6467c6869632ce3399771789f13a49708b82bf",
-      "balance_wei": "860000000000000000",
-      "balance_eth": 0.86
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 27,

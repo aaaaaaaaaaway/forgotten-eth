@@ -1,9 +1,9 @@
 {
   "contract": "0xbf29685856fae1e228878dfb35b280c0adcc3b05",
   "balance_source": "eth",
-  "contract_eth_balance": 33.020633,
-  "total_eth_in_balances": 33.020533,
-  "addresses_with_balance": 542,
+  "contract_eth_balance": 33.020524,
+  "total_eth_in_balances": 33.020424,
+  "addresses_with_balance": 541,
   "coverage_pct": 100,
   "scan_date": "2026-08-23 01:43:05 UTC",
   "description": "ETH balances in defunct Decentrex contract",
@@ -29,13 +29,13 @@
       "total_eth": 4.137675
     },
     "<0.01 ETH": {
-      "count": 382,
-      "total_eth": 0.50682
+      "count": 381,
+      "total_eth": 0.506711
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 1551,
-  "last_event_refresh": "2026-11-04 15:23:21 UTC",
+  "last_event_refresh": "2026-11-22 12:17:48 UTC",
   "balances": [
     {
       "rank": 1,
@@ -2396,8 +2396,9 @@
     {
       "rank": 393,
       "address": "0xf223ad5d331a3558128be86dedb556e0c2de3f4b",
-      "balance_wei": "108563453294778",
-      "balance_eth": 0.000108563453294778
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 394,

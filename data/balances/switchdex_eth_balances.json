@@ -1,9 +1,9 @@
 {
   "contract": "0xc3c12a9e63e466a3ba99e07f3ef1f38b8b81ae1b",
   "balance_source": "eth",
-  "contract_eth_balance": 100.859575,
-  "total_eth_in_balances": 100.863912,
-  "addresses_with_balance": 1576,
+  "contract_eth_balance": 100.754449,
+  "total_eth_in_balances": 100.758786,
+  "addresses_with_balance": 1573,
   "coverage_pct": 100,
   "scan_date": "2026-09-06 01:43:14 UTC",
   "description": "ETH balances in defunct SwitchDex contract",
@@ -25,8 +25,8 @@
       "total_eth": 30.075242
     },
     "0.01-0.1 ETH": {
-      "count": 283,
-      "total_eth": 8.828193
+      "count": 280,
+      "total_eth": 8.723066
     },
     "<0.01 ETH": {
       "count": 1172,
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 2801,
-  "last_event_refresh": "2026-11-11 06:23:07 UTC",
+  "last_event_refresh": "2026-11-25 00:09:59 UTC",
   "balances": [
     {
       "rank": 1,
@@ -888,8 +888,9 @@
     {
       "rank": 142,
       "address": "0xf75c11221486ece0ed640c91f3f2ca245a619487",
-      "balance_wei": "70410004342460017",
-      "balance_eth": 0.07041000434246002
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 143,
@@ -1755,8 +1756,9 @@
     {
       "rank": 286,
       "address": "0xd1b7a30b02e4ed79025204be3c919d8f28457ab0",
-      "balance_wei": "20000000000000000",
-      "balance_eth": 0.02
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 287,
@@ -2073,8 +2075,9 @@
     {
       "rank": 339,
       "address": "0x5e40f7f37338a21d087b6745d8f26fbd9b19f049",
-      "balance_wei": "14715612129764987",
-      "balance_eth": 0.014715612129764986
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 340,

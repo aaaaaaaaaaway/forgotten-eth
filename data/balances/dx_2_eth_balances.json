@@ -1,21 +1,40 @@
 {
   "contract": "0xb9812e2fa995ec53b5b6df34d21f9304762c5497",
   "balance_source": "token",
-  "contract_eth_balance": 113.0,
-  "total_eth_in_balances": 106.737902,
+  "contract_eth_balance": 97.974801,
+  "total_eth_in_balances": 91.712703,
   "total_sai_in_balances": 2586.859884,
-  "addresses_with_balance": 37,
+  "addresses_with_balance": 35,
   "addresses_weth": 35,
   "addresses_sai": 6,
-  "coverage_pct": 94.5,
+  "coverage_pct": 93.61,
   "scan_date": "2026-06-09 00:00:00 UTC",
-  "description": "DutchX exchange proxy (dx_2). Three claim layers \u2014 L1 direct WETH/SAI balances (withdraw only), L2 unclaimed auction positions (claimBuyerFunds/claimSellerFunds + withdraw), L3 partially-claimed positions (same two-step flow). Positions use compressed fields: t=type(buyer/seller), st=sellToken, bt=buyToken, ai=auctionIndex, w=claimable_weth. Unattributable gap: ~6.3 ETH.",
+  "description": "DutchX exchange proxy (dx_2). Three claim layers — L1 direct WETH/SAI balances (withdraw only), L2 unclaimed auction positions (claimBuyerFunds/claimSellerFunds + withdraw), L3 partially-claimed positions (same two-step flow). Positions use compressed fields: t=type(buyer/seller), st=sellToken, bt=buyToken, ai=auctionIndex, w=claimable_weth. Unattributable gap: ~6.3 ETH.",
   "distribution": {
-    "<0.01": 5,
-    "0.01-0.1": 10,
-    "0.1-1": 8,
-    "1-10": 10,
-    ">10": 4
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 3,
+      "total_eth": 46.865264
+    },
+    "1-10 ETH": {
+      "count": 10,
+      "total_eth": 42.497264
+    },
+    "0.1-1 ETH": {
+      "count": 8,
+      "total_eth": 1.95021
+    },
+    "0.01-0.1 ETH": {
+      "count": 10,
+      "total_eth": 0.375587
+    },
+    "<0.01 ETH": {
+      "count": 4,
+      "total_eth": 0.024378
+    }
   },
   "balances": [
     {
@@ -28,11 +47,12 @@
     },
     {
       "address": "0xb4c757a71d084df8f9f393cc47639701f595fd87",
-      "balance_wei": "15025198772320000000",
-      "balance_eth": 15.02519877,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "rank": 2,
       "weth_direct": 15.02519877,
-      "weth_direct_wei": "15025198772319560448"
+      "weth_direct_wei": "15025198772319560448",
+      "claimed": true
     },
     {
       "address": "0x00ecd4635c80d47a8b5ffbfd2eb794e0ce6a8689",
@@ -877,7 +897,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x6810e776880c02933d47db1b9fc05908e5386b96",
           "ai": 698,
-          "w": 8.8e-05,
+          "w": 0.000088,
           "w_wei": "88000000000000"
         },
         {
@@ -1637,7 +1657,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x6810e776880c02933d47db1b9fc05908e5386b96",
           "ai": 698,
-          "w": 8.8e-05,
+          "w": 0.000088,
           "w_wei": "88000000000000"
         }
       ]
@@ -2471,7 +2491,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
           "ai": 435,
-          "w": 9.8e-05,
+          "w": 0.000098,
           "w_wei": "98000000000000"
         },
         {
@@ -2479,7 +2499,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
           "ai": 628,
-          "w": 9.3e-05,
+          "w": 0.000093,
           "w_wei": "93000000000000"
         },
         {
@@ -2487,7 +2507,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 226,
-          "w": 3.6e-05,
+          "w": 0.000036,
           "w_wei": "36000000000000"
         },
         {
@@ -2495,7 +2515,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 548,
-          "w": 5e-06,
+          "w": 0.000005,
           "w_wei": "5000000000000"
         },
         {
@@ -2503,7 +2523,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 359,
-          "w": 1e-06,
+          "w": 0.000001,
           "w_wei": "1000000000000"
         },
         {
@@ -3303,7 +3323,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
           "ai": 435,
-          "w": 9.8e-05,
+          "w": 0.000098,
           "w_wei": "98000000000000"
         },
         {
@@ -3311,7 +3331,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
           "ai": 628,
-          "w": 9.3e-05,
+          "w": 0.000093,
           "w_wei": "93000000000000"
         },
         {
@@ -3319,7 +3339,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 226,
-          "w": 3.6e-05,
+          "w": 0.000036,
           "w_wei": "36000000000000"
         },
         {
@@ -3327,7 +3347,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 548,
-          "w": 5e-06,
+          "w": 0.000005,
           "w_wei": "5000000000000"
         },
         {
@@ -3335,7 +3355,7 @@
           "st": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
           "bt": "0x89d24a6b4ccb1b6faa2625fe562bdd9a23260359",
           "ai": 359,
-          "w": 1e-06,
+          "w": 0.000001,
           "w_wei": "1000000000000"
         }
       ]
@@ -3741,10 +3761,11 @@
     {
       "address": "0xa5eb6fef4ec26cc99a1c61dd892b8deee37484b5",
       "balance_wei": "0",
-      "balance_eth": 0.0,
+      "balance_eth": 0,
       "rank": 37,
-      "sai_balance": 1500.0,
+      "sai_balance": 1500,
       "sai_balance_wei": "1500000000000000000000"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-11-30 18:21:34 UTC"
 }

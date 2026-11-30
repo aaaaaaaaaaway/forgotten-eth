@@ -4,23 +4,23 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct Ethernext contract",
   "scan_date": "2026-03-17 21:58:35 UTC",
-  "contract_eth_balance": 1.323022,
+  "contract_eth_balance": 1.322747,
   "total_addresses_scanned": 187,
-  "addresses_with_balance": 83,
-  "total_eth_in_balances": 1.323022,
-  "coverage_pct": 100.0,
+  "addresses_with_balance": 82,
+  "total_eth_in_balances": 1.322748,
+  "coverage_pct": 100,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
-      "total_eth": 0.0
+      "total_eth": 0
     },
     "10-100 ETH": {
       "count": 0,
-      "total_eth": 0.0
+      "total_eth": 0
     },
     "1-10 ETH": {
       "count": 0,
-      "total_eth": 0.0
+      "total_eth": 0
     },
     "0.1-1 ETH": {
       "count": 2,
@@ -31,8 +31,8 @@
       "total_eth": 0.533397
     },
     "<0.01 ETH": {
-      "count": 68,
-      "total_eth": 0.043008
+      "count": 67,
+      "total_eth": 0.042734
     }
   },
   "balances": [
@@ -303,8 +303,9 @@
     {
       "rank": 46,
       "address": "0xB0Ef5d19E86bC260F51ebCb23cd7d5d02a48ebd4",
-      "balance_wei": "274548898414913",
-      "balance_eth": "0.000274548898414913"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 47,
@@ -535,5 +536,5 @@
       "balance_eth": "0.000000000000000001"
     }
   ],
-  "last_event_refresh": "2026-05-09 10:23:10 UTC"
+  "last_event_refresh": "2026-11-22 10:23:07 UTC"
 }

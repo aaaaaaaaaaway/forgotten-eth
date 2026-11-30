@@ -1,37 +1,41 @@
 {
   "contract": "0xb9ab8eed48852de901c13543042204c6c569b811",
   "balance_source": "eth",
-  "contract_eth_balance": 111.68419733,
-  "total_eth_in_balances": 73.53127932,
-  "addresses_with_balance": 506,
+  "contract_eth_balance": 111.684153,
+  "total_eth_in_balances": 73.531207,
+  "addresses_with_balance": 505,
   "coverage_pct": 65.84,
   "scan_date": "2026-04-09 13:18:26 UTC",
   "description": "ETH balances in defunct Zethr Casino contract",
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "10-100 ETH": {
       "count": 1,
-      "total_eth": 10.823602758710189
+      "total_eth": 10.823603
     },
     "1-10 ETH": {
       "count": 16,
-      "total_eth": 44.54432559158558
+      "total_eth": 44.544324
     },
     "0.1-1 ETH": {
       "count": 38,
-      "total_eth": 16.817607739822407
+      "total_eth": 16.817609
     },
     "0.01-0.1 ETH": {
       "count": 29,
-      "total_eth": 1.2285229616324782
+      "total_eth": 1.228524
     },
     "<0.01 ETH": {
-      "count": 423,
-      "total_eth": 0.11722026957103392
+      "count": 421,
+      "total_eth": 0.117139
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 559,
-  "last_event_refresh": "2026-08-03T16:39:15Z",
+  "last_event_refresh": "2026-11-27 00:14:44 UTC",
   "balances": [
     {
       "rank": 1,
@@ -1327,8 +1331,9 @@
     {
       "rank": 216,
       "address": "0x3542bf4c30a845178b1c5b58699a4addfcc96d3a",
-      "balance_wei": "24294873874445",
-      "balance_eth": 0.000024294873874445
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 217,

@@ -1,11 +1,11 @@
 {
   "contract": "0x4d37ef04724fec8b80aab3f6b7e7f4ef4181d9a9",
   "balance_source": "token",
-  "contract_eth_balance": 29.20963708,
-  "total_eth_in_balances": 29.20963708,
+  "contract_eth_balance": 29.08900985,
+  "total_eth_in_balances": 29.08900985,
   "addresses_with_balance": 73,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-13 17:44:39 UTC",
+  "scan_date": "2026-11-20 23:46:00 UTC",
   "distribution": {
     ">=10 ETH": 1,
     "1-10 ETH": 6,
@@ -33,8 +33,8 @@
     "contract_held": [
       {
         "address": "0xebde9f61e34b7ac5aae5a4170e964ea85988008c",
-        "prai_wei": "2785485323476845687411",
-        "eth_equivalent": 3.9530043820676886,
+        "prai_wei": "2870485323476845687411",
+        "eth_equivalent": 4.073631609805637,
         "note": "contract-held PRAI; no depositor can sign a claim"
       },
       {
@@ -252,34 +252,6 @@
       "rank": 7
     },
     {
-      "address": "0xccd72bea12f3927063be3d8798a4b74082713cb5",
-      "balance_wei": "550617628345409155",
-      "balance_eth": 0.5506176283454092,
-      "protorai_items": [
-        {
-          "type": "prai",
-          "prai_wei": "85000000000000000000",
-          "prai": 85.0,
-          "eth_wei": "120627227737948104",
-          "eth": 0.1206272277379481,
-          "proxy": null
-        },
-        {
-          "type": "safe",
-          "safe_id": 36,
-          "handle": "0x6bb05f7d4f8d4f91f92723dcab4676ee3f75f467",
-          "safe_owner": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
-          "proxy": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
-          "locked_wei": "550000000000000000",
-          "debt_wei": "84864644588928156209",
-          "eth_wei": "429990400607461051",
-          "eth": 0.4299904006074611
-        }
-      ],
-      "proxy": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
-      "rank": 8
-    },
-    {
       "address": "0xbaaeb7aae88c94d682dd779318c4fe0fc450eb3f",
       "balance_wei": "502275505352939336",
       "balance_eth": 0.5022755053529393,
@@ -305,6 +277,26 @@
         }
       ],
       "proxy": "0xf12f409e74a8b88c20ef3a4f51cd7c3b6b551de3",
+      "rank": 8
+    },
+    {
+      "address": "0xccd72bea12f3927063be3d8798a4b74082713cb5",
+      "balance_wei": "429990400607461051",
+      "balance_eth": 0.4299904006074611,
+      "protorai_items": [
+        {
+          "type": "safe",
+          "safe_id": 36,
+          "handle": "0x6bb05f7d4f8d4f91f92723dcab4676ee3f75f467",
+          "safe_owner": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
+          "proxy": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
+          "locked_wei": "550000000000000000",
+          "debt_wei": "84864644588928156209",
+          "eth_wei": "429990400607461051",
+          "eth": 0.4299904006074611
+        }
+      ],
+      "proxy": "0x0568fe9631a2a9a64c5d4ea71ab98a9b7c27e99c",
       "rank": 9
     },
     {

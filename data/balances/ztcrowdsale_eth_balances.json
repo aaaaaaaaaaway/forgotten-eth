@@ -1,11 +1,11 @@
 {
   "contract": "0xaf7aeA249098F2c2f50cc11d4000cCf798194373",
   "balance_source": "eth",
-  "contract_eth_balance": 21.17467,
-  "total_eth_in_balances": 21.17467,
-  "addresses_with_balance": 11,
+  "contract_eth_balance": 20.57667,
+  "total_eth_in_balances": 20.57667,
+  "addresses_with_balance": 10,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-13 17:39:34 UTC",
+  "scan_date": "2026-11-20 23:40:56 UTC",
   "description": "Failed-ICO direct refund ledger \u2014 ZeroTraffic Crowdsale (ZTT). ETH is held in the sale contract and the claim flow is endCrowdsale() then refund().",
   "distribution": {
     "10-100 ETH": {
@@ -17,8 +17,8 @@
       "total_eth": 7.0
     },
     "0.1-1 ETH": {
-      "count": 4,
-      "total_eth": 1.50067
+      "count": 3,
+      "total_eth": 0.90267
     },
     "0.01-0.1 ETH": {
       "count": 3,
@@ -69,36 +69,30 @@
     },
     {
       "rank": 6,
-      "address": "0x76028214bfed438812b1640f282b718720a3156a",
-      "balance_wei": "598000000000000000",
-      "balance_eth": 0.598
-    },
-    {
-      "rank": 7,
       "address": "0x6eb792b869ec440585b2ff8b1ca2c29fe9363ff0",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2
     },
     {
-      "rank": 8,
+      "rank": 7,
       "address": "0x7c96b8862f8e2ceec91f512274207797a8155903",
       "balance_wei": "102670000000000000",
       "balance_eth": 0.10267
     },
     {
-      "rank": 9,
+      "rank": 8,
       "address": "0xb12162eb18236ccf7727b11a1ebe77a024f3fe33",
       "balance_wei": "94000000000000000",
       "balance_eth": 0.094
     },
     {
-      "rank": 10,
+      "rank": 9,
       "address": "0xd4b81a36d26f4ecc7e5155173654343915512e7d",
       "balance_wei": "40000000000000000",
       "balance_eth": 0.04
     },
     {
-      "rank": 11,
+      "rank": 10,
       "address": "0xb9334eadb857499b9f2483065beeffd7b3377e32",
       "balance_wei": "40000000000000000",
       "balance_eth": 0.04

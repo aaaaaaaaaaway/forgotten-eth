@@ -1,9 +1,9 @@
 {
   "contract": "0x0a97094c19295e320d5121d72139a150021a2702",
   "balance_source": "eth",
-  "contract_eth_balance": 79.30533219,
-  "total_eth_in_balances": 45.5992365,
-  "addresses_with_balance": 1259,
+  "contract_eth_balance": 79.302187,
+  "total_eth_in_balances": 45.595476,
+  "addresses_with_balance": 1258,
   "coverage_pct": 57.5,
   "scan_date": "2026-08-23 01:43:41 UTC",
   "description": "ETH balances in defunct CryptoMinerToken contract",
@@ -29,13 +29,13 @@
       "total_eth": 2.321272
     },
     "<0.01 ETH": {
-      "count": 1140,
-      "total_eth": 0.25815
+      "count": 1139,
+      "total_eth": 0.251789
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 1412,
-  "last_event_refresh": "2026-11-04T17:27:34Z",
+  "last_event_refresh": "2026-11-29 00:13:50 UTC",
   "balances": [
     {
       "rank": 1,
@@ -862,8 +862,9 @@
     {
       "rank": 138,
       "address": "0x95096780efd48fa66483bc197677e89f37ca0cb5",
-      "balance_wei": "3760081033844784",
-      "balance_eth": 0.003760081033844784
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 139,

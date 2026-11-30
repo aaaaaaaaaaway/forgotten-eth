@@ -1,13 +1,13 @@
 {
   "contract": "0x02c133b9fbffb8d2e8cb7b7a94c7c880b331c720",
   "balance_source": "token",
-  "scan_date": "2026-11-13 17:31:05 UTC",
+  "scan_date": "2026-11-20 23:32:34 UTC",
   "contract_eth_balance": 0,
   "total_eth_in_balances": 0,
   "contract_token_balances": {
-    "USDC": "949237914462"
+    "USDC": "942430141311"
   },
-  "addresses_with_balance": 121,
+  "addresses_with_balance": 120,
   "coverage_pct": 100.0,
   "balances": [
     {
@@ -384,27 +384,6 @@
       "unclaimed_pwrd_raw": "8254629010643070206913",
       "token_balances": {
         "USDC": "8254629010"
-      }
-    },
-    {
-      "address": "0x88977d83089d4a84d96e5b834bb205a9fd179251",
-      "balance_eth": 0,
-      "balance_wei": "0",
-      "merkle_proof": [
-        "0x469a8d55a6a9d0e67f419d4638248738cabfa66d369b273a222cbe19759251ba",
-        "0x843e1a22dd593e94a9b503919f97de9fb13ee0474daec3fea2f9b9f9e1a080da",
-        "0xff77add107296c09a8b46d488cca787222983116c89c55894317facef54b4ed0",
-        "0x22b0a106c083082d72dbb3e7efd9ed3c3c8c356619d82d4dbde512dbfc89c226",
-        "0x06fd88e56495f9927953edfe729516cd6aacc5aa0b6b9242921c788dc03f816a",
-        "0x965854e0467e8a97b946fe42de51c0cd6d91cf48a7899766eabe87dfdb7c1f7d",
-        "0x2315e2f7abed19d0f2d25096e582a5f6959006bb2d1a7a9c946ec3af9868ca95",
-        "0x5609193fafc26771205ea7bd92ee6d5f402258c69373bb13cad69a2b2846734b"
-      ],
-      "alloc_amount": "10373380990000000000000",
-      "needs_initial": false,
-      "unclaimed_pwrd_raw": "6807773151393090567617",
-      "token_balances": {
-        "USDC": "6807773151"
       }
     },
     {
@@ -2528,7 +2507,7 @@
     }
   ],
   "token_totals": {
-    "USDC": "949237914462"
+    "USDC": "942430141311"
   },
   "meta": {
     "vested_token": "0xf0a93d4994b3d98fb5e3a2f90dbc2d69073cb86b",
@@ -2537,7 +2516,7 @@
     "vesting_start": "2022-07-01",
     "vesting_end": "2024-05-31",
     "vesting_complete": true,
-    "contract_pwrd_balance_raw": "993787574117560061263483",
+    "contract_pwrd_balance_raw": "986979800966166970695866",
     "redeem_handler": "0xd4139e090e43ff77172d9dd8ba449d2a9683790d",
     "denomination": "USDC at 1:1 (PWRD is a USD stablecoin redeemable ~1.0 USDC via Gro's withdraw handler). USDC_raw = unclaimed_PWRD_raw / 1e12.",
     "note": "2-step recovery: (1) claim PWRD from the vestor \u2014 initialClaim(proof, amount) for never-claimed, claim() for partial; vesting ended 2024-05-31 so the full remaining allocation pays out in one tx. (2) optionally redeem PWRD \u2192 USDC via the Gro withdraw handler (still live)."

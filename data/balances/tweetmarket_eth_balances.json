@@ -1,9 +1,9 @@
 {
   "contract": "0xe14ab3ee81abe340b45bb26b1b166a7d2df22585",
   "balance_source": "eth",
-  "contract_eth_balance": 85.261588,
-  "total_eth_in_balances": 85.260673,
-  "addresses_with_balance": 1747,
+  "contract_eth_balance": 85.25884,
+  "total_eth_in_balances": 85.257926,
+  "addresses_with_balance": 1746,
   "coverage_pct": 100,
   "scan_date": "2026-09-09 16:11:49 UTC",
   "description": "Current TweetMarket high bidders can cancel each bid by tweet ID after the lockup.",
@@ -23802,18 +23802,11 @@
     },
     {
       "address": "0x2423181480d6560ce4de48ec3ad1b0a68d663b5a",
-      "balance_wei": "2747730000000000",
-      "balance_eth": 0.00274773,
-      "tweetmarket_bids": [
-        {
-          "tweet_id": "1376320392885891078",
-          "wei": "2747730000000000",
-          "eth": "0.002747730000000000",
-          "last_tx_hash": "0x5a19e47917e63a754652957afbae29bac02f804bcc997957473c1ccdffbca3ef",
-          "last_tx_date": "2021-03-30 20:01:20.000 UTC"
-        }
-      ],
-      "rank": 1081
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "tweetmarket_bids": [],
+      "rank": 1081,
+      "claimed": true
     },
     {
       "address": "0xe19c52c203a87a77f399c3d22abc3a00f1966ec2",
@@ -35120,5 +35113,5 @@
       "rank": 1780
     }
   ],
-  "last_event_refresh": "2026-11-04 22:23:06 UTC"
+  "last_event_refresh": "2026-11-16 10:23:05 UTC"
 }

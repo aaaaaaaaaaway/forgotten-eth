@@ -1,2593 +1,2524 @@
 {
   "contract": "0xecfae6f958f7ab15bdf171eeefa568e41eabf641",
   "balance_source": "eth",
-  "contract_eth_balance": 2.973329,
-  "total_eth_in_balances": 3.15903321,
+  "contract_eth_balance": 2.70894897,
+  "total_eth_in_balances": 2.87052029,
   "addresses_with_balance": 416,
-  "coverage_pct": 106.25,
-  "scan_date": "2026-09-06 01:43:44 UTC",
+  "coverage_pct": 105.96,
+  "scan_date": "2026-11-29 02:41:13 UTC",
   "description": "ETH balances in defunct LYNIA contract",
   "distribution": {
-    ">=100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "10-100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "1-10 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
     "0.1-1 ETH": {
-      "count": 9,
-      "total_eth": 1.87442
+      "count": 8,
+      "total_eth": 1.613982500564133
     },
     "0.01-0.1 ETH": {
-      "count": 36,
-      "total_eth": 1.139387
+      "count": 35,
+      "total_eth": 1.1045309018181124
     },
     "<0.01 ETH": {
-      "count": 372,
-      "total_eth": 0.145177
+      "count": 373,
+      "total_eth": 0.15200688911243643
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 444,
-  "last_event_refresh": "2026-10-27T05:17:04Z",
   "balances": [
     {
       "rank": 1,
-      "address": "0x0698cda624b916e46895dec3a02e95bcca67d464",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0x7067f631601d6a767d939343e8fd3c9f1deed37f",
+      "balance_wei": "491317102471017374",
+      "balance_eth": 0.4913171024710174
     },
     {
       "rank": 2,
-      "address": "0x7067f631601d6a767d939343e8fd3c9f1deed37f",
-      "balance_wei": "496208423677330804",
-      "balance_eth": 0.4962084236773308
+      "address": "0x2fafddf6b662037832c352d4d1b6ea310588e7a1",
+      "balance_wei": "251411102577260196",
+      "balance_eth": 0.2514111025772602
     },
     {
       "rank": 3,
-      "address": "0x2fafddf6b662037832c352d4d1b6ea310588e7a1",
-      "balance_wei": "253575910511759830",
-      "balance_eth": 0.2535759105117598
+      "address": "0x4e42b034586de6d3c09d4cd1b521746c5420aadc",
+      "balance_wei": "206977123290584979",
+      "balance_eth": 0.20697712329058499
     },
     {
       "rank": 4,
-      "address": "0xf9dbd46ec67dad36794fe788c29147e00fc25fe7",
-      "balance_wei": "239086616863328783",
-      "balance_eth": 0.23908661686332877
+      "address": "0x0c4e8517a5bb5cddce27ffb2f370dac893caef3c",
+      "balance_wei": "160438313524782503",
+      "balance_eth": 0.1604383135247825
     },
     {
       "rank": 5,
-      "address": "0x4e42b034586de6d3c09d4cd1b521746c5420aadc",
-      "balance_wei": "208211039871782351",
-      "balance_eth": 0.20821103987178236
+      "address": "0x82bffa79fc05e1864d3d3bce3af0163db594e5c8",
+      "balance_wei": "136737292449358211",
+      "balance_eth": 0.1367372924493582
     },
     {
       "rank": 6,
-      "address": "0x0c4e8517a5bb5cddce27ffb2f370dac893caef3c",
-      "balance_wei": "161565300090543008",
-      "balance_eth": 0.161565300090543
+      "address": "0x9a8ae71b0f9feefd5e5028e9f251140de6dae908",
+      "balance_wei": "129005504460823774",
+      "balance_eth": 0.12900550446082376
     },
     {
       "rank": 7,
-      "address": "0x82bffa79fc05e1864d3d3bce3af0163db594e5c8",
-      "balance_wei": "137774338283099438",
-      "balance_eth": 0.13777433828309943
+      "address": "0x99435c993e6abb2653508eae63f1da9d3b7f5d70",
+      "balance_wei": "124029133707348766",
+      "balance_eth": 0.12402913370734876
     },
     {
       "rank": 8,
-      "address": "0x99435c993e6abb2653508eae63f1da9d3b7f5d70",
-      "balance_wei": "130717767282908354",
-      "balance_eth": 0.13071776728290835
+      "address": "0x0b67d91ffdf09ca231b73b387ab391ee19d2ace9",
+      "balance_wei": "114066928082957187",
+      "balance_eth": 0.11406692808295718
     },
     {
       "rank": 9,
-      "address": "0x9a8ae71b0f9feefd5e5028e9f251140de6dae908",
-      "balance_wei": "129005720564982579",
-      "balance_eth": 0.12900572056498258
+      "address": "0x6520c1f7368d2de9b3433c70e286604caa1a1500",
+      "balance_wei": "70794685664100996",
+      "balance_eth": 0.07079468566410099
     },
     {
       "rank": 10,
-      "address": "0x0b67d91ffdf09ca231b73b387ab391ee19d2ace9",
-      "balance_wei": "118275195158206625",
-      "balance_eth": 0.11827519515820663
+      "address": "0x9f0574a5f28779a1a682cfe4bbd090ee058d07aa",
+      "balance_wei": "59092168387284620",
+      "balance_eth": 0.05909216838728462
     },
     {
       "rank": 11,
-      "address": "0x050cbbcce5bc7d4e7831e9136dd54151609bb7ce",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0x1a034e1ef16552a354e73da059f61fd76f67bef3",
+      "balance_wei": "58685337504367251",
+      "balance_eth": 0.05868533750436725
     },
     {
       "rank": 12,
-      "address": "0x6520c1f7368d2de9b3433c70e286604caa1a1500",
-      "balance_wei": "71380441380233589",
-      "balance_eth": 0.07138044138023358
+      "address": "0xfe695bb9cc302437b949ba4057aa9fd6e1a8ab3a",
+      "balance_wei": "55820047926171315",
+      "balance_eth": 0.05582004792617132
     },
     {
       "rank": 13,
-      "address": "0x9f0574a5f28779a1a682cfe4bbd090ee058d07aa",
-      "balance_wei": "62449782584455090",
-      "balance_eth": 0.06244978258445509
+      "address": "0x6841ccc222018ba65432d1f753676562d6c12f10",
+      "balance_wei": "48046672364835582",
+      "balance_eth": 0.048046672364835584
     },
     {
       "rank": 14,
-      "address": "0x1a034e1ef16552a354e73da059f61fd76f67bef3",
-      "balance_wei": "59069869686671764",
-      "balance_eth": 0.059069869686671765
+      "address": "0x0e19a15e001f00c8d6798ee9ad6d54ee103d3a17",
+      "balance_wei": "45284101001271238",
+      "balance_eth": 0.04528410100127124
     },
     {
       "rank": 15,
-      "address": "0xfe695bb9cc302437b949ba4057aa9fd6e1a8ab3a",
-      "balance_wei": "56369852287959407",
-      "balance_eth": 0.056369852287959404
+      "address": "0xcaab55861f2c1c19c2308fb571380f6509dfbe1d",
+      "balance_wei": "42763091134498106",
+      "balance_eth": 0.0427630911344981
     },
     {
       "rank": 16,
-      "address": "0x6841ccc222018ba65432d1f753676562d6c12f10",
-      "balance_wei": "48384282083961471",
-      "balance_eth": 0.04838428208396147
+      "address": "0x867e1996c36f57545c365b33edd48923873792f6",
+      "balance_wei": "41728167595842900",
+      "balance_eth": 0.0417281675958429
     },
     {
       "rank": 17,
-      "address": "0x0e19a15e001f00c8d6798ee9ad6d54ee103d3a17",
-      "balance_wei": "47871619206529192",
-      "balance_eth": 0.047871619206529194
+      "address": "0x76ca811470ae77a88a5d4626a750a3b505fbf1be",
+      "balance_wei": "41321377604693080",
+      "balance_eth": 0.04132137760469308
     },
     {
       "rank": 18,
-      "address": "0xcaab55861f2c1c19c2308fb571380f6509dfbe1d",
-      "balance_wei": "43132159681498141",
-      "balance_eth": 0.04313215968149814
+      "address": "0xef292522c6ccfa384eb1998588027a9ff912ca7b",
+      "balance_wei": "40643847941023142",
+      "balance_eth": 0.040643847941023145
     },
     {
       "rank": 19,
-      "address": "0x867e1996c36f57545c365b33edd48923873792f6",
-      "balance_wei": "42018750747772457",
-      "balance_eth": 0.042018750747772456
+      "address": "0x3778b8df6b8f6f908715a5428ac24b822d7b9bce",
+      "balance_wei": "38558278011214221",
+      "balance_eth": 0.03855827801121422
     },
     {
       "rank": 20,
-      "address": "0x76ca811470ae77a88a5d4626a750a3b505fbf1be",
-      "balance_wei": "41609721859749504",
-      "balance_eth": 0.0416097218597495
+      "address": "0x2042696e995467b46dcb06693ae90427f1c03373",
+      "balance_wei": "36826875491298743",
+      "balance_eth": 0.03682687549129874
     },
     {
       "rank": 21,
-      "address": "0xef292522c6ccfa384eb1998588027a9ff912ca7b",
-      "balance_wei": "41457257263831574",
-      "balance_eth": 0.04145725726383157
+      "address": "0xff88c9431588a34c227e960795935e3f35006b09",
+      "balance_wei": "36311784779964898",
+      "balance_eth": 0.0363117847799649
     },
     {
       "rank": 22,
-      "address": "0x2042696e995467b46dcb06693ae90427f1c03373",
-      "balance_wei": "39282436055350215",
-      "balance_eth": 0.039282436055350214
+      "address": "0x47f7c7fe2fea7f67582b5cf2c1f493d4cde5d150",
+      "balance_wei": "34359636540964869",
+      "balance_eth": 0.03435963654096487
     },
     {
       "rank": 23,
-      "address": "0x3778b8df6b8f6f908715a5428ac24b822d7b9bce",
-      "balance_wei": "38783637062155393",
-      "balance_eth": 0.038783637062155395
+      "address": "0xf2c43068664ed129d5bef2344647d0fdded31ba4",
+      "balance_wei": "32146737260720938",
+      "balance_eth": 0.03214673726072094
     },
     {
       "rank": 24,
-      "address": "0xff88c9431588a34c227e960795935e3f35006b09",
-      "balance_wei": "38380969762106542",
-      "balance_eth": 0.038380969762106545
+      "address": "0xf1c79b02505ad150c47b38dd41929a4bdb4ba476",
+      "balance_wei": "31468420068688700",
+      "balance_eth": 0.0314684200686887
     },
     {
       "rank": 25,
-      "address": "0x47f7c7fe2fea7f67582b5cf2c1f493d4cde5d150",
-      "balance_wei": "35508162068729502",
-      "balance_eth": 0.035508162068729504
+      "address": "0x15ecd68f404d6c8d9faae5f61708d0e22c67f352",
+      "balance_wei": "30848383705187975",
+      "balance_eth": 0.030848383705187974
     },
     {
       "rank": 26,
-      "address": "0xf1c79b02505ad150c47b38dd41929a4bdb4ba476",
-      "balance_wei": "32846172134315320",
-      "balance_eth": 0.03284617213431532
+      "address": "0xb3a13b283de093b033f3e93bad60b52ae0c325cd",
+      "balance_wei": "30115582891010727",
+      "balance_eth": 0.030115582891010725
     },
     {
       "rank": 27,
-      "address": "0xf2c43068664ed129d5bef2344647d0fdded31ba4",
-      "balance_wei": "32652859905880435",
-      "balance_eth": 0.03265285990588043
+      "address": "0x3c365dcfa05e1a83b45a11cc690677413afa2986",
+      "balance_wei": "29017059334282415",
+      "balance_eth": 0.029017059334282416
     },
     {
       "rank": 28,
-      "address": "0x15ecd68f404d6c8d9faae5f61708d0e22c67f352",
-      "balance_wei": "31132718942140387",
-      "balance_eth": 0.031132718942140387
+      "address": "0x454b301dfefd69bee12897f814af3248fa3fb43b",
+      "balance_wei": "27797651290140815",
+      "balance_eth": 0.027797651290140814
     },
     {
       "rank": 29,
-      "address": "0xb3a13b283de093b033f3e93bad60b52ae0c325cd",
-      "balance_wei": "30129681746120940",
-      "balance_eth": 0.03012968174612094
+      "address": "0x544722c239e21c8bb4378b87c535e8ca04f6c9cf",
+      "balance_wei": "27655948058331171",
+      "balance_eth": 0.02765594805833117
     },
     {
       "rank": 30,
-      "address": "0x3c365dcfa05e1a83b45a11cc690677413afa2986",
-      "balance_wei": "29558199925842085",
-      "balance_eth": 0.029558199925842084
+      "address": "0xd8f71553d2e5ced3690fb5429d8c77bdd58633b4",
+      "balance_wei": "27243697197866692",
+      "balance_eth": 0.027243697197866693
     },
     {
       "rank": 31,
-      "address": "0x544722c239e21c8bb4378b87c535e8ca04f6c9cf",
-      "balance_wei": "28509122530872974",
-      "balance_eth": 0.028509122530872975
+      "address": "0xb6a78b5055e8e4414cc2643d09f666b0d2d74bbb",
+      "balance_wei": "25592789197323696",
+      "balance_eth": 0.025592789197323697
     },
     {
       "rank": 32,
-      "address": "0x454b301dfefd69bee12897f814af3248fa3fb43b",
-      "balance_wei": "27970611996807507",
-      "balance_eth": 0.027970611996807507
+      "address": "0xb7dac6a00f977c32c1b6bb41b13800211707df5b",
+      "balance_wei": "23011956630308522",
+      "balance_eth": 0.02301195663030852
     },
     {
       "rank": 33,
-      "address": "0xd8f71553d2e5ced3690fb5429d8c77bdd58633b4",
-      "balance_wei": "27395825487899370",
-      "balance_eth": 0.02739582548789937
+      "address": "0x153685a03c2025b6825ae164e2ff5681ee487667",
+      "balance_wei": "21099288619754591",
+      "balance_eth": 0.021099288619754592
     },
     {
       "rank": 34,
-      "address": "0xb6a78b5055e8e4414cc2643d09f666b0d2d74bbb",
-      "balance_wei": "27022167967719504",
-      "balance_eth": 0.027022167967719505
+      "address": "0x88eb155c7e97fe33a7c838a944d95ce185e7485b",
+      "balance_wei": "19936506252995852",
+      "balance_eth": 0.019936506252995853
     },
     {
       "rank": 35,
-      "address": "0xf9d409b115d267127362c13097172453ceafd96a",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0xa9ffaaadd88a819bd76a4d679e833bbd32755ade",
+      "balance_wei": "19924734181699669",
+      "balance_eth": 0.01992473418169967
     },
     {
       "rank": 36,
-      "address": "0xb7dac6a00f977c32c1b6bb41b13800211707df5b",
-      "balance_wei": "23690725359833743",
-      "balance_eth": 0.023690725359833742
+      "address": "0x94e1a499ad48b03c9c710232670d4dc488c6d253",
+      "balance_wei": "17986714286509476",
+      "balance_eth": 0.017986714286509477
     },
     {
       "rank": 37,
-      "address": "0x153685a03c2025b6825ae164e2ff5681ee487667",
-      "balance_wei": "21229603103027864",
-      "balance_eth": 0.021229603103027864
+      "address": "0x7856b94f520268f3ca2dbd05d193affdbfc6dd54",
+      "balance_wei": "16587794330939753",
+      "balance_eth": 0.016587794330939754
     },
     {
       "rank": 38,
-      "address": "0xa9ffaaadd88a819bd76a4d679e833bbd32755ade",
-      "balance_wei": "20755708065613714",
-      "balance_eth": 0.020755708065613714
+      "address": "0x6d047639b997734b96196ae1a3854a349b2060ae",
+      "balance_wei": "15048133862454558",
+      "balance_eth": 0.015048133862454557
     },
     {
       "rank": 39,
-      "address": "0x88eb155c7e97fe33a7c838a944d95ce185e7485b",
-      "balance_wei": "20245708905037437",
-      "balance_eth": 0.02024570890503744
+      "address": "0x539cc9009c0e146aaccc6d74686d2dc99e364b3c",
+      "balance_wei": "14454541965481830",
+      "balance_eth": 0.01445454196548183
     },
     {
       "rank": 40,
-      "address": "0x94e1a499ad48b03c9c710232670d4dc488c6d253",
-      "balance_wei": "18265452869172590",
-      "balance_eth": 0.01826545286917259
+      "address": "0x56f2cc605911d9efe2400fb1e67818ec5532b45e",
+      "balance_wei": "12350060808894280",
+      "balance_eth": 0.01235006080889428
     },
     {
       "rank": 41,
-      "address": "0x7856b94f520268f3ca2dbd05d193affdbfc6dd54",
-      "balance_wei": "16703454011137556",
-      "balance_eth": 0.016703454011137556
+      "address": "0xe06e5e93c1f1fce9300ad17658e8bab8b6208516",
+      "balance_wei": "11516089033752713",
+      "balance_eth": 0.011516089033752713
     },
     {
       "rank": 42,
-      "address": "0x6d047639b997734b96196ae1a3854a349b2060ae",
-      "balance_wei": "15161577708654881",
-      "balance_eth": 0.01516157770865488
+      "address": "0x57f5b82767a7eacc11117bc95bb82f24b68c5c79",
+      "balance_wei": "10326804272417160",
+      "balance_eth": 0.01032680427241716
     },
     {
       "rank": 43,
-      "address": "0x539cc9009c0e146aaccc6d74686d2dc99e364b3c",
-      "balance_wei": "14866609765763365",
-      "balance_eth": 0.014866609765763365
+      "address": "0xb00b860546f13268dc9fa922b63342bc9c5a28a6",
+      "balance_wei": "10165936621819965",
+      "balance_eth": 0.010165936621819966
     },
     {
       "rank": 44,
-      "address": "0x134f16d5c72506f13cec6fbfe6e8d2383ea5ecc8",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0xa2b5d852514113b1aec11bdda637f23c7c15cb26",
+      "balance_wei": "9684660486101145",
+      "balance_eth": 0.009684660486101145
     },
     {
       "rank": 45,
-      "address": "0x56f2cc605911d9efe2400fb1e67818ec5532b45e",
-      "balance_wei": "12584834902670069",
-      "balance_eth": 0.012584834902670069
+      "address": "0xef291bb068a7d55e7ea94653d1299af15e7492c5",
+      "balance_wei": "8875289640358742",
+      "balance_eth": 0.008875289640358741
     },
     {
       "rank": 46,
-      "address": "0xe06e5e93c1f1fce9300ad17658e8bab8b6208516",
-      "balance_wei": "12017512897078605",
-      "balance_eth": 0.012017512897078605
+      "address": "0x84e4b27ffcabebe5a2feb0ebf660fcebeef4ed70",
+      "balance_wei": "8271817193553006",
+      "balance_eth": 0.008271817193553006
     },
     {
       "rank": 47,
-      "address": "0x57f5b82767a7eacc11117bc95bb82f24b68c5c79",
-      "balance_wei": "10530824718024849",
-      "balance_eth": 0.010530824718024849
+      "address": "0x93acd46d4e40896f8c48ddd76f59689778b6f9aa",
+      "balance_wei": "7556004819612021",
+      "balance_eth": 0.007556004819612021
     },
     {
       "rank": 48,
-      "address": "0xb00b860546f13268dc9fa922b63342bc9c5a28a6",
-      "balance_wei": "10227896224079406",
-      "balance_eth": 0.010227896224079406
+      "address": "0x5fbe683045056cafa7aeb448edd91280d37328c9",
+      "balance_wei": "7258170208047321",
+      "balance_eth": 0.007258170208047321
     },
     {
       "rank": 49,
-      "address": "0xa2b5d852514113b1aec11bdda637f23c7c15cb26",
-      "balance_wei": "10188176982916894",
-      "balance_eth": 0.010188176982916894
+      "address": "0x3831522f039cf372cbd357b7cedd1a7e22fbb3a2",
+      "balance_wei": "7257821114006412",
+      "balance_eth": 0.007257821114006412
     },
     {
       "rank": 50,
-      "address": "0xef291bb068a7d55e7ea94653d1299af15e7492c5",
-      "balance_wei": "9244653242916780",
-      "balance_eth": 0.00924465324291678
+      "address": "0x72226434e4be20cbe063213f7a860df1170b477d",
+      "balance_wei": "6117638340595676",
+      "balance_eth": 0.006117638340595676
     },
     {
       "rank": 51,
-      "address": "0x84e4b27ffcabebe5a2feb0ebf660fcebeef4ed70",
-      "balance_wei": "8422162872507563",
-      "balance_eth": 0.008422162872507563
+      "address": "0xc27b9a5b993fad079030bac936fe0f7408e91c9a",
+      "balance_wei": "5803023248422817",
+      "balance_eth": 0.005803023248422817
     },
     {
       "rank": 52,
-      "address": "0x93acd46d4e40896f8c48ddd76f59689778b6f9aa",
-      "balance_wei": "7616553231150449",
-      "balance_eth": 0.007616553231150449
+      "address": "0xb2af816608e1a4d0fb12b81028f32bac76256eba",
+      "balance_wei": "5570316200385070",
+      "balance_eth": 0.00557031620038507
     },
     {
       "rank": 53,
-      "address": "0x5fbe683045056cafa7aeb448edd91280d37328c9",
-      "balance_wei": "7296889385954119",
-      "balance_eth": 0.007296889385954119
+      "address": "0xb37a74409e086113c9902f07f73dd4fa3bb823e0",
+      "balance_wei": "4838512532347034",
+      "balance_eth": 0.004838512532347034
     },
     {
       "rank": 54,
-      "address": "0x3831522f039cf372cbd357b7cedd1a7e22fbb3a2",
-      "balance_wei": "7296538655125449",
-      "balance_eth": 0.007296538655125449
+      "address": "0xcb7bcd1a03419c4f9a9b9446182a5e8e0de01711",
+      "balance_wei": "4762380497268711",
+      "balance_eth": 0.004762380497268711
     },
     {
       "rank": 55,
-      "address": "0x72226434e4be20cbe063213f7a860df1170b477d",
-      "balance_wei": "6159261074654907",
-      "balance_eth": 0.006159261074654907
+      "address": "0x77dc6c6e24b7c358e37d4209de1a0d42cbeb4dbf",
+      "balance_wei": "4625190053165721",
+      "balance_eth": 0.004625190053165721
     },
     {
       "rank": 56,
-      "address": "0xc27b9a5b993fad079030bac936fe0f7408e91c9a",
-      "balance_wei": "6004803884780516",
-      "balance_eth": 0.006004803884780516
+      "address": "0xc5f10e4dbfc298ceea161e23fba84cb5490a30ec",
+      "balance_wei": "4409588903466197",
+      "balance_eth": 0.004409588903466197
     },
     {
       "rank": 57,
-      "address": "0xb2af816608e1a4d0fb12b81028f32bac76256eba",
-      "balance_wei": "5677915135270613",
-      "balance_eth": 0.005677915135270613
+      "address": "0x8222903e570e6d01506d47730bbb617bcb9c9a4f",
+      "balance_wei": "3929202332291722",
+      "balance_eth": 0.003929202332291722
     },
     {
       "rank": 58,
-      "address": "0x1023cd69e74eba186399980609172b461f0cd36e",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0xceacb1dd2ccc80df838855d34cf44bb3297b5761",
+      "balance_wei": "3879023561932869",
+      "balance_eth": 0.003879023561932869
     },
     {
       "rank": 59,
-      "address": "0xb37a74409e086113c9902f07f73dd4fa3bb823e0",
-      "balance_wei": "4874132733753324",
-      "balance_eth": 0.004874132733753324
+      "address": "0xfd46d3dd5e6568d0fc6cc9c24ff720888ff59a7f",
+      "balance_wei": "3390042532390702",
+      "balance_eth": 0.003390042532390702
     },
     {
       "rank": 60,
-      "address": "0x77dc6c6e24b7c358e37d4209de1a0d42cbeb4dbf",
-      "balance_wei": "4865857125395333",
-      "balance_eth": 0.004865857125395333
+      "address": "0x1a167b5d3aa9ab07ad1b3cbdaa7b69c3de3a20e3",
+      "balance_wei": "2861462412612937",
+      "balance_eth": 0.002861462412612937
     },
     {
       "rank": 61,
-      "address": "0xcb7bcd1a03419c4f9a9b9446182a5e8e0de01711",
-      "balance_wei": "4790620161210550",
-      "balance_eth": 0.00479062016121055
+      "address": "0x21db5ce96df3b94a9def892b01f8a5a061630a9e",
+      "balance_wei": "2486101201443817",
+      "balance_eth": 0.002486101201443817
     },
     {
       "rank": 62,
-      "address": "0xc5f10e4dbfc298ceea161e23fba84cb5490a30ec",
-      "balance_wei": "4409590904292995",
-      "balance_eth": 0.004409590904292995
+      "address": "0xefdee13fef44e89f9c0a45b83e5b5019926356c3",
+      "balance_wei": "2380158611508994",
+      "balance_eth": 0.002380158611508994
     },
     {
       "rank": 63,
-      "address": "0x8222903e570e6d01506d47730bbb617bcb9c9a4f",
-      "balance_wei": "4047173838578084",
-      "balance_eth": 0.004047173838578084
+      "address": "0x5d44347313680f47b327b12598690635eb56bebe",
+      "balance_wei": "2327627983603902",
+      "balance_eth": 0.002327627983603902
     },
     {
       "rank": 64,
-      "address": "0xceacb1dd2ccc80df838855d34cf44bb3297b5761",
-      "balance_wei": "3939699899412857",
-      "balance_eth": 0.003939699899412857
+      "address": "0x11e53fd84b8f7615e1b3e1962894e1a13fd168b3",
+      "balance_wei": "2320733804830189",
+      "balance_eth": 0.002320733804830189
     },
     {
       "rank": 65,
-      "address": "0xfd46d3dd5e6568d0fc6cc9c24ff720888ff59a7f",
-      "balance_wei": "3420418261932982",
-      "balance_eth": 0.003420418261932982
+      "address": "0x2ca2aafc0406cf3beab5cddad5c210db41c9da59",
+      "balance_wei": "2190105216817945",
+      "balance_eth": 0.002190105216817945
     },
     {
       "rank": 66,
-      "address": "0x1a167b5d3aa9ab07ad1b3cbdaa7b69c3de3a20e3",
-      "balance_wei": "2886277633249175",
-      "balance_eth": 0.002886277633249175
+      "address": "0xda239d47ed6858eca91a57be41b3586d74082722",
+      "balance_wei": "1808368084458662",
+      "balance_eth": 0.001808368084458662
     },
     {
       "rank": 67,
-      "address": "0x21db5ce96df3b94a9def892b01f8a5a061630a9e",
-      "balance_wei": "2506064209046798",
-      "balance_eth": 0.002506064209046798
+      "address": "0x4c3eb0aa279a5029b131f976e2ae8a5addf2eb73",
+      "balance_wei": "1786044427895819",
+      "balance_eth": 0.001786044427895819
     },
     {
       "rank": 68,
-      "address": "0xefdee13fef44e89f9c0a45b83e5b5019926356c3",
-      "balance_wei": "2452714314028372",
-      "balance_eth": 0.002452714314028372
+      "address": "0xb31fc4cfbf3787101f009b58085f4dffe3d2a077",
+      "balance_wei": "1712108646940442",
+      "balance_eth": 0.001712108646940442
     },
     {
       "rank": 69,
-      "address": "0x11e53fd84b8f7615e1b3e1962894e1a13fd168b3",
-      "balance_wei": "2357308960675899",
-      "balance_eth": 0.002357308960675899
+      "address": "0x814dc14c4bff61f3883821a6735a6db653231b33",
+      "balance_wei": "1532072707130889",
+      "balance_eth": 0.001532072707130889
     },
     {
       "rank": 70,
-      "address": "0x5d44347313680f47b327b12598690635eb56bebe",
-      "balance_wei": "2342890546820272",
-      "balance_eth": 0.002342890546820272
+      "address": "0xbad66dc540a68c9bd2f939eca64f2c7031787a66",
+      "balance_wei": "1503482876413111",
+      "balance_eth": 0.001503482876413111
     },
     {
       "rank": 71,
-      "address": "0x2ca2aafc0406cf3beab5cddad5c210db41c9da59",
-      "balance_wei": "2232347645462874",
-      "balance_eth": 0.002232347645462874
+      "address": "0xf1a8fcca891009e130d5a66692869ed2a0b01ca7",
+      "balance_wei": "1406812674253360",
+      "balance_eth": 0.00140681267425336
     },
     {
       "rank": 72,
-      "address": "0xda239d47ed6858eca91a57be41b3586d74082722",
-      "balance_wei": "1882088917052262",
-      "balance_eth": 0.001882088917052262
+      "address": "0xcbd19fa9b4dc67f31f2e98e75a0a06ee6bb0f223",
+      "balance_wei": "1388783005167179",
+      "balance_eth": 0.001388783005167179
     },
     {
       "rank": 73,
-      "address": "0x4c3eb0aa279a5029b131f976e2ae8a5addf2eb73",
-      "balance_wei": "1878755260007198",
-      "balance_eth": 0.001878755260007198
+      "address": "0xb6aa18f0e63442ec9f8288eb86294c0a33df4795",
+      "balance_wei": "1380954356488549",
+      "balance_eth": 0.001380954356488549
     },
     {
       "rank": 74,
-      "address": "0xb31fc4cfbf3787101f009b58085f4dffe3d2a077",
-      "balance_wei": "1732645743305046",
-      "balance_eth": 0.001732645743305046
+      "address": "0x5625e613548001d103a58c4d149d4521031332b8",
+      "balance_wei": "1375694805665209",
+      "balance_eth": 0.001375694805665209
     },
     {
       "rank": 75,
-      "address": "0x814dc14c4bff61f3883821a6735a6db653231b33",
-      "balance_wei": "1540446840472859",
-      "balance_eth": 0.001540446840472859
+      "address": "0x5e9ba1ddfa298957f9e54ff2986d4d9e7849152a",
+      "balance_wei": "1286238231188291",
+      "balance_eth": 0.001286238231188291
     },
     {
       "rank": 76,
-      "address": "0xbad66dc540a68c9bd2f939eca64f2c7031787a66",
-      "balance_wei": "1503492280360592",
-      "balance_eth": 0.001503492280360592
+      "address": "0x54fb0f19a148054c4c0987e00285af96b21e259b",
+      "balance_wei": "1213169310532423",
+      "balance_eth": 0.001213169310532423
     },
     {
       "rank": 77,
-      "address": "0xf1a8fcca891009e130d5a66692869ed2a0b01ca7",
-      "balance_wei": "1446800805962171",
-      "balance_eth": 0.001446800805962171
+      "address": "0x97f1f6920de57e3bae390a8492577419f58c90dd",
+      "balance_wei": "975749339350551",
+      "balance_eth": 0.000975749339350551
     },
     {
       "rank": 78,
-      "address": "0xcbd19fa9b4dc67f31f2e98e75a0a06ee6bb0f223",
-      "balance_wei": "1422896106964807",
-      "balance_eth": 0.001422896106964807
+      "address": "0xb03bef1d9659363a9357ab29a05941491accb4ec",
+      "balance_wei": "925936974374384",
+      "balance_eth": 0.000925936974374384
     },
     {
       "rank": 79,
-      "address": "0x5625e613548001d103a58c4d149d4521031332b8",
-      "balance_wei": "1389738425667476",
-      "balance_eth": 0.001389738425667476
+      "address": "0x75fd5e4828b7226ee84b7c8c5b18c8f70647dc4c",
+      "balance_wei": "653495462839708",
+      "balance_eth": 0.000653495462839708
     },
     {
       "rank": 80,
-      "address": "0xb6aa18f0e63442ec9f8288eb86294c0a33df4795",
-      "balance_wei": "1388668847116715",
-      "balance_eth": 0.001388668847116715
+      "address": "0x2a9a8d2b24fc00d3eb5370857316c0ab57e74ecd",
+      "balance_wei": "646094113947910",
+      "balance_eth": 0.00064609411394791
     },
     {
       "rank": 81,
-      "address": "0x5e9ba1ddfa298957f9e54ff2986d4d9e7849152a",
-      "balance_wei": "1353797871526127",
-      "balance_eth": 0.001353797871526127
+      "address": "0x8c4642df65a4eb0c586b8c69956ed85077b7a94a",
+      "balance_wei": "555270812842085",
+      "balance_eth": 0.000555270812842085
     },
     {
       "rank": 82,
-      "address": "0x54fb0f19a148054c4c0987e00285af96b21e259b",
-      "balance_wei": "1276005897843508",
-      "balance_eth": 0.001276005897843508
+      "address": "0x94d4fb08b7d765f760197e2322bfb0c217ab28d1",
+      "balance_wei": "489048539571823",
+      "balance_eth": 0.000489048539571823
     },
     {
       "rank": 83,
-      "address": "0x97f1f6920de57e3bae390a8492577419f58c90dd",
-      "balance_wei": "994454296894653",
-      "balance_eth": 0.000994454296894653
+      "address": "0xb43fa78a75f642d5f40df893a1d1ed0d9869aa3a",
+      "balance_wei": "454375965458459",
+      "balance_eth": 0.000454375965458459
     },
     {
       "rank": 84,
-      "address": "0xb03bef1d9659363a9357ab29a05941491accb4ec",
-      "balance_wei": "931195722006962",
-      "balance_eth": 0.000931195722006962
+      "address": "0x603efad04f2a40049159f09f94655aa485eacf3b",
+      "balance_wei": "442568337907784",
+      "balance_eth": 0.000442568337907784
     },
     {
       "rank": 85,
-      "address": "0x75fd5e4828b7226ee84b7c8c5b18c8f70647dc4c",
-      "balance_wei": "659413796235114",
-      "balance_eth": 0.000659413796235114
+      "address": "0x2c66440dfc093cb5698d54f3c64b64f1a2c6c1c0",
+      "balance_wei": "441996575524939",
+      "balance_eth": 0.000441996575524939
     },
     {
       "rank": 86,
-      "address": "0x2a9a8d2b24fc00d3eb5370857316c0ab57e74ecd",
-      "balance_wei": "649687217744143",
-      "balance_eth": 0.000649687217744143
+      "address": "0x4b4369020c13420b3cd85b33d8952c1bc9a30ed7",
+      "balance_wei": "432092226886799",
+      "balance_eth": 0.000432092226886799
     },
     {
       "rank": 87,
-      "address": "0x8c4642df65a4eb0c586b8c69956ed85077b7a94a",
-      "balance_wei": "559352265208013",
-      "balance_eth": 0.000559352265208013
+      "address": "0xfd26f25d6588b752a90e600aff038a654d64a42c",
+      "balance_wei": "429700639123929",
+      "balance_eth": 0.000429700639123929
     },
     {
       "rank": 88,
-      "address": "0x94d4fb08b7d765f760197e2322bfb0c217ab28d1",
-      "balance_wei": "492377763242900",
-      "balance_eth": 0.0004923777632429
+      "address": "0x721931508df2764fd4f70c53da646cb8aed16ace",
+      "balance_wei": "424729969639179",
+      "balance_eth": 0.000424729969639179
     },
     {
       "rank": 89,
-      "address": "0xb43fa78a75f642d5f40df893a1d1ed0d9869aa3a",
-      "balance_wei": "457728245731624",
-      "balance_eth": 0.000457728245731624
+      "address": "0x79d82de4be9d8203c666e51aa5ab138a2aa460d4",
+      "balance_wei": "413489398612393",
+      "balance_eth": 0.000413489398612393
     },
     {
       "rank": 90,
-      "address": "0x603efad04f2a40049159f09f94655aa485eacf3b",
-      "balance_wei": "447997448958846",
-      "balance_eth": 0.000447997448958846
+      "address": "0x5462a53d1d95594ef8a99fb45634671cea06c858",
+      "balance_wei": "400402249434434",
+      "balance_eth": 0.000400402249434434
     },
     {
       "rank": 91,
-      "address": "0x2c66440dfc093cb5698d54f3c64b64f1a2c6c1c0",
-      "balance_wei": "444589164757273",
-      "balance_eth": 0.000444589164757273
+      "address": "0x8d4fcf8170a20ccc91fab546ee57bd01c930e608",
+      "balance_wei": "347316534592501",
+      "balance_eth": 0.000347316534592501
     },
     {
       "rank": 92,
-      "address": "0x4b4369020c13420b3cd85b33d8952c1bc9a30ed7",
-      "balance_wei": "435182822133256",
-      "balance_eth": 0.000435182822133256
+      "address": "0xb38094d492af4fffff760707f36869713bfb2250",
+      "balance_wei": "335407717888094",
+      "balance_eth": 0.000335407717888094
     },
     {
       "rank": 93,
-      "address": "0xfd26f25d6588b752a90e600aff038a654d64a42c",
-      "balance_wei": "432203806943447",
-      "balance_eth": 0.000432203806943447
+      "address": "0xe9a909e60c7a26892f3f8b7c11817b732315c4d2",
+      "balance_wei": "333764448311652",
+      "balance_eth": 0.000333764448311652
     },
     {
       "rank": 94,
-      "address": "0x721931508df2764fd4f70c53da646cb8aed16ace",
-      "balance_wei": "428234301056474",
-      "balance_eth": 0.000428234301056474
+      "address": "0x68e5820a490ae4a5fb99bbba72c94ae580012a05",
+      "balance_wei": "318108760909393",
+      "balance_eth": 0.000318108760909393
     },
     {
       "rank": 95,
-      "address": "0x79d82de4be9d8203c666e51aa5ab138a2aa460d4",
-      "balance_wei": "420949648673385",
-      "balance_eth": 0.000420949648673385
+      "address": "0xe436cbd3892c6dc3d6c8a3580153e6e0fa613cfc",
+      "balance_wei": "307883389669619",
+      "balance_eth": 0.000307883389669619
     },
     {
       "rank": 96,
-      "address": "0x5462a53d1d95594ef8a99fb45634671cea06c858",
-      "balance_wei": "403284637010080",
-      "balance_eth": 0.00040328463701008
+      "address": "0xdb51a63bbf737cf52bc37abe25ce1cf26ca6cfa9",
+      "balance_wei": "305349485956318",
+      "balance_eth": 0.000305349485956318
     },
     {
       "rank": 97,
-      "address": "0x8d4fcf8170a20ccc91fab546ee57bd01c930e608",
-      "balance_wei": "349388838794435",
-      "balance_eth": 0.000349388838794435
+      "address": "0x7270cd4202cbe44c8eec06b2b0f103420f3d7da1",
+      "balance_wei": "296415847300618",
+      "balance_eth": 0.000296415847300618
     },
     {
       "rank": 98,
-      "address": "0xb38094d492af4fffff760707f36869713bfb2250",
-      "balance_wei": "337792482093580",
-      "balance_eth": 0.00033779248209358
+      "address": "0x5db7f0aca05c3affaba5562039cc85807a687a59",
+      "balance_wei": "287675795367124",
+      "balance_eth": 0.000287675795367124
     },
     {
       "rank": 99,
-      "address": "0xe9a909e60c7a26892f3f8b7c11817b732315c4d2",
-      "balance_wei": "335850284499152",
-      "balance_eth": 0.000335850284499152
+      "address": "0xb67b71def8ce6eb0f1a5b707142492de00ad24ef",
+      "balance_wei": "284105589406567",
+      "balance_eth": 0.000284105589406567
     },
     {
       "rank": 100,
-      "address": "0x6f3793dc982cb952016e498b8df45a111fa04489",
-      "balance_wei": "330972363732634",
-      "balance_eth": 0.000330972363732634,
-      "claimed": true
+      "address": "0xc4563cfa674684ad4393ba6f1d5886a8e6a741c0",
+      "balance_wei": "281319718256707",
+      "balance_eth": 0.000281319718256707
     },
     {
       "rank": 101,
-      "address": "0x68e5820a490ae4a5fb99bbba72c94ae580012a05",
-      "balance_wei": "320229937951438",
-      "balance_eth": 0.000320229937951438
+      "address": "0x53943b4b05af138dd61ff957835b288d30cb8f0d",
+      "balance_wei": "262939636353005",
+      "balance_eth": 0.000262939636353005
     },
     {
       "rank": 102,
-      "address": "0xe436cbd3892c6dc3d6c8a3580153e6e0fa613cfc",
-      "balance_wei": "309491090362956",
-      "balance_eth": 0.000309491090362956
+      "address": "0x4f92088b4afd973d9f026ad4bfccb37c81b92dcb",
+      "balance_wei": "252115123890521",
+      "balance_eth": 0.000252115123890521
     },
     {
       "rank": 103,
-      "address": "0xdb51a63bbf737cf52bc37abe25ce1cf26ca6cfa9",
-      "balance_wei": "307085039160656",
-      "balance_eth": 0.000307085039160656
+      "address": "0x6f75f9e1a7718cdfa8c1553fd30522182e66cf0b",
+      "balance_wei": "249717499033644",
+      "balance_eth": 0.000249717499033644
     },
     {
       "rank": 104,
-      "address": "0x7270cd4202cbe44c8eec06b2b0f103420f3d7da1",
-      "balance_wei": "298652607969687",
-      "balance_eth": 0.000298652607969687
+      "address": "0x1dff003e16e93823cdb91e20bfd1d31ad05b6224",
+      "balance_wei": "248164971952680",
+      "balance_eth": 0.00024816497195268
     },
     {
       "rank": 105,
-      "address": "0x5db7f0aca05c3affaba5562039cc85807a687a59",
-      "balance_wei": "289853509606299",
-      "balance_eth": 0.000289853509606299
+      "address": "0x862412dd2d38f649041828e19aa2546f3e4d5ddf",
+      "balance_wei": "246068791880654",
+      "balance_eth": 0.000246068791880654
     },
     {
       "rank": 106,
-      "address": "0xb67b71def8ce6eb0f1a5b707142492de00ad24ef",
-      "balance_wei": "285726927457629",
-      "balance_eth": 0.000285726927457629
+      "address": "0x1a8f075607d3e7b94897d8b3eaee076262174695",
+      "balance_wei": "243387785575899",
+      "balance_eth": 0.000243387785575899
     },
     {
       "rank": 107,
-      "address": "0xc4563cfa674684ad4393ba6f1d5886a8e6a741c0",
-      "balance_wei": "282857381529160",
-      "balance_eth": 0.00028285738152916
+      "address": "0xd3e9660987f791951ddb769c3adf42227e787676",
+      "balance_wei": "240609279758905",
+      "balance_eth": 0.000240609279758905
     },
     {
       "rank": 108,
-      "address": "0x53943b4b05af138dd61ff957835b288d30cb8f0d",
-      "balance_wei": "264392216868375",
-      "balance_eth": 0.000264392216868375
+      "address": "0xcbea67e8095e1c5cd7bf15884a572effea88adb7",
+      "balance_wei": "236228794270422",
+      "balance_eth": 0.000236228794270422
     },
     {
       "rank": 109,
-      "address": "0x4f92088b4afd973d9f026ad4bfccb37c81b92dcb",
-      "balance_wei": "259557526856241",
-      "balance_eth": 0.000259557526856241
+      "address": "0x46d59f5a3c9e7e98b1fb2b796e5ce3c2dcc8b1fe",
+      "balance_wei": "231854937297863",
+      "balance_eth": 0.000231854937297863
     },
     {
       "rank": 110,
-      "address": "0x6f75f9e1a7718cdfa8c1553fd30522182e66cf0b",
-      "balance_wei": "251109828139311",
-      "balance_eth": 0.000251109828139311
+      "address": "0x8b79290b85feecea0fffb2a1f9f8d15f63c7439c",
+      "balance_wei": "230108203302354",
+      "balance_eth": 0.000230108203302354
     },
     {
       "rank": 111,
-      "address": "0x1dff003e16e93823cdb91e20bfd1d31ad05b6224",
-      "balance_wei": "250101854169902",
-      "balance_eth": 0.000250101854169902
+      "address": "0xed0622c3f54c44677bd993790a2a893fdd327fb7",
+      "balance_wei": "224535091785851",
+      "balance_eth": 0.000224535091785851
     },
     {
       "rank": 112,
-      "address": "0x862412dd2d38f649041828e19aa2546f3e4d5ddf",
-      "balance_wei": "247972292162503",
-      "balance_eth": 0.000247972292162503
+      "address": "0xe71a44cd09839024810217a1ec4077aa4d595f4e",
+      "balance_wei": "212389374113584",
+      "balance_eth": 0.000212389374113584
     },
     {
       "rank": 113,
-      "address": "0xcbea67e8095e1c5cd7bf15884a572effea88adb7",
-      "balance_wei": "246042543774176",
-      "balance_eth": 0.000246042543774176
+      "address": "0x008ca4f1ba79d1a265617c6206d7884ee8108a78",
+      "balance_wei": "201144045965047",
+      "balance_eth": 0.000201144045965047
     },
     {
       "rank": 114,
-      "address": "0x1a8f075607d3e7b94897d8b3eaee076262174695",
-      "balance_wei": "245361182639355",
-      "balance_eth": 0.000245361182639355
+      "address": "0xac58839f8bce669f54fd1af6a35c599b1fe9e217",
+      "balance_wei": "189117637152708",
+      "balance_eth": 0.000189117637152708
     },
     {
       "rank": 115,
-      "address": "0xd3e9660987f791951ddb769c3adf42227e787676",
-      "balance_wei": "243095832795231",
-      "balance_eth": 0.000243095832795231
+      "address": "0xb3140651fb78ff9bbe66f94a413b4f6924e4ebfb",
+      "balance_wei": "186441041078740",
+      "balance_eth": 0.00018644104107874
     },
     {
       "rank": 116,
-      "address": "0x46d59f5a3c9e7e98b1fb2b796e5ce3c2dcc8b1fe",
-      "balance_wei": "233144501812957",
-      "balance_eth": 0.000233144501812957
+      "address": "0x1b20935dc9db5601cf7574edc68bd8f613b8fe7a",
+      "balance_wei": "185357346259472",
+      "balance_eth": 0.000185357346259472
     },
     {
       "rank": 117,
-      "address": "0x8b79290b85feecea0fffb2a1f9f8d15f63c7439c",
-      "balance_wei": "231387471656679",
-      "balance_eth": 0.000231387471656679
+      "address": "0x5cdd5253dc20442d94b6b5b06e6db5ec3eb6031b",
+      "balance_wei": "184100480067904",
+      "balance_eth": 0.000184100480067904
     },
     {
       "rank": 118,
-      "address": "0xed0622c3f54c44677bd993790a2a893fdd327fb7",
-      "balance_wei": "226568566623972",
-      "balance_eth": 0.000226568566623972
+      "address": "0x57b672f672d8ce6dbfa453a8d02f3e07e90636e2",
+      "balance_wei": "178136283347335",
+      "balance_eth": 0.000178136283347335
     },
     {
       "rank": 119,
-      "address": "0xe71a44cd09839024810217a1ec4077aa4d595f4e",
-      "balance_wei": "223400272794761",
-      "balance_eth": 0.000223400272794761
+      "address": "0x26d8627dbff586a3b769f34daad6085ef13b2978",
+      "balance_wei": "176083936229759",
+      "balance_eth": 0.000176083936229759
     },
     {
       "rank": 120,
-      "address": "0x008ca4f1ba79d1a265617c6206d7884ee8108a78",
-      "balance_wei": "202369935656120",
-      "balance_eth": 0.00020236993565612
+      "address": "0x87923e3af718dd01f37f8d7f3cabe4b0c5504189",
+      "balance_wei": "164550385384757",
+      "balance_eth": 0.000164550385384757
     },
     {
       "rank": 121,
-      "address": "0xac58839f8bce669f54fd1af6a35c599b1fe9e217",
-      "balance_wei": "199391329940156",
-      "balance_eth": 0.000199391329940156
+      "address": "0x059f9347dba4f2c828d7968ac30335bfcd6dbfd6",
+      "balance_wei": "162168233355302",
+      "balance_eth": 0.000162168233355302
     },
     {
       "rank": 122,
-      "address": "0xf9641ddbb70c524f3a82d29a03e92914ac2055f6",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "claimed": true
+      "address": "0xc28a077d466914348a6aa35ce7fa33549ad44d4b",
+      "balance_wei": "158544098450099",
+      "balance_eth": 0.000158544098450099
     },
     {
       "rank": 123,
-      "address": "0xb3140651fb78ff9bbe66f94a413b4f6924e4ebfb",
-      "balance_wei": "187814527053278",
-      "balance_eth": 0.000187814527053278
+      "address": "0x2d4c1a1b512ca261ba389741be2d53f17d5f5771",
+      "balance_wei": "157520677398373",
+      "balance_eth": 0.000157520677398373
     },
     {
       "rank": 124,
-      "address": "0x1b20935dc9db5601cf7574edc68bd8f613b8fe7a",
-      "balance_wei": "187483717058210",
-      "balance_eth": 0.00018748371705821
+      "address": "0xcd7343fa3e8b3d4a649f2f5c7fd909593c838fe7",
+      "balance_wei": "151195586618100",
+      "balance_eth": 0.0001511955866181
     },
     {
       "rank": 125,
-      "address": "0x5cdd5253dc20442d94b6b5b06e6db5ec3eb6031b",
-      "balance_wei": "185247516296635",
-      "balance_eth": 0.000185247516296635
+      "address": "0x925476687d605fe866bd756f8cba02d4a789f1fa",
+      "balance_wei": "149455718220883",
+      "balance_eth": 0.000149455718220883
     },
     {
       "rank": 126,
-      "address": "0x57b672f672d8ce6dbfa453a8d02f3e07e90636e2",
-      "balance_wei": "179520508080110",
-      "balance_eth": 0.00017952050808011
+      "address": "0x41e8cee8068eb7344d4c61304db643e68b1b7155",
+      "balance_wei": "148312229537219",
+      "balance_eth": 0.000148312229537219
     },
     {
       "rank": 127,
-      "address": "0x26d8627dbff586a3b769f34daad6085ef13b2978",
-      "balance_wei": "177002104092543",
-      "balance_eth": 0.000177002104092543
+      "address": "0x53f5a12a6312ce573540a135be9207685a62f820",
+      "balance_wei": "145319198599138",
+      "balance_eth": 0.000145319198599138
     },
     {
       "rank": 128,
-      "address": "0x87923e3af718dd01f37f8d7f3cabe4b0c5504189",
-      "balance_wei": "165727863004167",
-      "balance_eth": 0.000165727863004167
+      "address": "0xe9102131294b0af52759dc5a56e76e196d91b14e",
+      "balance_wei": "142012528721829",
+      "balance_eth": 0.000142012528721829
     },
     {
       "rank": 129,
-      "address": "0xc28a077d466914348a6aa35ce7fa33549ad44d4b",
-      "balance_wei": "165436854325580",
-      "balance_eth": 0.00016543685432558
+      "address": "0x9f3fd63fafef3a0fa7df45f801d55c519b22203b",
+      "balance_wei": "139714579275916",
+      "balance_eth": 0.000139714579275916
     },
     {
       "rank": 130,
-      "address": "0x059f9347dba4f2c828d7968ac30335bfcd6dbfd6",
-      "balance_wei": "163091913998237",
-      "balance_eth": 0.000163091913998237
+      "address": "0x45969056002faf220e505bcd39fee1d1a7c8ab15",
+      "balance_wei": "132306793289816",
+      "balance_eth": 0.000132306793289816
     },
     {
       "rank": 131,
-      "address": "0x2d4c1a1b512ca261ba389741be2d53f17d5f5771",
-      "balance_wei": "158376436867029",
-      "balance_eth": 0.000158376436867029
+      "address": "0xe1e133570451e5481d111bef2bdbf3f2fab07b14",
+      "balance_wei": "128497158636713",
+      "balance_eth": 0.000128497158636713
     },
     {
       "rank": 132,
-      "address": "0x925476687d605fe866bd756f8cba02d4a789f1fa",
-      "balance_wei": "152272225096329",
-      "balance_eth": 0.000152272225096329
+      "address": "0x10d950c118b46e57ea4e5285723954a14687ed2e",
+      "balance_wei": "126716412865358",
+      "balance_eth": 0.000126716412865358
     },
     {
       "rank": 133,
-      "address": "0xcd7343fa3e8b3d4a649f2f5c7fd909593c838fe7",
-      "balance_wei": "152036147141527",
-      "balance_eth": 0.000152036147141527
+      "address": "0xf0e6d16c487dbf36e357bc880e53ffd3b80722ab",
+      "balance_wei": "121689603632575",
+      "balance_eth": 0.000121689603632575
     },
     {
       "rank": 134,
-      "address": "0x41e8cee8068eb7344d4c61304db643e68b1b7155",
-      "balance_wei": "149203926779629",
-      "balance_eth": 0.000149203926779629
+      "address": "0x80762e0955b2929ca879696d1e2011a9adb774c7",
+      "balance_wei": "120311683235577",
+      "balance_eth": 0.000120311683235577
     },
     {
       "rank": 135,
-      "address": "0x53f5a12a6312ce573540a135be9207685a62f820",
-      "balance_wei": "146415050274391",
-      "balance_eth": 0.000146415050274391
+      "address": "0x0a09bc7febfe50b3ecc595dc7ab1e82a0e13d011",
+      "balance_wei": "116618741857939",
+      "balance_eth": 0.000116618741857939
     },
     {
       "rank": 136,
-      "address": "0x9f3fd63fafef3a0fa7df45f801d55c519b22203b",
-      "balance_wei": "144334528208845",
-      "balance_eth": 0.000144334528208845
+      "address": "0x93131eeb067d550f0b38c33ec30dd28c806c2f43",
+      "balance_wei": "115081796284446",
+      "balance_eth": 0.000115081796284446
     },
     {
       "rank": 137,
-      "address": "0xe9102131294b0af52759dc5a56e76e196d91b14e",
-      "balance_wei": "143195819401761",
-      "balance_eth": 0.000143195819401761
+      "address": "0xa4cf69add1e97e25c54ac42e24e2a5a6bd41e3f7",
+      "balance_wei": "111184860816421",
+      "balance_eth": 0.000111184860816421
     },
     {
       "rank": 138,
-      "address": "0x45969056002faf220e505bcd39fee1d1a7c8ab15",
-      "balance_wei": "133012455464014",
-      "balance_eth": 0.000133012455464014
+      "address": "0x315e380e81ab4c7e56f1de8a6f9688947b04d2f5",
+      "balance_wei": "111094887458959",
+      "balance_eth": 0.000111094887458959
     },
     {
       "rank": 139,
-      "address": "0xe1e133570451e5481d111bef2bdbf3f2fab07b14",
-      "balance_wei": "129497349773695",
-      "balance_eth": 0.000129497349773695
+      "address": "0x41fe3738b503cbafd01c1fd8dd66b7fe6ec11b01",
+      "balance_wei": "110865525256629",
+      "balance_eth": 0.000110865525256629
     },
     {
       "rank": 140,
-      "address": "0x10d950c118b46e57ea4e5285723954a14687ed2e",
-      "balance_wei": "127426101389114",
-      "balance_eth": 0.000127426101389114
+      "address": "0xbf1750561f87361128c57923b4baacb644ac2140",
+      "balance_wei": "110206446574665",
+      "balance_eth": 0.000110206446574665
     },
     {
       "rank": 141,
-      "address": "0xf0e6d16c487dbf36e357bc880e53ffd3b80722ab",
-      "balance_wei": "127396325226088",
-      "balance_eth": 0.000127396325226088
+      "address": "0x3af1a6ba0dbb4008aed71c625d283fff98590708",
+      "balance_wei": "103514733184661",
+      "balance_eth": 0.000103514733184661
     },
     {
       "rank": 142,
-      "address": "0x80762e0955b2929ca879696d1e2011a9adb774c7",
-      "balance_wei": "121431414630430",
-      "balance_eth": 0.00012143141463043
+      "address": "0x846dedb19b105edafac2c9410fa2b5e73b596a14",
+      "balance_wei": "103420901924707",
+      "balance_eth": 0.000103420901924707
     },
     {
       "rank": 143,
-      "address": "0x0a09bc7febfe50b3ecc595dc7ab1e82a0e13d011",
-      "balance_wei": "117927269663279",
-      "balance_eth": 0.000117927269663279
+      "address": "0x6b2054150e98e3fd459f046dbd29cdec37c984d6",
+      "balance_wei": "102719993960440",
+      "balance_eth": 0.00010271999396044
     },
     {
       "rank": 144,
-      "address": "0x93131eeb067d550f0b38c33ec30dd28c806c2f43",
-      "balance_wei": "117230743659409",
-      "balance_eth": 0.000117230743659409
+      "address": "0xfbaae0f8ff8541194daf1221ac39e78ebb3b3cad",
+      "balance_wei": "100282338664305",
+      "balance_eth": 0.000100282338664305
     },
     {
       "rank": 145,
-      "address": "0xa4cf69add1e97e25c54ac42e24e2a5a6bd41e3f7",
-      "balance_wei": "115311327782583",
-      "balance_eth": 0.000115311327782583
+      "address": "0xf85b9a2e17ff7f43ef0ab7133fc1eda0342bd742",
+      "balance_wei": "99646871474297",
+      "balance_eth": 9.9646871474297e-05
     },
     {
       "rank": 146,
-      "address": "0x41fe3738b503cbafd01c1fd8dd66b7fe6ec11b01",
-      "balance_wei": "112903430835918",
-      "balance_eth": 0.000112903430835918
+      "address": "0x5138240e96360ad64010c27eb0c685a8b2ede4f2",
+      "balance_wei": "98674142782348",
+      "balance_eth": 9.8674142782348e-05
     },
     {
       "rank": 147,
-      "address": "0xbf1750561f87361128c57923b4baacb644ac2140",
-      "balance_wei": "112427741333043",
-      "balance_eth": 0.000112427741333043
+      "address": "0x5abf99123904c0e4376d3c9ab5f2ee8c5b9f2f92",
+      "balance_wei": "97917321539805",
+      "balance_eth": 9.7917321539805e-05
     },
     {
       "rank": 148,
-      "address": "0x315e380e81ab4c7e56f1de8a6f9688947b04d2f5",
-      "balance_wei": "111968312948391",
-      "balance_eth": 0.000111968312948391
+      "address": "0xd47df21207181152dffc749eb3a66d8d91eb204a",
+      "balance_wei": "96526460100787",
+      "balance_eth": 9.6526460100787e-05
     },
     {
       "rank": 149,
-      "address": "0x3af1a6ba0dbb4008aed71c625d283fff98590708",
-      "balance_wei": "105662252091786",
-      "balance_eth": 0.000105662252091786
+      "address": "0xe910aadef7fdc9021bbdc5d45724e9313ffa6550",
+      "balance_wei": "92297287719725",
+      "balance_eth": 9.2297287719725e-05
     },
     {
       "rank": 150,
-      "address": "0x846dedb19b105edafac2c9410fa2b5e73b596a14",
-      "balance_wei": "104493828615463",
-      "balance_eth": 0.000104493828615463
+      "address": "0x9ccc78fd6fcdec258b581eea4c7f3642f1a3501b",
+      "balance_wei": "91997857362312",
+      "balance_eth": 9.1997857362312e-05
     },
     {
       "rank": 151,
-      "address": "0x6b2054150e98e3fd459f046dbd29cdec37c984d6",
-      "balance_wei": "103859521821790",
-      "balance_eth": 0.00010385952182179
+      "address": "0x4ec4349727a452855bdfea32775cde9a6d4d10da",
+      "balance_wei": "91700375540438",
+      "balance_eth": 9.1700375540438e-05
     },
     {
       "rank": 152,
-      "address": "0xfbaae0f8ff8541194daf1221ac39e78ebb3b3cad",
-      "balance_wei": "101873017665650",
-      "balance_eth": 0.00010187301766565
+      "address": "0x902e545a066f7d36e852514c3ebdfb545feed9a8",
+      "balance_wei": "90910859656760",
+      "balance_eth": 9.091085965676e-05
     },
     {
       "rank": 153,
-      "address": "0xf85b9a2e17ff7f43ef0ab7133fc1eda0342bd742",
-      "balance_wei": "101591682195412",
-      "balance_eth": 0.000101591682195412
+      "address": "0xadad35fc8a3086f1b67f0708032e27b013a454fd",
+      "balance_wei": "89245549922621",
+      "balance_eth": 8.9245549922621e-05
     },
     {
       "rank": 154,
-      "address": "0x5138240e96360ad64010c27eb0c685a8b2ede4f2",
-      "balance_wei": "99244328925727",
-      "balance_eth": 0.000099244328925727
+      "address": "0x35c04dd71b72b1bc34c72e78639cc472b9168608",
+      "balance_wei": "88960588894293",
+      "balance_eth": 8.8960588894293e-05
     },
     {
       "rank": 155,
-      "address": "0x5abf99123904c0e4376d3c9ab5f2ee8c5b9f2f92",
-      "balance_wei": "98976623009472",
-      "balance_eth": 0.000098976623009472
+      "address": "0xca0b7483fb2f5f3b23496846b9bd48d75eafc31b",
+      "balance_wei": "88451965778465",
+      "balance_eth": 8.8451965778465e-05
     },
     {
       "rank": 156,
-      "address": "0xd47df21207181152dffc749eb3a66d8d91eb204a",
-      "balance_wei": "97064655898008",
-      "balance_eth": 0.000097064655898008
+      "address": "0x9cf9af44563698195bf62f9dc423ab73b56e6516",
+      "balance_wei": "88289417780798",
+      "balance_eth": 8.8289417780798e-05
     },
     {
       "rank": 157,
-      "address": "0xe910aadef7fdc9021bbdc5d45724e9313ffa6550",
-      "balance_wei": "93787032063761",
-      "balance_eth": 0.000093787032063761
+      "address": "0x3f3212b4561095992462a946cff3320575f21b14",
+      "balance_wei": "86146278888829",
+      "balance_eth": 8.6146278888829e-05
     },
     {
       "rank": 158,
-      "address": "0x9ccc78fd6fcdec258b581eea4c7f3642f1a3501b",
-      "balance_wei": "92528594765934",
-      "balance_eth": 0.000092528594765934
+      "address": "0x7441bdaae80b6c09d132f7f9390d09fc3591c813",
+      "balance_wei": "84126262514381",
+      "balance_eth": 8.4126262514381e-05
     },
     {
       "rank": 159,
-      "address": "0x4ec4349727a452855bdfea32775cde9a6d4d10da",
-      "balance_wei": "92202403471183",
-      "balance_eth": 0.000092202403471183
+      "address": "0xab46605ecf6d219966a066676e0d885c22f92d79",
+      "balance_wei": "83927005267357",
+      "balance_eth": 8.3927005267357e-05
     },
     {
       "rank": 160,
-      "address": "0x902e545a066f7d36e852514c3ebdfb545feed9a8",
-      "balance_wei": "91629769992815",
-      "balance_eth": 0.000091629769992815
+      "address": "0xf75908edf0da3ca5cb4c04a8290ee4812bd2342c",
+      "balance_wei": "81981675848188",
+      "balance_eth": 8.1981675848188e-05
     },
     {
       "rank": 161,
-      "address": "0xadad35fc8a3086f1b67f0708032e27b013a454fd",
-      "balance_wei": "90344079974078",
-      "balance_eth": 0.000090344079974078
+      "address": "0xecbf5a8947e63d8e6760f3fd5e413983ef595b71",
+      "balance_wei": "81215078096106",
+      "balance_eth": 8.1215078096106e-05
     },
     {
       "rank": 162,
-      "address": "0x35c04dd71b72b1bc34c72e78639cc472b9168608",
-      "balance_wei": "89870836266090",
-      "balance_eth": 0.00008987083626609
+      "address": "0xbe7dd78bc41b4ba7f78535b98c052528e2c40259",
+      "balance_wei": "79233297978731",
+      "balance_eth": 7.9233297978731e-05
     },
     {
       "rank": 163,
-      "address": "0xca0b7483fb2f5f3b23496846b9bd48d75eafc31b",
-      "balance_wei": "89000742833125",
-      "balance_eth": 0.000089000742833125
+      "address": "0xffac21425df6a9248aee309bf1fe9bcffe1d2554",
+      "balance_wei": "75218660841323",
+      "balance_eth": 7.5218660841323e-05
     },
     {
       "rank": 164,
-      "address": "0x9cf9af44563698195bf62f9dc423ab73b56e6516",
-      "balance_wei": "88958054752119",
-      "balance_eth": 0.000088958054752119
+      "address": "0x9325eafe32eba5aa10787143ea5bc3438a7f6d2b",
+      "balance_wei": "74812549242219",
+      "balance_eth": 7.4812549242219e-05
     },
     {
       "rank": 165,
-      "address": "0x3f3212b4561095992462a946cff3320575f21b14",
-      "balance_wei": "87870762691896",
-      "balance_eth": 0.000087870762691896
+      "address": "0xd7a1bb26611eb6421fa581fa5552e046d2825051",
+      "balance_wei": "73791623761201",
+      "balance_eth": 7.3791623761201e-05
     },
     {
       "rank": 166,
-      "address": "0xab46605ecf6d219966a066676e0d885c22f92d79",
-      "balance_wei": "85003250480353",
-      "balance_eth": 0.000085003250480353
+      "address": "0xd0aaeb890910dab1827eecc81cb4eb82b7f1214f",
+      "balance_wei": "73532806165888",
+      "balance_eth": 7.3532806165888e-05
     },
     {
       "rank": 167,
-      "address": "0x7441bdaae80b6c09d132f7f9390d09fc3591c813",
-      "balance_wei": "84786048896511",
-      "balance_eth": 0.000084786048896511
+      "address": "0xa96c206f11a94a7b9dc341ca44eaa831a264716f",
+      "balance_wei": "72613274551872",
+      "balance_eth": 7.2613274551872e-05
     },
     {
       "rank": 168,
-      "address": "0xf75908edf0da3ca5cb4c04a8290ee4812bd2342c",
-      "balance_wei": "83528390889871",
-      "balance_eth": 0.000083528390889871
+      "address": "0x7edbb174a98f1411ca890ca024356850e866871a",
+      "balance_wei": "72059826120298",
+      "balance_eth": 7.2059826120298e-05
     },
     {
       "rank": 169,
-      "address": "0xecbf5a8947e63d8e6760f3fd5e413983ef595b71",
-      "balance_wei": "81967809081721",
-      "balance_eth": 0.000081967809081721
+      "address": "0x19e361e3cf55bad433ed107997728849b172a139",
+      "balance_wei": "71829929271144",
+      "balance_eth": 7.1829929271144e-05
     },
     {
       "rank": 170,
-      "address": "0xbe7dd78bc41b4ba7f78535b98c052528e2c40259",
-      "balance_wei": "80746974637302",
-      "balance_eth": 0.000080746974637302
+      "address": "0x4f0c457e5c9ec2d49ec1e2a7e75e47bc1e05c947",
+      "balance_wei": "71803856011681",
+      "balance_eth": 7.1803856011681e-05
     },
     {
       "rank": 171,
-      "address": "0xffac21425df6a9248aee309bf1fe9bcffe1d2554",
-      "balance_wei": "76665297172234",
-      "balance_eth": 0.000076665297172234
+      "address": "0x71009e9e4e5e68e77ecc7ef2f2e95cbd98c6e696",
+      "balance_wei": "68651421621280",
+      "balance_eth": 6.865142162128e-05
     },
     {
       "rank": 172,
-      "address": "0x9325eafe32eba5aa10787143ea5bc3438a7f6d2b",
-      "balance_wei": "76282814494802",
-      "balance_eth": 0.000076282814494802
+      "address": "0x2afe21ec5114339922d38546a3be7a0b871d3a0d",
+      "balance_wei": "65712682215128",
+      "balance_eth": 6.5712682215128e-05
     },
     {
       "rank": 173,
-      "address": "0xd0aaeb890910dab1827eecc81cb4eb82b7f1214f",
-      "balance_wei": "76041031010683",
-      "balance_eth": 0.000076041031010683
+      "address": "0x8ce6e1a223b329a76e8b5e696edc562aabb349e1",
+      "balance_wei": "63794112113116",
+      "balance_eth": 6.3794112113116e-05
     },
     {
       "rank": 174,
-      "address": "0xd7a1bb26611eb6421fa581fa5552e046d2825051",
-      "balance_wei": "74232074988378",
-      "balance_eth": 0.000074232074988378
+      "address": "0x377bd241f3de7b255e0e15080804d907da6f7659",
+      "balance_wei": "62591443653924",
+      "balance_eth": 6.2591443653924e-05
     },
     {
       "rank": 175,
-      "address": "0x19e361e3cf55bad433ed107997728849b172a139",
-      "balance_wei": "74114339905455",
-      "balance_eth": 0.000074114339905455
+      "address": "0xf243121fd2fadc4f9e0d85ab2ff490e261461b34",
+      "balance_wei": "62485914183513",
+      "balance_eth": 6.2485914183513e-05
     },
     {
       "rank": 176,
-      "address": "0xa96c206f11a94a7b9dc341ca44eaa831a264716f",
-      "balance_wei": "72618548819751",
-      "balance_eth": 0.000072618548819751
+      "address": "0x95157ab8d5ac828ac6c329d97634df6f8ef35d58",
+      "balance_wei": "62006925357458",
+      "balance_eth": 6.2006925357458e-05
     },
     {
       "rank": 177,
-      "address": "0x7edbb174a98f1411ca890ca024356850e866871a",
-      "balance_wei": "72566030832882",
-      "balance_eth": 0.000072566030832882
+      "address": "0xbebc03c1045e614449645d2af04721bed2f15c7d",
+      "balance_wei": "61662655374900",
+      "balance_eth": 6.16626553749e-05
     },
     {
       "rank": 178,
-      "address": "0x4f0c457e5c9ec2d49ec1e2a7e75e47bc1e05c947",
-      "balance_wei": "72387022245723",
-      "balance_eth": 0.000072387022245723
+      "address": "0x2df5671c284d185032f7c2ffb1a6067ed4d32413",
+      "balance_wei": "61212516394473",
+      "balance_eth": 6.1212516394473e-05
     },
     {
       "rank": 179,
-      "address": "0x71009e9e4e5e68e77ecc7ef2f2e95cbd98c6e696",
-      "balance_wei": "69138690433987",
-      "balance_eth": 0.000069138690433987
+      "address": "0x3d89cd034539f6bdd0bed238a39bd3044bbad7cb",
+      "balance_wei": "60675573593399",
+      "balance_eth": 6.0675573593399e-05
     },
     {
       "rank": 180,
-      "address": "0x2afe21ec5114339922d38546a3be7a0b871d3a0d",
-      "balance_wei": "67685376739345",
-      "balance_eth": 0.000067685376739345
+      "address": "0x2dd35e7a6f5fcc28d146c04be641f969f6d1e403",
+      "balance_wei": "59734436003625",
+      "balance_eth": 5.9734436003625e-05
     },
     {
       "rank": 181,
-      "address": "0x8ce6e1a223b329a76e8b5e696edc562aabb349e1",
-      "balance_wei": "64838827440924",
-      "balance_eth": 0.000064838827440924
+      "address": "0xfe088695927cd9d777ce83e5e040c2a036ce5462",
+      "balance_wei": "59402342087343",
+      "balance_eth": 5.9402342087343e-05
     },
     {
       "rank": 182,
-      "address": "0x377bd241f3de7b255e0e15080804d907da6f7659",
-      "balance_wei": "64669510490764",
-      "balance_eth": 0.000064669510490764
+      "address": "0x658f225989f6406aed8ef5a054e493b3a1eabcdf",
+      "balance_wei": "59069489071971",
+      "balance_eth": 5.9069489071971e-05
     },
     {
       "rank": 183,
-      "address": "0xb3ba0514fd521b52cf05fc192702dca11bfd6b01",
-      "balance_wei": "64579334012073",
-      "balance_eth": 0.000064579334012073
+      "address": "0xd0c53d06771cd2a8a5b7089cccfb1009f98ae558",
+      "balance_wei": "56427663145458",
+      "balance_eth": 5.6427663145458e-05
     },
     {
       "rank": 184,
-      "address": "0xf243121fd2fadc4f9e0d85ab2ff490e261461b34",
-      "balance_wei": "64394057802830",
-      "balance_eth": 0.00006439405780283
+      "address": "0xaabf513981ea9a3731424212e260cdfc76aeacb0",
+      "balance_wei": "56147651032587",
+      "balance_eth": 5.6147651032587e-05
     },
     {
       "rank": 185,
-      "address": "0xbebc03c1045e614449645d2af04721bed2f15c7d",
-      "balance_wei": "62918221890402",
-      "balance_eth": 0.000062918221890402
+      "address": "0xb8730a0b25a400577eb63daa2f137f5e9985b99b",
+      "balance_wei": "56046425925948",
+      "balance_eth": 5.6046425925948e-05
     },
     {
       "rank": 186,
-      "address": "0x95157ab8d5ac828ac6c329d97634df6f8ef35d58",
-      "balance_wei": "62471401216966",
-      "balance_eth": 0.000062471401216966
+      "address": "0x927f59a7200dc25c27ff8cbb98f47378c8e7b708",
+      "balance_wei": "55923397231313",
+      "balance_eth": 5.5923397231313e-05
     },
     {
       "rank": 187,
-      "address": "0x2df5671c284d185032f7c2ffb1a6067ed4d32413",
-      "balance_wei": "61949131227499",
-      "balance_eth": 0.000061949131227499
+      "address": "0x44af703bf1f0c5a55c996ab940b72cd1f3b17c3f",
+      "balance_wei": "55327300304028",
+      "balance_eth": 5.5327300304028e-05
     },
     {
       "rank": 188,
-      "address": "0x2dd35e7a6f5fcc28d146c04be641f969f6d1e403",
-      "balance_wei": "61571517437866",
-      "balance_eth": 0.000061571517437866
+      "address": "0xaf18fae557b0742c546541fefb5445d941390988",
+      "balance_wei": "53924284691312",
+      "balance_eth": 5.3924284691312e-05
     },
     {
       "rank": 189,
-      "address": "0x3d89cd034539f6bdd0bed238a39bd3044bbad7cb",
-      "balance_wei": "61035036176113",
-      "balance_eth": 0.000061035036176113
+      "address": "0xa1e865e3ea4623b7f2dc720d15940e4b4c52b7e6",
+      "balance_wei": "53482079004084",
+      "balance_eth": 5.3482079004084e-05
     },
     {
       "rank": 190,
-      "address": "0xfe088695927cd9d777ce83e5e040c2a036ce5462",
-      "balance_wei": "60517487212203",
-      "balance_eth": 0.000060517487212203
+      "address": "0x241735ae906b8e4c92ab8a5e1bc6ad739fc8f57b",
+      "balance_wei": "52662324613922",
+      "balance_eth": 5.2662324613922e-05
     },
     {
       "rank": 191,
-      "address": "0x658f225989f6406aed8ef5a054e493b3a1eabcdf",
-      "balance_wei": "60142192524731",
-      "balance_eth": 0.000060142192524731
+      "address": "0xee804b030f5f5f38597f148619163224ac88e2bd",
+      "balance_wei": "52581615414047",
+      "balance_eth": 5.2581615414047e-05
     },
     {
       "rank": 192,
-      "address": "0xd0c53d06771cd2a8a5b7089cccfb1009f98ae558",
-      "balance_wei": "57447764701477",
-      "balance_eth": 0.000057447764701477
+      "address": "0x63b4a922c0d94d65d3d7ede0048668f8dfa7b5de",
+      "balance_wei": "51715900563553",
+      "balance_eth": 5.1715900563553e-05
     },
     {
       "rank": 193,
-      "address": "0xaabf513981ea9a3731424212e260cdfc76aeacb0",
-      "balance_wei": "56755758955901",
-      "balance_eth": 0.000056755758955901
+      "address": "0x1c62dcc906af71b6135d18c6cb0660b0d711d6bb",
+      "balance_wei": "51173842426892",
+      "balance_eth": 5.1173842426892e-05
     },
     {
       "rank": 194,
-      "address": "0xb8730a0b25a400577eb63daa2f137f5e9985b99b",
-      "balance_wei": "56352770478872",
-      "balance_eth": 0.000056352770478872
+      "address": "0x666512f841463ee45f27ef81197cecb964a1eb6c",
+      "balance_wei": "49081460604730",
+      "balance_eth": 4.908146060473e-05
     },
     {
       "rank": 195,
-      "address": "0x927f59a7200dc25c27ff8cbb98f47378c8e7b708",
-      "balance_wei": "56326461544195",
-      "balance_eth": 0.000056326461544195
+      "address": "0xc29001a092d3ee9a63bae45cfdf53560bb4bd52e",
+      "balance_wei": "48655433059878",
+      "balance_eth": 4.8655433059878e-05
     },
     {
       "rank": 196,
-      "address": "0x44af703bf1f0c5a55c996ab940b72cd1f3b17c3f",
-      "balance_wei": "55994829828341",
-      "balance_eth": 0.000055994829828341
+      "address": "0x6769117dc076dd54312d019be762988c3325f34e",
+      "balance_wei": "48227034533360",
+      "balance_eth": 4.822703453336e-05
     },
     {
       "rank": 197,
-      "address": "0xa1e865e3ea4623b7f2dc720d15940e4b4c52b7e6",
-      "balance_wei": "54552472633365",
-      "balance_eth": 0.000054552472633365
+      "address": "0xd706820131aec9d8f52c90f2eee741bb8f24ed61",
+      "balance_wei": "47625811903884",
+      "balance_eth": 4.7625811903884e-05
     },
     {
       "rank": 198,
-      "address": "0xaf18fae557b0742c546541fefb5445d941390988",
-      "balance_wei": "54315303955800",
-      "balance_eth": 0.0000543153039558
+      "address": "0xe6844521eb2932646d44a8ef0494b17abecd0d10",
+      "balance_wei": "46560397724108",
+      "balance_eth": 4.6560397724108e-05
     },
     {
       "rank": 199,
-      "address": "0xee804b030f5f5f38597f148619163224ac88e2bd",
-      "balance_wei": "53161939547435",
-      "balance_eth": 0.000053161939547435
+      "address": "0xe0c71f6c2fea87f2155de000e090b09f65d361df",
+      "balance_wei": "46369826512907",
+      "balance_eth": 4.6369826512907e-05
     },
     {
       "rank": 200,
-      "address": "0x241735ae906b8e4c92ab8a5e1bc6ad739fc8f57b",
-      "balance_wei": "53090889690785",
-      "balance_eth": 0.000053090889690785
+      "address": "0x0b962755d87dc50f49deb45d5b0e7717db11dc71",
+      "balance_wei": "45759834456227",
+      "balance_eth": 4.5759834456227e-05
     },
     {
       "rank": 201,
-      "address": "0x6769117dc076dd54312d019be762988c3325f34e",
-      "balance_wei": "52219252363615",
-      "balance_eth": 0.000052219252363615
+      "address": "0xe54c5f1e63e47a2d89d42fa310f8dbd575a49cbf",
+      "balance_wei": "45502005912202",
+      "balance_eth": 4.5502005912202e-05
     },
     {
       "rank": 202,
-      "address": "0x63b4a922c0d94d65d3d7ede0048668f8dfa7b5de",
-      "balance_wei": "52096033978744",
-      "balance_eth": 0.000052096033978744
+      "address": "0x9427ba5b9686b1190f192887dad0f1a7b5d5e4ff",
+      "balance_wei": "44949053954665",
+      "balance_eth": 4.4949053954665e-05
     },
     {
       "rank": 203,
-      "address": "0x1c62dcc906af71b6135d18c6cb0660b0d711d6bb",
-      "balance_wei": "51574451389356",
-      "balance_eth": 0.000051574451389356
+      "address": "0xf81c05fcbb95e9a3b02320e50f4b483c0791334a",
+      "balance_wei": "44177685801294",
+      "balance_eth": 4.4177685801294e-05
     },
     {
       "rank": 204,
-      "address": "0xe6844521eb2932646d44a8ef0494b17abecd0d10",
-      "balance_wei": "50746519292446",
-      "balance_eth": 0.000050746519292446,
-      "claimed": true
+      "address": "0xa04618e68793e4d2f1c8f0459eea9ed44cdd43c6",
+      "balance_wei": "43991915597012",
+      "balance_eth": 4.3991915597012e-05
     },
     {
       "rank": 205,
-      "address": "0x666512f841463ee45f27ef81197cecb964a1eb6c",
-      "balance_wei": "49627754595862",
-      "balance_eth": 0.000049627754595862
+      "address": "0xa6c9f13c59cdfc04d55b42c5bb48b407ca62e97c",
+      "balance_wei": "43121007376701",
+      "balance_eth": 4.3121007376701e-05
     },
     {
       "rank": 206,
-      "address": "0xc29001a092d3ee9a63bae45cfdf53560bb4bd52e",
-      "balance_wei": "49456051073956",
-      "balance_eth": 0.000049456051073956
+      "address": "0x0ab6e00c724fc56c644de629ac8dc72d9917715b",
+      "balance_wei": "41267534691722",
+      "balance_eth": 4.1267534691722e-05
     },
     {
       "rank": 207,
-      "address": "0xd706820131aec9d8f52c90f2eee741bb8f24ed61",
-      "balance_wei": "48560982341380",
-      "balance_eth": 0.00004856098234138
+      "address": "0xfc4d1e48bf228346a39c6af3b78b19ecca1cfc98",
+      "balance_wei": "41179209132056",
+      "balance_eth": 4.1179209132056e-05
     },
     {
       "rank": 208,
-      "address": "0x6bbbfd870eb23b51446379e53310b83f3e3993f3",
-      "balance_wei": "48384705158399",
-      "balance_eth": 0.000048384705158399
+      "address": "0x55cb4b3880e9197727319882c3fc3c954d04434e",
+      "balance_wei": "40991194559626",
+      "balance_eth": 4.0991194559626e-05
     },
     {
       "rank": 209,
-      "address": "0x0b962755d87dc50f49deb45d5b0e7717db11dc71",
-      "balance_wei": "47180215772898",
-      "balance_eth": 0.000047180215772898
+      "address": "0x5d336d817d1c87cff2e173b84420ab00c359ffd6",
+      "balance_wei": "40722446438931",
+      "balance_eth": 4.0722446438931e-05
     },
     {
       "rank": 210,
-      "address": "0xe0c71f6c2fea87f2155de000e090b09f65d361df",
-      "balance_wei": "46616376070455",
-      "balance_eth": 0.000046616376070455
+      "address": "0x6c3feb976548ce412ff1814eb8eee82f48eaa008",
+      "balance_wei": "39618571012030",
+      "balance_eth": 3.961857101203e-05
     },
     {
       "rank": 211,
-      "address": "0xa04618e68793e4d2f1c8f0459eea9ed44cdd43c6",
-      "balance_wei": "46427154562047",
-      "balance_eth": 0.000046427154562047
+      "address": "0xb87b239757407c84a8b190c39539872189de4c95",
+      "balance_wei": "39173591422056",
+      "balance_eth": 3.9173591422056e-05
     },
     {
       "rank": 212,
-      "address": "0x9427ba5b9686b1190f192887dad0f1a7b5d5e4ff",
-      "balance_wei": "46287561231594",
-      "balance_eth": 0.000046287561231594
+      "address": "0x2614d551c80104757af41cae392a228406babfa9",
+      "balance_wei": "39037237899360",
+      "balance_eth": 3.903723789936e-05
     },
     {
       "rank": 213,
-      "address": "0xe54c5f1e63e47a2d89d42fa310f8dbd575a49cbf",
-      "balance_wei": "45908060212469",
-      "balance_eth": 0.000045908060212469
+      "address": "0x7b025c1946c062c3039125b00393171ec13275d5",
+      "balance_wei": "38509676102396",
+      "balance_eth": 3.8509676102396e-05
     },
     {
       "rank": 214,
-      "address": "0xf81c05fcbb95e9a3b02320e50f4b483c0791334a",
-      "balance_wei": "45016134456646",
-      "balance_eth": 0.000045016134456646
+      "address": "0x7b330d32b5de6b4dd694be710e21609f4eb693e7",
+      "balance_wei": "38337069263941",
+      "balance_eth": 3.8337069263941e-05
     },
     {
       "rank": 215,
-      "address": "0xa6c9f13c59cdfc04d55b42c5bb48b407ca62e97c",
-      "balance_wei": "44685041387539",
-      "balance_eth": 0.000044685041387539
+      "address": "0xc6f827796a2e1937fd7f97c4e0a4906c476794f6",
+      "balance_wei": "38219951407733",
+      "balance_eth": 3.8219951407733e-05
     },
     {
       "rank": 216,
-      "address": "0x0ab6e00c724fc56c644de629ac8dc72d9917715b",
-      "balance_wei": "41602974270396",
-      "balance_eth": 0.000041602974270396
+      "address": "0x147304c86749baa19efafce48eca6e923d05c235",
+      "balance_wei": "38055385002161",
+      "balance_eth": 3.8055385002161e-05
     },
     {
       "rank": 217,
-      "address": "0xfc4d1e48bf228346a39c6af3b78b19ecca1cfc98",
-      "balance_wei": "41422509555506",
-      "balance_eth": 0.000041422509555506
+      "address": "0x36b8e3d1007eef195e7688debecd794039b8d4b6",
+      "balance_wei": "37373360127486",
+      "balance_eth": 3.7373360127486e-05
     },
     {
       "rank": 218,
-      "address": "0x55cb4b3880e9197727319882c3fc3c954d04434e",
-      "balance_wei": "41342836398645",
-      "balance_eth": 0.000041342836398645
+      "address": "0xd1a790e5ce25850b1157585c8c404836ee33b7fa",
+      "balance_wei": "37024945727016",
+      "balance_eth": 3.7024945727016e-05
     },
     {
       "rank": 219,
-      "address": "0x5d336d817d1c87cff2e173b84420ab00c359ffd6",
-      "balance_wei": "41029386145713",
-      "balance_eth": 0.000041029386145713
+      "address": "0x842041d7a3094b6feb156f0b79188ded4401d945",
+      "balance_wei": "36968350351212",
+      "balance_eth": 3.6968350351212e-05
     },
     {
       "rank": 220,
-      "address": "0x2614d551c80104757af41cae392a228406babfa9",
-      "balance_wei": "40237796844080",
-      "balance_eth": 0.00004023779684408
+      "address": "0x8a6011aef9e0b227e8f8a9ce10239481218c9102",
+      "balance_wei": "36881475515286",
+      "balance_eth": 3.6881475515286e-05
     },
     {
       "rank": 221,
-      "address": "0x6c3feb976548ce412ff1814eb8eee82f48eaa008",
-      "balance_wei": "39847213946149",
-      "balance_eth": 0.000039847213946149
+      "address": "0x65309c191325f87d75cd55faaed40d5963238282",
+      "balance_wei": "36448888117836",
+      "balance_eth": 3.6448888117836e-05
     },
     {
       "rank": 222,
-      "address": "0x842041d7a3094b6feb156f0b79188ded4401d945",
-      "balance_wei": "39821276522508",
-      "balance_eth": 0.000039821276522508
+      "address": "0xd653971fa19ef68bc80becb7720675307bfb3ee6",
+      "balance_wei": "36168905144076",
+      "balance_eth": 3.6168905144076e-05
     },
     {
       "rank": 223,
-      "address": "0x7b330d32b5de6b4dd694be710e21609f4eb693e7",
-      "balance_wei": "39753511638625",
-      "balance_eth": 0.000039753511638625
+      "address": "0x1352ef6f07c42b5bf4a63e8e044da1384bcb0bbc",
+      "balance_wei": "35750371220234",
+      "balance_eth": 3.5750371220234e-05
     },
     {
       "rank": 224,
-      "address": "0xb87b239757407c84a8b190c39539872189de4c95",
-      "balance_wei": "39624114186132",
-      "balance_eth": 0.000039624114186132
+      "address": "0x1ce19ef598a81a74de4204d1fb28119106d5b157",
+      "balance_wei": "34770226154920",
+      "balance_eth": 3.477022615492e-05
     },
     {
       "rank": 225,
-      "address": "0x7b025c1946c062c3039125b00393171ec13275d5",
-      "balance_wei": "39209410103737",
-      "balance_eth": 0.000039209410103737
+      "address": "0x471e8d970c30e61403186b6f245364ae790d14c3",
+      "balance_wei": "34234081197596",
+      "balance_eth": 3.4234081197596e-05
     },
     {
       "rank": 226,
-      "address": "0xc6f827796a2e1937fd7f97c4e0a4906c476794f6",
-      "balance_wei": "38847672215366",
-      "balance_eth": 0.000038847672215366
+      "address": "0x16fad6b2f34ae06f540da3cd3d9657de947bc638",
+      "balance_wei": "34078295582342",
+      "balance_eth": 3.4078295582342e-05
     },
     {
       "rank": 227,
-      "address": "0x147304c86749baa19efafce48eca6e923d05c235",
-      "balance_wei": "38293449059447",
-      "balance_eth": 0.000038293449059447
+      "address": "0xd5a2f8a6d0771049c80a876d31252005b6c6c6c9",
+      "balance_wei": "32711186074487",
+      "balance_eth": 3.2711186074487e-05
     },
     {
       "rank": 228,
-      "address": "0x8a6011aef9e0b227e8f8a9ce10239481218c9102",
-      "balance_wei": "38011580730957",
-      "balance_eth": 0.000038011580730957
+      "address": "0x01119730bb95a7baf6c07542b6fc65d65c6b07df",
+      "balance_wei": "32162837822272",
+      "balance_eth": 3.2162837822272e-05
     },
     {
       "rank": 229,
-      "address": "0x36b8e3d1007eef195e7688debecd794039b8d4b6",
-      "balance_wei": "37600700034050",
-      "balance_eth": 0.00003760070003405
+      "address": "0xdcd8bad894035b5c554ad450ca84ae6be0b73122",
+      "balance_wei": "31948371496123",
+      "balance_eth": 3.1948371496123e-05
     },
     {
       "rank": 230,
-      "address": "0xd1a790e5ce25850b1157585c8c404836ee33b7fa",
-      "balance_wei": "37402799557397",
-      "balance_eth": 0.000037402799557397
+      "address": "0x621ae31c20f116117279dca9a0cc23913830b165",
+      "balance_wei": "31515797149421",
+      "balance_eth": 3.1515797149421e-05
     },
     {
       "rank": 231,
-      "address": "0xd653971fa19ef68bc80becb7720675307bfb3ee6",
-      "balance_wei": "37291197273136",
-      "balance_eth": 0.000037291197273136
+      "address": "0x531c2a3328555f0b77f48d79613fe545d329f076",
+      "balance_wei": "31322502340622",
+      "balance_eth": 3.1322502340622e-05
     },
     {
       "rank": 232,
-      "address": "0x65309c191325f87d75cd55faaed40d5963238282",
-      "balance_wei": "36664335952734",
-      "balance_eth": 0.000036664335952734
+      "address": "0xe433d581e1015bbe3b7bd04c2d12936598a74f75",
+      "balance_wei": "30763434962119",
+      "balance_eth": 3.0763434962119e-05
     },
     {
       "rank": 233,
-      "address": "0x1352ef6f07c42b5bf4a63e8e044da1384bcb0bbc",
-      "balance_wei": "36451389866844",
-      "balance_eth": 0.000036451389866844
+      "address": "0x5a7a2fd3816f16f6153cc611fe023b494ff1b871",
+      "balance_wei": "30709663604463",
+      "balance_eth": 3.0709663604463e-05
     },
     {
       "rank": 234,
-      "address": "0x1ce19ef598a81a74de4204d1fb28119106d5b157",
-      "balance_wei": "35138308645855",
-      "balance_eth": 0.000035138308645855
+      "address": "0x4ecfcfad7e5e50f4b3581a65e9ef1774d5622d6b",
+      "balance_wei": "30670676987331",
+      "balance_eth": 3.0670676987331e-05
     },
     {
       "rank": 235,
-      "address": "0xd5a2f8a6d0771049c80a876d31252005b6c6c6c9",
-      "balance_wei": "35117312841261",
-      "balance_eth": 0.000035117312841261
+      "address": "0xac707a1b4396a309f4ad01e3da4be607bbf14089",
+      "balance_wei": "30493846454318",
+      "balance_eth": 3.0493846454318e-05
     },
     {
       "rank": 236,
-      "address": "0x471e8d970c30e61403186b6f245364ae790d14c3",
-      "balance_wei": "34890158904378",
-      "balance_eth": 0.000034890158904378
+      "address": "0x4ffe17a2a72bc7422cb176bc71c04ee6d87ce329",
+      "balance_wei": "29602128086103",
+      "balance_eth": 2.9602128086103e-05
     },
     {
       "rank": 237,
-      "address": "0x16fad6b2f34ae06f540da3cd3d9657de947bc638",
-      "balance_wei": "34286281662164",
-      "balance_eth": 0.000034286281662164
+      "address": "0x86aac3d411681ed39ae3efb25bf572a6a28f3591",
+      "balance_wei": "29485475180925",
+      "balance_eth": 2.9485475180925e-05
     },
     {
       "rank": 238,
-      "address": "0x4ecfcfad7e5e50f4b3581a65e9ef1774d5622d6b",
-      "balance_wei": "33265517957665",
-      "balance_eth": 0.000033265517957665
+      "address": "0xd7a215bd6722d1e6f4b3af2dfec0806cfe796fa9",
+      "balance_wei": "29164114029425",
+      "balance_eth": 2.9164114029425e-05
     },
     {
       "rank": 239,
-      "address": "0x01119730bb95a7baf6c07542b6fc65d65c6b07df",
-      "balance_wei": "32551464790885",
-      "balance_eth": 0.000032551464790885
+      "address": "0x209d88b721379ee1c89ccd8c5a1ed34e857d4014",
+      "balance_wei": "28896395648925",
+      "balance_eth": 2.8896395648925e-05
     },
     {
       "rank": 240,
-      "address": "0xe433d581e1015bbe3b7bd04c2d12936598a74f75",
-      "balance_wei": "32539872883165",
-      "balance_eth": 0.000032539872883165
+      "address": "0xfc17891abbb5cce3a7d5dec2668520e202c0e88c",
+      "balance_wei": "27752384147110",
+      "balance_eth": 2.775238414711e-05
     },
     {
       "rank": 241,
-      "address": "0xdcd8bad894035b5c554ad450ca84ae6be0b73122",
-      "balance_wei": "32151078663976",
-      "balance_eth": 0.000032151078663976
+      "address": "0xe913c0f42fb60f85bd43bdddaf4e004135ef318c",
+      "balance_wei": "27418939081311",
+      "balance_eth": 2.7418939081311e-05
     },
     {
       "rank": 242,
-      "address": "0x621ae31c20f116117279dca9a0cc23913830b165",
-      "balance_wei": "31762633948605",
-      "balance_eth": 0.000031762633948605
+      "address": "0x1477bbce213f0b37b05e3ba0238f45d658d9f8b1",
+      "balance_wei": "26966379139571",
+      "balance_eth": 2.6966379139571e-05
     },
     {
       "rank": 243,
-      "address": "0x531c2a3328555f0b77f48d79613fe545d329f076",
-      "balance_wei": "31570441012922",
-      "balance_eth": 0.000031570441012922
+      "address": "0x25466662d42a4d70fca5ca44e41eb7d97238fcfe",
+      "balance_wei": "26629310316249",
+      "balance_eth": 2.6629310316249e-05
     },
     {
       "rank": 244,
-      "address": "0x5a7a2fd3816f16f6153cc611fe023b494ff1b871",
-      "balance_wei": "31324575701116",
-      "balance_eth": 0.000031324575701116
+      "address": "0xe4ebed118b2b31b26f8e11269ef209d6b029f82b",
+      "balance_wei": "25372032082677",
+      "balance_eth": 2.5372032082677e-05
     },
     {
       "rank": 245,
-      "address": "0x86aac3d411681ed39ae3efb25bf572a6a28f3591",
-      "balance_wei": "31233892454405",
-      "balance_eth": 0.000031233892454405
+      "address": "0x03c3753152e403bf82f250e3e9c1fb3cc05cb146",
+      "balance_wei": "24167195131006",
+      "balance_eth": 2.4167195131006e-05
     },
     {
       "rank": 246,
-      "address": "0xac707a1b4396a309f4ad01e3da4be607bbf14089",
-      "balance_wei": "30775025154990",
-      "balance_eth": 0.00003077502515499
+      "address": "0x6a4e23cc2b550246546d26dd54a95e7e0d15fbda",
+      "balance_wei": "23813277746525",
+      "balance_eth": 2.3813277746525e-05
     },
     {
       "rank": 247,
-      "address": "0xfc17891abbb5cce3a7d5dec2668520e202c0e88c",
-      "balance_wei": "29836037730073",
-      "balance_eth": 0.000029836037730073
+      "address": "0x5f50a5e9198c7cecac158b587bc2c78981f6da67",
+      "balance_wei": "23618648924922",
+      "balance_eth": 2.3618648924922e-05
     },
     {
       "rank": 248,
-      "address": "0x209d88b721379ee1c89ccd8c5a1ed34e857d4014",
-      "balance_wei": "29807709222598",
-      "balance_eth": 0.000029807709222598
+      "address": "0x5d39141e922fea16ae083c2900f3f77b195b22cb",
+      "balance_wei": "23256955147185",
+      "balance_eth": 2.3256955147185e-05
     },
     {
       "rank": 249,
-      "address": "0x4ffe17a2a72bc7422cb176bc71c04ee6d87ce329",
-      "balance_wei": "29761218204700",
-      "balance_eth": 0.0000297612182047
+      "address": "0xb3df1dffe2558598e587313cab86e3aefd3f1678",
+      "balance_wei": "22367920908941",
+      "balance_eth": 2.2367920908941e-05
     },
     {
       "rank": 250,
-      "address": "0xd7a215bd6722d1e6f4b3af2dfec0806cfe796fa9",
-      "balance_wei": "29367076688140",
-      "balance_eth": 0.00002936707668814
+      "address": "0x97524e760063a7e6f8839d13d24fdde6397b3732",
+      "balance_wei": "22313587818109",
+      "balance_eth": 2.2313587818109e-05
     },
     {
       "rank": 251,
-      "address": "0x1477bbce213f0b37b05e3ba0238f45d658d9f8b1",
-      "balance_wei": "27768713037974",
-      "balance_eth": 0.000027768713037974
+      "address": "0x2893a6c28764c9102ace8fa903f1563a39a42d90",
+      "balance_wei": "21132584003905",
+      "balance_eth": 2.1132584003905e-05
     },
     {
       "rank": 252,
-      "address": "0x25466662d42a4d70fca5ca44e41eb7d97238fcfe",
-      "balance_wei": "27742352276026",
-      "balance_eth": 0.000027742352276026
+      "address": "0xfcb88e39c2dc49273dad50a28348293e90cfb042",
+      "balance_wei": "21075379505893",
+      "balance_eth": 2.1075379505893e-05
     },
     {
       "rank": 253,
-      "address": "0xe913c0f42fb60f85bd43bdddaf4e004135ef318c",
-      "balance_wei": "27587395261298",
-      "balance_eth": 0.000027587395261298
+      "address": "0x7460ee3239129d003010c07f9abf08141a6265e1",
+      "balance_wei": "21061081845342",
+      "balance_eth": 2.1061081845342e-05
     },
     {
       "rank": 254,
-      "address": "0xe4ebed118b2b31b26f8e11269ef209d6b029f82b",
-      "balance_wei": "26160423259497",
-      "balance_eth": 0.000026160423259497
+      "address": "0x3717b2c90e60c9f2caa9abed3cca47988b62b09c",
+      "balance_wei": "20423762621340",
+      "balance_eth": 2.042376262134e-05
     },
     {
       "rank": 255,
-      "address": "0x6a4e23cc2b550246546d26dd54a95e7e0d15fbda",
-      "balance_wei": "25122396573608",
-      "balance_eth": 0.000025122396573608
+      "address": "0xa7826bb3ffd9628625ca99ad25d2bdc6bf4570f0",
+      "balance_wei": "20072945296303",
+      "balance_eth": 2.0072945296303e-05
     },
     {
       "rank": 256,
-      "address": "0x03c3753152e403bf82f250e3e9c1fb3cc05cb146",
-      "balance_wei": "25013217018514",
-      "balance_eth": 0.000025013217018514
+      "address": "0x304270a0848ce2cce15e1542a392207f98afaaec",
+      "balance_wei": "19829811907164",
+      "balance_eth": 1.9829811907164e-05
     },
     {
       "rank": 257,
-      "address": "0x5f50a5e9198c7cecac158b587bc2c78981f6da67",
-      "balance_wei": "23851157846640",
-      "balance_eth": 0.00002385115784664
+      "address": "0xdd13ffc85ffa918b3216018a91b3a3cab0db68e5",
+      "balance_wei": "19496516527863",
+      "balance_eth": 1.9496516527863e-05
     },
     {
       "rank": 258,
-      "address": "0x5d39141e922fea16ae083c2900f3f77b195b22cb",
-      "balance_wei": "23632904071905",
-      "balance_eth": 0.000023632904071905
+      "address": "0x7a5c4caf90e9211d7d474918f764ebdc2f9ec1a3",
+      "balance_wei": "19003739156555",
+      "balance_eth": 1.9003739156555e-05
     },
     {
       "rank": 259,
-      "address": "0xb3df1dffe2558598e587313cab86e3aefd3f1678",
-      "balance_wei": "23353071112160",
-      "balance_eth": 0.00002335307111216
+      "address": "0xc4d31b4dc713dc4ac3d3f7be63447ef1d2abe2ef",
+      "balance_wei": "18742719305229",
+      "balance_eth": 1.8742719305229e-05
     },
     {
       "rank": 260,
-      "address": "0x97524e760063a7e6f8839d13d24fdde6397b3732",
-      "balance_wei": "22768753533801",
-      "balance_eth": 0.000022768753533801
+      "address": "0x17e50f0b1a4e67262c6964fb741763fa63e59b36",
+      "balance_wei": "18641717930253",
+      "balance_eth": 1.8641717930253e-05
     },
     {
       "rank": 261,
-      "address": "0x2893a6c28764c9102ace8fa903f1563a39a42d90",
-      "balance_wei": "21524168547232",
-      "balance_eth": 0.000021524168547232
+      "address": "0x22e4d1433377a2a18452e74fd4ba9eea01824f7d",
+      "balance_wei": "18497935586870",
+      "balance_eth": 1.849793558687e-05
     },
     {
       "rank": 262,
-      "address": "0x7460ee3239129d003010c07f9abf08141a6265e1",
-      "balance_wei": "21459195886594",
-      "balance_eth": 0.000021459195886594
+      "address": "0xdd2700b24ca9ac29c879b708c8288cc5e47773f5",
+      "balance_wei": "17840670642736",
+      "balance_eth": 1.7840670642736e-05
     },
     {
       "rank": 263,
-      "address": "0xa7826bb3ffd9628625ca99ad25d2bdc6bf4570f0",
-      "balance_wei": "21201308057111",
-      "balance_eth": 0.000021201308057111
+      "address": "0x97b42744e9d23a9a121e7ed70981046b15771798",
+      "balance_wei": "16287014843532",
+      "balance_eth": 1.6287014843532e-05
     },
     {
       "rank": 264,
-      "address": "0xfcb88e39c2dc49273dad50a28348293e90cfb042",
-      "balance_wei": "21192877561966",
-      "balance_eth": 0.000021192877561966
+      "address": "0xb1ac3b02260b30b3f02fb32c675e1bd8f1e7d3b9",
+      "balance_wei": "16062365895902",
+      "balance_eth": 1.6062365895902e-05
     },
     {
       "rank": 265,
-      "address": "0x3717b2c90e60c9f2caa9abed3cca47988b62b09c",
-      "balance_wei": "20842735840975",
-      "balance_eth": 0.000020842735840975
+      "address": "0x8f653904d7b32f4c11a9de31eb8f0dba7f6f835a",
+      "balance_wei": "16013721664795",
+      "balance_eth": 1.6013721664795e-05
     },
     {
       "rank": 266,
-      "address": "0xdd13ffc85ffa918b3216018a91b3a3cab0db68e5",
-      "balance_wei": "20148008687403",
-      "balance_eth": 0.000020148008687403
+      "address": "0x7769f6bc1c542636a110afd7eef47d552b0341f3",
+      "balance_wei": "15986482399424",
+      "balance_eth": 1.5986482399424e-05
     },
     {
       "rank": 267,
-      "address": "0x304270a0848ce2cce15e1542a392207f98afaaec",
-      "balance_wei": "20049061419619",
-      "balance_eth": 0.000020049061419619
+      "address": "0xa76db68af3d9ce8e8049e92f2a9ec4a692a84c95",
+      "balance_wei": "15545617748384",
+      "balance_eth": 1.5545617748384e-05
     },
     {
       "rank": 268,
-      "address": "0x7a5c4caf90e9211d7d474918f764ebdc2f9ec1a3",
-      "balance_wei": "19115613887744",
-      "balance_eth": 0.000019115613887744
+      "address": "0x8e2266ba87237b20f7e650f640c7af22275229d9",
+      "balance_wei": "15521475495631",
+      "balance_eth": 1.5521475495631e-05
     },
     {
       "rank": 269,
-      "address": "0x17e50f0b1a4e67262c6964fb741763fa63e59b36",
-      "balance_wei": "18999036670682",
-      "balance_eth": 0.000018999036670682
+      "address": "0x2550032ef3f822c693277577d2654e7151a0cd41",
+      "balance_wei": "15269162597513",
+      "balance_eth": 1.5269162597513e-05
     },
     {
       "rank": 270,
-      "address": "0xc4d31b4dc713dc4ac3d3f7be63447ef1d2abe2ef",
-      "balance_wei": "18941188873317",
-      "balance_eth": 0.000018941188873317
+      "address": "0x77a0b0f75e359cea8d42bef7dcd4832ce33f8400",
+      "balance_wei": "15000215684014",
+      "balance_eth": 1.5000215684014e-05
     },
     {
       "rank": 271,
-      "address": "0x22e4d1433377a2a18452e74fd4ba9eea01824f7d",
-      "balance_wei": "18839593031178",
-      "balance_eth": 0.000018839593031178
+      "address": "0x6292e92ca166534ab1a7e5ffcc963c3769f62378",
+      "balance_wei": "14997790294173",
+      "balance_eth": 1.4997790294173e-05
     },
     {
       "rank": 272,
-      "address": "0xdd2700b24ca9ac29c879b708c8288cc5e47773f5",
-      "balance_wei": "17936198089281",
-      "balance_eth": 0.000017936198089281
+      "address": "0x25f697b146e67217693316f019e2f61bf18fa202",
+      "balance_wei": "14781363645222",
+      "balance_eth": 1.4781363645222e-05
     },
     {
       "rank": 273,
-      "address": "0xb1ac3b02260b30b3f02fb32c675e1bd8f1e7d3b9",
-      "balance_wei": "16893428299807",
-      "balance_eth": 0.000016893428299807
+      "address": "0x2c35a970a19b943bed591d55204034d8672de7ac",
+      "balance_wei": "14518216444976",
+      "balance_eth": 1.4518216444976e-05
     },
     {
       "rank": 274,
-      "address": "0x97b42744e9d23a9a121e7ed70981046b15771798",
-      "balance_wei": "16404296856863",
-      "balance_eth": 0.000016404296856863
+      "address": "0x1711f1c9b66989c65ce96c20ba526c5904934cdc",
+      "balance_wei": "14390742096587",
+      "balance_eth": 1.4390742096587e-05
     },
     {
       "rank": 275,
-      "address": "0x8f653904d7b32f4c11a9de31eb8f0dba7f6f835a",
-      "balance_wei": "16273046624457",
-      "balance_eth": 0.000016273046624457
+      "address": "0xcdabe4960cb700816a9b3e287b10b7c9ce39a127",
+      "balance_wei": "14176753406641",
+      "balance_eth": 1.4176753406641e-05
     },
     {
       "rank": 276,
-      "address": "0x7769f6bc1c542636a110afd7eef47d552b0341f3",
-      "balance_wei": "16102540168545",
-      "balance_eth": 0.000016102540168545
+      "address": "0x67da18653b29dd57912ff0a21bf6704af955accc",
+      "balance_wei": "13660354569002",
+      "balance_eth": 1.3660354569002e-05
     },
     {
       "rank": 277,
-      "address": "0x8e2266ba87237b20f7e650f640c7af22275229d9",
-      "balance_wei": "15832086697415",
-      "balance_eth": 0.000015832086697415
+      "address": "0xee54d208f62368b4effe176cb548a317dcae963f",
+      "balance_wei": "13483375126233",
+      "balance_eth": 1.3483375126233e-05
     },
     {
       "rank": 278,
-      "address": "0x2550032ef3f822c693277577d2654e7151a0cd41",
-      "balance_wei": "15735447742148",
-      "balance_eth": 0.000015735447742148
+      "address": "0xa0321ab74963f862b967935effba1bf29a5d016f",
+      "balance_wei": "13332549035531",
+      "balance_eth": 1.3332549035531e-05
     },
     {
       "rank": 279,
-      "address": "0xa76db68af3d9ce8e8049e92f2a9ec4a692a84c95",
-      "balance_wei": "15654186516294",
-      "balance_eth": 0.000015654186516294
+      "address": "0x2d1d4c0f013279463d7377dc5d37f37fd5a67942",
+      "balance_wei": "13143489567797",
+      "balance_eth": 1.3143489567797e-05
     },
     {
       "rank": 280,
-      "address": "0x77a0b0f75e359cea8d42bef7dcd4832ce33f8400",
-      "balance_wei": "15302397320729",
-      "balance_eth": 0.000015302397320729
+      "address": "0xd9e2d8d9dbc29807dd5391894d5c00e55dffdcd2",
+      "balance_wei": "13103989376141",
+      "balance_eth": 1.3103989376141e-05
     },
     {
       "rank": 281,
-      "address": "0x6292e92ca166534ab1a7e5ffcc963c3769f62378",
-      "balance_wei": "15295606431328",
-      "balance_eth": 0.000015295606431328
+      "address": "0x0cc680e43f56eec7be31bd022ab83992551a22a7",
+      "balance_wei": "12836294708653",
+      "balance_eth": 1.2836294708653e-05
     },
     {
       "rank": 282,
-      "address": "0x2c35a970a19b943bed591d55204034d8672de7ac",
-      "balance_wei": "15280509914279",
-      "balance_eth": 0.000015280509914279
+      "address": "0xd73d887a301655de3474248375d08dae2100fafb",
+      "balance_wei": "12521929092363",
+      "balance_eth": 1.2521929092363e-05
     },
     {
       "rank": 283,
-      "address": "0x25f697b146e67217693316f019e2f61bf18fa202",
-      "balance_wei": "14941561668780",
-      "balance_eth": 0.00001494156166878
+      "address": "0xf098d79ca2a70e0a09de6538a0e11572639123db",
+      "balance_wei": "11640574758559",
+      "balance_eth": 1.1640574758559e-05
     },
     {
       "rank": 284,
-      "address": "0x1711f1c9b66989c65ce96c20ba526c5904934cdc",
-      "balance_wei": "14470748548587",
-      "balance_eth": 0.000014470748548587
+      "address": "0xb3ba0514fd521b52cf05fc192702dca11bfd6b01",
+      "balance_wei": "11498628453106",
+      "balance_eth": 1.1498628453106e-05
     },
     {
       "rank": 285,
-      "address": "0xcdabe4960cb700816a9b3e287b10b7c9ce39a127",
-      "balance_wei": "14277575298602",
-      "balance_eth": 0.000014277575298602
+      "address": "0x46091f77b224576e224796de5c50e8120ad7d764",
+      "balance_wei": "11009723263544",
+      "balance_eth": 1.1009723263544e-05
     },
     {
       "rank": 286,
-      "address": "0x67da18653b29dd57912ff0a21bf6704af955accc",
-      "balance_wei": "13773356515107",
-      "balance_eth": 0.000013773356515107
+      "address": "0x38ad985e6c6f4519588cc2b86fb3d0f137673e9c",
+      "balance_wei": "10668845246774",
+      "balance_eth": 1.0668845246774e-05
     },
     {
       "rank": 287,
-      "address": "0xee54d208f62368b4effe176cb548a317dcae963f",
-      "balance_wei": "13626441831584",
-      "balance_eth": 0.000013626441831584
+      "address": "0xea5d08bc7d5df9270cfe0af331bbe5261ea0cc64",
+      "balance_wei": "10647268246082",
+      "balance_eth": 1.0647268246082e-05
     },
     {
       "rank": 288,
-      "address": "0xa0321ab74963f862b967935effba1bf29a5d016f",
-      "balance_wei": "13595842575485",
-      "balance_eth": 0.000013595842575485
+      "address": "0x6cf7a0521d6715491e7d9188c5071775447e44ef",
+      "balance_wei": "10487433667823",
+      "balance_eth": 1.0487433667823e-05
     },
     {
       "rank": 289,
-      "address": "0x2d1d4c0f013279463d7377dc5d37f37fd5a67942",
-      "balance_wei": "13212124199990",
-      "balance_eth": 0.00001321212419999
+      "address": "0x7d89f648168d2083c0e8b7eba9e88a42b06bb28f",
+      "balance_wei": "10397355812397",
+      "balance_eth": 1.0397355812397e-05
     },
     {
       "rank": 290,
-      "address": "0xd9e2d8d9dbc29807dd5391894d5c00e55dffdcd2",
-      "balance_wei": "13179648778167",
-      "balance_eth": 0.000013179648778167
+      "address": "0x35d98496745991292e6c4fe2f76c24fbc48604f7",
+      "balance_wei": "10201596181766",
+      "balance_eth": 1.0201596181766e-05
     },
     {
       "rank": 291,
-      "address": "0x0cc680e43f56eec7be31bd022ab83992551a22a7",
-      "balance_wei": "13098485838920",
-      "balance_eth": 0.00001309848583892
+      "address": "0x233a5180a19717d047999508a34c2dfbfdb25e78",
+      "balance_wei": "10136228207249",
+      "balance_eth": 1.0136228207249e-05
     },
     {
       "rank": 292,
-      "address": "0xd73d887a301655de3474248375d08dae2100fafb",
-      "balance_wei": "12638087186972",
-      "balance_eth": 0.000012638087186972
+      "address": "0xae817ec70d8b621bb58a047e63c31445f79e20dc",
+      "balance_wei": "9891750466925",
+      "balance_eth": 9.891750466925e-06
     },
     {
       "rank": 293,
-      "address": "0xf098d79ca2a70e0a09de6538a0e11572639123db",
-      "balance_wei": "11731456172505",
-      "balance_eth": 0.000011731456172505
+      "address": "0x8e3db6457f6006b6200580413aefe2f2c76563b2",
+      "balance_wei": "9712530501670",
+      "balance_eth": 9.71253050167e-06
     },
     {
       "rank": 294,
-      "address": "0x46091f77b224576e224796de5c50e8120ad7d764",
-      "balance_wei": "11096310972854",
-      "balance_eth": 0.000011096310972854
+      "address": "0x0d1301429f4306e4f94912d44460327fe1207aab",
+      "balance_wei": "9695141263105",
+      "balance_eth": 9.695141263105e-06
     },
     {
       "rank": 295,
-      "address": "0xea5d08bc7d5df9270cfe0af331bbe5261ea0cc64",
-      "balance_wei": "10855349937112",
-      "balance_eth": 0.000010855349937112
+      "address": "0xe68294403a3f59412b46f69b076e838f109651ad",
+      "balance_wei": "9547368741847",
+      "balance_eth": 9.547368741847e-06
     },
     {
       "rank": 296,
-      "address": "0x38ad985e6c6f4519588cc2b86fb3d0f137673e9c",
-      "balance_wei": "10732727408850",
-      "balance_eth": 0.00001073272740885
+      "address": "0x53acdbbefcd905dc617b531ca115737898dea1d8",
+      "balance_wei": "9092193425170",
+      "balance_eth": 9.09219342517e-06
     },
     {
       "rank": 297,
-      "address": "0x7d89f648168d2083c0e8b7eba9e88a42b06bb28f",
-      "balance_wei": "10604946776892",
-      "balance_eth": 0.000010604946776892
+      "address": "0x58e534e3dd93afa3573605817fe78738a11ee95d",
+      "balance_wei": "8990706298335",
+      "balance_eth": 8.990706298335e-06
     },
     {
       "rank": 298,
-      "address": "0x6cf7a0521d6715491e7d9188c5071775447e44ef",
-      "balance_wei": "10490925094420",
-      "balance_eth": 0.00001049092509442
+      "address": "0x9b8c994191c483a35b27f4230eacdd4f4b48a90b",
+      "balance_wei": "8981877427176",
+      "balance_eth": 8.981877427176e-06
     },
     {
       "rank": 299,
-      "address": "0x35d98496745991292e6c4fe2f76c24fbc48604f7",
-      "balance_wei": "10390246291929",
-      "balance_eth": 0.000010390246291929
+      "address": "0x95096780efd48fa66483bc197677e89f37ca0cb5",
+      "balance_wei": "8953831709081",
+      "balance_eth": 8.953831709081e-06
     },
     {
       "rank": 300,
-      "address": "0x233a5180a19717d047999508a34c2dfbfdb25e78",
-      "balance_wei": "10243622379158",
-      "balance_eth": 0.000010243622379158
+      "address": "0x3e9f41ac3068bbb232dc422ec9d2857866b24c3d",
+      "balance_wei": "8817339766214",
+      "balance_eth": 8.817339766214e-06
     },
     {
       "rank": 301,
-      "address": "0xae817ec70d8b621bb58a047e63c31445f79e20dc",
-      "balance_wei": "10082401776142",
-      "balance_eth": 0.000010082401776142
+      "address": "0x61a811e2127ad149b23a971ae9d2fc6e2aa8643b",
+      "balance_wei": "8785476638082",
+      "balance_eth": 8.785476638082e-06
     },
     {
       "rank": 302,
-      "address": "0x8e3db6457f6006b6200580413aefe2f2c76563b2",
-      "balance_wei": "9815048011112",
-      "balance_eth": 0.000009815048011112
+      "address": "0xe1ad43c5bf2696f9315d3931651a920e07f31556",
+      "balance_wei": "8688941887135",
+      "balance_eth": 8.688941887135e-06
     },
     {
       "rank": 303,
-      "address": "0x0d1301429f4306e4f94912d44460327fe1207aab",
-      "balance_wei": "9764519981494",
-      "balance_eth": 0.000009764519981494
+      "address": "0x9cd38683a86311cf9b74ec42d2301c9192787a48",
+      "balance_wei": "8571002652020",
+      "balance_eth": 8.57100265202e-06
     },
     {
       "rank": 304,
-      "address": "0xe68294403a3f59412b46f69b076e838f109651ad",
-      "balance_wei": "9648341200304",
-      "balance_eth": 0.000009648341200304
+      "address": "0x24caec601115d611f15335512493d9208a5cc0a0",
+      "balance_wei": "8467413460432",
+      "balance_eth": 8.467413460432e-06
     },
     {
       "rank": 305,
-      "address": "0x58e534e3dd93afa3573605817fe78738a11ee95d",
-      "balance_wei": "9414433099105",
-      "balance_eth": 0.000009414433099105
+      "address": "0x7f3e05b4f258e1c15a0ef49894cffa1d89ceb9d3",
+      "balance_wei": "8372261532366",
+      "balance_eth": 8.372261532366e-06
     },
     {
       "rank": 306,
-      "address": "0x53acdbbefcd905dc617b531ca115737898dea1d8",
-      "balance_wei": "9278300675892",
-      "balance_eth": 0.000009278300675892
+      "address": "0x714a4b71f9a8361be4b1f07db5519ced3172df73",
+      "balance_wei": "8184896442483",
+      "balance_eth": 8.184896442483e-06
     },
     {
       "rank": 307,
-      "address": "0xe1ad43c5bf2696f9315d3931651a920e07f31556",
-      "balance_wei": "9066268964069",
-      "balance_eth": 0.000009066268964069
+      "address": "0xcd8d736fadb74c79974f9dacc46d64e1d061a28d",
+      "balance_wei": "8110382167784",
+      "balance_eth": 8.110382167784e-06
     },
     {
       "rank": 308,
-      "address": "0x9b8c994191c483a35b27f4230eacdd4f4b48a90b",
-      "balance_wei": "9035011670548",
-      "balance_eth": 0.000009035011670548
+      "address": "0x9dea397fb65b6de12475347d15f6d349d1c0fa5c",
+      "balance_wei": "7893386458548",
+      "balance_eth": 7.893386458548e-06
     },
     {
       "rank": 309,
-      "address": "0x95096780efd48fa66483bc197677e89f37ca0cb5",
-      "balance_wei": "9019959797073",
-      "balance_eth": 0.000009019959797073
+      "address": "0x6696fee394bb224d0154ea6b58737dca827e1960",
+      "balance_wei": "7883636727216",
+      "balance_eth": 7.883636727216e-06
     },
     {
       "rank": 310,
-      "address": "0x3e9f41ac3068bbb232dc422ec9d2857866b24c3d",
-      "balance_wei": "8888141290794",
-      "balance_eth": 0.000008888141290794
+      "address": "0x1c26d2dfdace03f0f6d0aaca233d00728b9e58da",
+      "balance_wei": "7414615466598",
+      "balance_eth": 7.414615466598e-06
     },
     {
       "rank": 311,
-      "address": "0x61a811e2127ad149b23a971ae9d2fc6e2aa8643b",
-      "balance_wei": "8858125593627",
-      "balance_eth": 0.000008858125593627
+      "address": "0x6b9e9e10abb661b56b0602817c3f4bcd7f4d32c2",
+      "balance_wei": "7306981927180",
+      "balance_eth": 7.30698192718e-06
     },
     {
       "rank": 312,
-      "address": "0x714a4b71f9a8361be4b1f07db5519ced3172df73",
-      "balance_wei": "8640244467167",
-      "balance_eth": 0.000008640244467167
+      "address": "0x13da8ff01c011b8734a1d4c4f32159e8d88dffa5",
+      "balance_wei": "7112431374793",
+      "balance_eth": 7.112431374793e-06
     },
     {
       "rank": 313,
-      "address": "0x9cd38683a86311cf9b74ec42d2301c9192787a48",
-      "balance_wei": "8622328543623",
-      "balance_eth": 0.000008622328543623
+      "address": "0x54b277c51c9e4b33d9489d2f1a03c47b6afe140e",
+      "balance_wei": "6985234108278",
+      "balance_eth": 6.985234108278e-06
     },
     {
       "rank": 314,
-      "address": "0x24caec601115d611f15335512493d9208a5cc0a0",
-      "balance_wei": "8520355108514",
-      "balance_eth": 0.000008520355108514
+      "address": "0xfde22caff0dba1d1aa5d8d4543ab1b3ba6be0b5c",
+      "balance_wei": "6819196368478",
+      "balance_eth": 6.819196368478e-06
     },
     {
       "rank": 315,
-      "address": "0x7f3e05b4f258e1c15a0ef49894cffa1d89ceb9d3",
-      "balance_wei": "8437754068833",
-      "balance_eth": 0.000008437754068833
+      "address": "0x4df287ead382515b7456d715ae907f18377fe1d5",
+      "balance_wei": "6818982070635",
+      "balance_eth": 6.818982070635e-06
     },
     {
       "rank": 316,
-      "address": "0xcd8d736fadb74c79974f9dacc46d64e1d061a28d",
-      "balance_wei": "8271194202169",
-      "balance_eth": 0.000008271194202169
+      "address": "0xd07ec41468d0644c44f2f91eafd188002332e914",
+      "balance_wei": "6640375398502",
+      "balance_eth": 6.640375398502e-06
     },
     {
       "rank": 317,
-      "address": "0x6696fee394bb224d0154ea6b58737dca827e1960",
-      "balance_wei": "8011148399985",
-      "balance_eth": 0.000008011148399985
+      "address": "0xbda8136e25ae860538101aa54a076f4f07493770",
+      "balance_wei": "6618464002281",
+      "balance_eth": 6.618464002281e-06
     },
     {
       "rank": 318,
-      "address": "0x9dea397fb65b6de12475347d15f6d349d1c0fa5c",
-      "balance_wei": "7981833717206",
-      "balance_eth": 0.000007981833717206
+      "address": "0x43fcf01300da39eef301909687acc61fe284dd25",
+      "balance_wei": "6531443645576",
+      "balance_eth": 6.531443645576e-06
     },
     {
       "rank": 319,
-      "address": "0x1c26d2dfdace03f0f6d0aaca233d00728b9e58da",
-      "balance_wei": "7662932134153",
-      "balance_eth": 0.000007662932134153
+      "address": "0xbb15dd5e0376bc7e986980cc5b115a9036a3782b",
+      "balance_wei": "6499986987303",
+      "balance_eth": 6.499986987303e-06
     },
     {
       "rank": 320,
-      "address": "0x6b9e9e10abb661b56b0602817c3f4bcd7f4d32c2",
-      "balance_wei": "7350346017198",
-      "balance_eth": 0.000007350346017198
+      "address": "0xd4e8969758acfcc39b19a6b7dba0533798f46e63",
+      "balance_wei": "6487408549908",
+      "balance_eth": 6.487408549908e-06
     },
     {
       "rank": 321,
-      "address": "0x4df287ead382515b7456d715ae907f18377fe1d5",
-      "balance_wei": "7200902079617",
-      "balance_eth": 0.000007200902079617
+      "address": "0x52ecc67bcaff974728160eacb70eed1945d1c94f",
+      "balance_wei": "5580537100120",
+      "balance_eth": 5.58053710012e-06
     },
     {
       "rank": 322,
-      "address": "0x13da8ff01c011b8734a1d4c4f32159e8d88dffa5",
-      "balance_wei": "7166044645009",
-      "balance_eth": 0.000007166044645009
+      "address": "0xed9500a36809900035e9a144fa7388113d1389b2",
+      "balance_wei": "5540673543013",
+      "balance_eth": 5.540673543013e-06
     },
     {
       "rank": 323,
-      "address": "0x54b277c51c9e4b33d9489d2f1a03c47b6afe140e",
-      "balance_wei": "7026792828511",
-      "balance_eth": 0.000007026792828511
+      "address": "0xc245b59739b0628aaa855212eeeb751d75f46f05",
+      "balance_wei": "5487006265710",
+      "balance_eth": 5.48700626571e-06
     },
     {
       "rank": 324,
-      "address": "0xd07ec41468d0644c44f2f91eafd188002332e914",
-      "balance_wei": "6888186271582",
-      "balance_eth": 0.000006888186271582
+      "address": "0xe26510b9abc206cac99f5aeefb281899f8c70122",
+      "balance_wei": "5125805845521",
+      "balance_eth": 5.125805845521e-06
     },
     {
       "rank": 325,
-      "address": "0xfde22caff0dba1d1aa5d8d4543ab1b3ba6be0b5c",
-      "balance_wei": "6860862809193",
-      "balance_eth": 0.000006860862809193
+      "address": "0xe7a52a6537c52aa12a922000a1d0794fe0da1ac0",
+      "balance_wei": "5091625473570",
+      "balance_eth": 5.09162547357e-06
     },
     {
       "rank": 326,
-      "address": "0xd4e8969758acfcc39b19a6b7dba0533798f46e63",
-      "balance_wei": "6682047231147",
-      "balance_eth": 0.000006682047231147
+      "address": "0x518a6a26260ea3d87b12332bee82f8a86b32a7d0",
+      "balance_wei": "4934912080043",
+      "balance_eth": 4.934912080043e-06
     },
     {
       "rank": 327,
-      "address": "0xbda8136e25ae860538101aa54a076f4f07493770",
-      "balance_wei": "6657573717642",
-      "balance_eth": 0.000006657573717642
+      "address": "0xadcc19c8873193223460f67552ddec01c16ce32e",
+      "balance_wei": "4756640221717",
+      "balance_eth": 4.756640221717e-06
     },
     {
       "rank": 328,
-      "address": "0x43fcf01300da39eef301909687acc61fe284dd25",
-      "balance_wei": "6583999745595",
-      "balance_eth": 0.000006583999745595
+      "address": "0x49545640b9f3266d13cce842b298d450c0f8d776",
+      "balance_wei": "4532723509391",
+      "balance_eth": 4.532723509391e-06
     },
     {
       "rank": 329,
-      "address": "0xbb15dd5e0376bc7e986980cc5b115a9036a3782b",
-      "balance_wei": "6536393193356",
-      "balance_eth": 0.000006536393193356
+      "address": "0x75a6592fa4838d897ade055d78f1fbaaeedc21e1",
+      "balance_wei": "4477439865096",
+      "balance_eth": 4.477439865096e-06
     },
     {
       "rank": 330,
-      "address": "0xed9500a36809900035e9a144fa7388113d1389b2",
-      "balance_wei": "5780444757954",
-      "balance_eth": 0.000005780444757954
+      "address": "0xc0d001f91926f46945cc5149bc98d9d61d821631",
+      "balance_wei": "4441781583030",
+      "balance_eth": 4.44178158303e-06
     },
     {
       "rank": 331,
-      "address": "0x52ecc67bcaff974728160eacb70eed1945d1c94f",
-      "balance_wei": "5691420473194",
-      "balance_eth": 0.000005691420473194
+      "address": "0x38299f853e7b3f3aeed835d72ae45af86765a58e",
+      "balance_wei": "4404395004905",
+      "balance_eth": 4.404395004905e-06
     },
     {
       "rank": 332,
-      "address": "0xc245b59739b0628aaa855212eeeb751d75f46f05",
-      "balance_wei": "5517599132395",
-      "balance_eth": 0.000005517599132395
+      "address": "0x421d7643cf71b704c0e13d23f34be18846237574",
+      "balance_wei": "4252728452678",
+      "balance_eth": 4.252728452678e-06
     },
     {
       "rank": 333,
-      "address": "0xe26510b9abc206cac99f5aeefb281899f8c70122",
-      "balance_wei": "5166285435375",
-      "balance_eth": 0.000005166285435375
+      "address": "0x8fb06a9eed81f9a3ec54fde6d90e2fd1d5de867a",
+      "balance_wei": "4151736015605",
+      "balance_eth": 4.151736015605e-06
     },
     {
       "rank": 334,
-      "address": "0xe7a52a6537c52aa12a922000a1d0794fe0da1ac0",
-      "balance_wei": "5146782281784",
-      "balance_eth": 0.000005146782281784
+      "address": "0x3f6c42409da6faf117095131168949ab81d5947d",
+      "balance_wei": "4138815488611",
+      "balance_eth": 4.138815488611e-06
     },
     {
       "rank": 335,
-      "address": "0x518a6a26260ea3d87b12332bee82f8a86b32a7d0",
-      "balance_wei": "4976039477710",
-      "balance_eth": 0.00000497603947771
+      "address": "0x80f946bf39531e65dbedfca1b9e29cac562d43a4",
+      "balance_wei": "4115707386232",
+      "balance_eth": 4.115707386232e-06
     },
     {
       "rank": 336,
-      "address": "0xadcc19c8873193223460f67552ddec01c16ce32e",
-      "balance_wei": "4800473172063",
-      "balance_eth": 0.000004800473172063
+      "address": "0x23b49e64843f179f85c573ebc8fe22a1493101b8",
+      "balance_wei": "4057061106271",
+      "balance_eth": 4.057061106271e-06
     },
     {
       "rank": 337,
-      "address": "0x49545640b9f3266d13cce842b298d450c0f8d776",
-      "balance_wei": "4606982539952",
-      "balance_eth": 0.000004606982539952
+      "address": "0x84b5b97641b54fbc85b83f550efe8f44a0249ff5",
+      "balance_wei": "3774238986949",
+      "balance_eth": 3.774238986949e-06
     },
     {
       "rank": 338,
-      "address": "0x75a6592fa4838d897ade055d78f1fbaaeedc21e1",
-      "balance_wei": "4524314936023",
-      "balance_eth": 0.000004524314936023
+      "address": "0x6bbbfd870eb23b51446379e53310b83f3e3993f3",
+      "balance_wei": "3598332894863",
+      "balance_eth": 3.598332894863e-06
     },
     {
       "rank": 339,
-      "address": "0xc0d001f91926f46945cc5149bc98d9d61d821631",
-      "balance_wei": "4495471131531",
-      "balance_eth": 0.000004495471131531
+      "address": "0xdc61121e24c2d6394df8bfb8885eb04983a1afcd",
+      "balance_wei": "3565297593247",
+      "balance_eth": 3.565297593247e-06
     },
     {
       "rank": 340,
-      "address": "0x38299f853e7b3f3aeed835d72ae45af86765a58e",
-      "balance_wei": "4440823002639",
-      "balance_eth": 0.000004440823002639
+      "address": "0xe6386827c99639ccbc253f70609fbb2b999b5895",
+      "balance_wei": "3563799980093",
+      "balance_eth": 3.563799980093e-06
     },
     {
       "rank": 341,
-      "address": "0x421d7643cf71b704c0e13d23f34be18846237574",
-      "balance_wei": "4278590872086",
-      "balance_eth": 0.000004278590872086
+      "address": "0x7386e6cd5655c0a7f25528552786e92388058787",
+      "balance_wei": "3551703318668",
+      "balance_eth": 3.551703318668e-06
     },
     {
       "rank": 342,
-      "address": "0x3f6c42409da6faf117095131168949ab81d5947d",
-      "balance_wei": "4220717948251",
-      "balance_eth": 0.000004220717948251
+      "address": "0x2148eaece1d0aca0aa98d59eba934bec63a2fc7b",
+      "balance_wei": "3532562569124",
+      "balance_eth": 3.532562569124e-06
     },
     {
       "rank": 343,
-      "address": "0x80f946bf39531e65dbedfca1b9e29cac562d43a4",
-      "balance_wei": "4195121676633",
-      "balance_eth": 0.000004195121676633
+      "address": "0x7e0d9437e77b110d54e45fd64892f334db22100d",
+      "balance_wei": "3511722999919",
+      "balance_eth": 3.511722999919e-06
     },
     {
       "rank": 344,
-      "address": "0x8fb06a9eed81f9a3ec54fde6d90e2fd1d5de867a",
-      "balance_wei": "4181627662384",
-      "balance_eth": 0.000004181627662384
+      "address": "0xe74b1ea522b9d558c8e8719c3b1c4a9050b531ca",
+      "balance_wei": "3496508654546",
+      "balance_eth": 3.496508654546e-06
     },
     {
       "rank": 345,
-      "address": "0x23b49e64843f179f85c573ebc8fe22a1493101b8",
-      "balance_wei": "4089708125304",
-      "balance_eth": 0.000004089708125304
+      "address": "0x6df287008abf37b82c64c397408f532b70142a2b",
+      "balance_wei": "3486470859653",
+      "balance_eth": 3.486470859653e-06
     },
     {
       "rank": 346,
-      "address": "0x84b5b97641b54fbc85b83f550efe8f44a0249ff5",
-      "balance_wei": "3847168033656",
-      "balance_eth": 0.000003847168033656
+      "address": "0xc4bc18beb39f73e150fde2d518a3240fd8c95baf",
+      "balance_wei": "3290696867625",
+      "balance_eth": 3.290696867625e-06
     },
     {
       "rank": 347,
-      "address": "0xe6386827c99639ccbc253f70609fbb2b999b5895",
-      "balance_wei": "3719071969041",
-      "balance_eth": 0.000003719071969041
+      "address": "0x48810fcb21078b807f203b27577ea4b0665a7c4c",
+      "balance_wei": "3286268336628",
+      "balance_eth": 3.286268336628e-06
     },
     {
       "rank": 348,
-      "address": "0xdc61121e24c2d6394df8bfb8885eb04983a1afcd",
-      "balance_wei": "3587209899719",
-      "balance_eth": 0.000003587209899719
+      "address": "0x99e96a9ca181f9270e4339c9bb592880096c1684",
+      "balance_wei": "3280348769538",
+      "balance_eth": 3.280348769538e-06
     },
     {
       "rank": 349,
-      "address": "0x7e0d9437e77b110d54e45fd64892f334db22100d",
-      "balance_wei": "3579459014272",
-      "balance_eth": 0.000003579459014272
+      "address": "0xa511ddba25ffd74f19a400fa581a15b5044855ce",
+      "balance_wei": "3254249618363",
+      "balance_eth": 3.254249618363e-06
     },
     {
       "rank": 350,
-      "address": "0x7386e6cd5655c0a7f25528552786e92388058787",
-      "balance_wei": "3571530965272",
-      "balance_eth": 0.000003571530965272
+      "address": "0x2840c52b4a2e93585120ffb010551af94add41ec",
+      "balance_wei": "3244980117680",
+      "balance_eth": 3.24498011768e-06
     },
     {
       "rank": 351,
-      "address": "0xe74b1ea522b9d558c8e8719c3b1c4a9050b531ca",
-      "balance_wei": "3553305197042",
-      "balance_eth": 0.000003553305197042
+      "address": "0x0fe6967f9a5bb235fc74a63e3f3fc5853c55c083",
+      "balance_wei": "3192201387984",
+      "balance_eth": 3.192201387984e-06
     },
     {
       "rank": 352,
-      "address": "0x2148eaece1d0aca0aa98d59eba934bec63a2fc7b",
-      "balance_wei": "3552259141188",
-      "balance_eth": 0.000003552259141188
+      "address": "0x5f32460be704ec3b67f15adc74c34ee4241f41ec",
+      "balance_wei": "3106802545590",
+      "balance_eth": 3.10680254559e-06
     },
     {
       "rank": 353,
-      "address": "0x6df287008abf37b82c64c397408f532b70142a2b",
-      "balance_wei": "3505910622511",
-      "balance_eth": 0.000003505910622511
+      "address": "0x281048d57e363cac4ec1b41c774f59922de92270",
+      "balance_wei": "2925648821460",
+      "balance_eth": 2.92564882146e-06
     },
     {
       "rank": 354,
-      "address": "0x48810fcb21078b807f203b27577ea4b0665a7c4c",
-      "balance_wei": "3407839173122",
-      "balance_eth": 0.000003407839173122
+      "address": "0x5d1f4e7806d1d3a4f14df963832d9ffd0a6009b7",
+      "balance_wei": "2868226406173",
+      "balance_eth": 2.868226406173e-06
     },
     {
       "rank": 355,
-      "address": "0x99e96a9ca181f9270e4339c9bb592880096c1684",
-      "balance_wei": "3388937105586",
-      "balance_eth": 0.000003388937105586
+      "address": "0x30d76dcec1eb5cc8ecce5e5b98642faef160e404",
+      "balance_wei": "2645863283646",
+      "balance_eth": 2.645863283646e-06
     },
     {
       "rank": 356,
-      "address": "0xa511ddba25ffd74f19a400fa581a15b5044855ce",
-      "balance_wei": "3320547166358",
-      "balance_eth": 0.000003320547166358
+      "address": "0xb9f4daae515f61be0aac9314d7f46d16ce8ddb8a",
+      "balance_wei": "2527985738767",
+      "balance_eth": 2.527985738767e-06
     },
     {
       "rank": 357,
-      "address": "0xc4bc18beb39f73e150fde2d518a3240fd8c95baf",
-      "balance_wei": "3311116737280",
-      "balance_eth": 0.00000331111673728
+      "address": "0xda1fefc140725a3a9a99f880f9c3406b60cf4d2e",
+      "balance_wei": "2423427447937",
+      "balance_eth": 2.423427447937e-06
     },
     {
       "rank": 358,
-      "address": "0x2840c52b4a2e93585120ffb010551af94add41ec",
-      "balance_wei": "3270463548086",
-      "balance_eth": 0.000003270463548086
+      "address": "0x9ddde2f8a72b0511d68fd45083ac3bc004fb61ee",
+      "balance_wei": "2414866531406",
+      "balance_eth": 2.414866531406e-06
     },
     {
       "rank": 359,
-      "address": "0x0fe6967f9a5bb235fc74a63e3f3fc5853c55c083",
-      "balance_wei": "3243921022931",
-      "balance_eth": 0.000003243921022931
+      "address": "0x664138a8744093833517707508df0ee3be6f6af1",
+      "balance_wei": "2354530828128",
+      "balance_eth": 2.354530828128e-06
     },
     {
       "rank": 360,
-      "address": "0x5f32460be704ec3b67f15adc74c34ee4241f41ec",
-      "balance_wei": "3131777851776",
-      "balance_eth": 0.000003131777851776
+      "address": "0xd2b38f18699b24edfa8dc4dc9ffcad2ceebfb950",
+      "balance_wei": "2221800144397",
+      "balance_eth": 2.221800144397e-06
     },
     {
       "rank": 361,
-      "address": "0x281048d57e363cac4ec1b41c774f59922de92270",
-      "balance_wei": "2947983241592",
-      "balance_eth": 0.000002947983241592
+      "address": "0x38602d1446fe063444b04c3ca5ecde0cba104240",
+      "balance_wei": "2174941545608",
+      "balance_eth": 2.174941545608e-06
     },
     {
       "rank": 362,
-      "address": "0x5d1f4e7806d1d3a4f14df963832d9ffd0a6009b7",
-      "balance_wei": "2891212099313",
-      "balance_eth": 0.000002891212099313
+      "address": "0xa2c324ec1787e19b9933d7cb778642eb90e035d5",
+      "balance_wei": "2108986530297",
+      "balance_eth": 2.108986530297e-06
     },
     {
       "rank": 363,
-      "address": "0x30d76dcec1eb5cc8ecce5e5b98642faef160e404",
-      "balance_wei": "2672046703963",
-      "balance_eth": 0.000002672046703963
+      "address": "0xe7075f1aeae6b5e0521a5e094f6d6bd25575165f",
+      "balance_wei": "2108285779763",
+      "balance_eth": 2.108285779763e-06
     },
     {
       "rank": 364,
-      "address": "0xb9f4daae515f61be0aac9314d7f46d16ce8ddb8a",
-      "balance_wei": "2605507925748",
-      "balance_eth": 0.000002605507925748
+      "address": "0xe40ff298079493cba637d92089e3d1db403974cb",
+      "balance_wei": "2066656897331",
+      "balance_eth": 2.066656897331e-06
     },
     {
       "rank": 365,
-      "address": "0xda1fefc140725a3a9a99f880f9c3406b60cf4d2e",
-      "balance_wei": "2499828163443",
-      "balance_eth": 0.000002499828163443
+      "address": "0x4da6fc68499fb3753e77dd6871f2a0e4dc02febe",
+      "balance_wei": "2053525131513",
+      "balance_eth": 2.053525131513e-06
     },
     {
       "rank": 366,
-      "address": "0x9ddde2f8a72b0511d68fd45083ac3bc004fb61ee",
-      "balance_wei": "2437121803940",
-      "balance_eth": 0.00000243712180394
+      "address": "0x666f4c1ab6f45376e5115742ee78aba0216c2f09",
+      "balance_wei": "1996966049585",
+      "balance_eth": 1.996966049585e-06
     },
     {
       "rank": 367,
-      "address": "0x664138a8744093833517707508df0ee3be6f6af1",
-      "balance_wei": "2426745804447",
-      "balance_eth": 0.000002426745804447
+      "address": "0xe4f274f36da1a972e9a326c01b70834d5677d6dc",
+      "balance_wei": "1978005993492",
+      "balance_eth": 1.978005993492e-06
     },
     {
       "rank": 368,
-      "address": "0xd2b38f18699b24edfa8dc4dc9ffcad2ceebfb950",
-      "balance_wei": "2337270984246",
-      "balance_eth": 0.000002337270984246
+      "address": "0xf60fa1c52abd88d03356bb171aa82a70fd14a29a",
+      "balance_wei": "1855991310161",
+      "balance_eth": 1.855991310161e-06
     },
     {
       "rank": 369,
-      "address": "0x38602d1446fe063444b04c3ca5ecde0cba104240",
-      "balance_wei": "2218171800009",
-      "balance_eth": 0.000002218171800009
+      "address": "0x784ff12d303eba27f3abe123e7f7ded1f53cdd42",
+      "balance_wei": "1832376761832",
+      "balance_eth": 1.832376761832e-06
     },
     {
       "rank": 370,
-      "address": "0xe7075f1aeae6b5e0521a5e094f6d6bd25575165f",
-      "balance_wei": "2168439480466",
-      "balance_eth": 0.000002168439480466
+      "address": "0x123a092b9b84ce848a3daf28d957eab30383fd2d",
+      "balance_wei": "1780505907446",
+      "balance_eth": 1.780505907446e-06
     },
     {
       "rank": 371,
-      "address": "0xa2c324ec1787e19b9933d7cb778642eb90e035d5",
-      "balance_wei": "2125945913391",
-      "balance_eth": 0.000002125945913391
+      "address": "0xfff221b3bc3bb02b338baaf8e53053d87c67fb8a",
+      "balance_wei": "1759203326711",
+      "balance_eth": 1.759203326711e-06
     },
     {
       "rank": 372,
-      "address": "0xe40ff298079493cba637d92089e3d1db403974cb",
-      "balance_wei": "2105619458906",
-      "balance_eth": 0.000002105619458906
+      "address": "0xeb3dc481728603abb2c689cdab66dd9f6111bc37",
+      "balance_wei": "1697895006683",
+      "balance_eth": 1.697895006683e-06
     },
     {
       "rank": 373,
-      "address": "0x4da6fc68499fb3753e77dd6871f2a0e4dc02febe",
-      "balance_wei": "2069202766748",
-      "balance_eth": 0.000002069202766748
+      "address": "0x1657f9c470e1a25d906885cbf7d60052264e1a01",
+      "balance_wei": "1691782009216",
+      "balance_eth": 1.691782009216e-06
     },
     {
       "rank": 374,
-      "address": "0x666f4c1ab6f45376e5115742ee78aba0216c2f09",
-      "balance_wei": "2053758413244",
-      "balance_eth": 0.000002053758413244
+      "address": "0xf3133d32b7fc27d5f82b4b3fa93bb91c921cbcb7",
+      "balance_wei": "1644741378838",
+      "balance_eth": 1.644741378838e-06
     },
     {
       "rank": 375,
-      "address": "0xe4f274f36da1a972e9a326c01b70834d5677d6dc",
-      "balance_wei": "2017465593679",
-      "balance_eth": 0.000002017465593679
+      "address": "0xe3fc95aba6655619db88b523ab487d5273db484f",
+      "balance_wei": "1631250052348",
+      "balance_eth": 1.631250052348e-06
     },
     {
       "rank": 376,
-      "address": "0xf60fa1c52abd88d03356bb171aa82a70fd14a29a",
-      "balance_wei": "1893395457379",
-      "balance_eth": 0.000001893395457379
+      "address": "0x67bebb1fb5044eafb1026f2342241ea4619b2872",
+      "balance_wei": "1545421882762",
+      "balance_eth": 1.545421882762e-06
     },
     {
       "rank": 377,
-      "address": "0x784ff12d303eba27f3abe123e7f7ded1f53cdd42",
-      "balance_wei": "1848779775575",
-      "balance_eth": 0.000001848779775575
+      "address": "0x158c81cc3aa51e613c33900713051724f9b60583",
+      "balance_wei": "1495709506241",
+      "balance_eth": 1.495709506241e-06
     },
     {
       "rank": 378,
-      "address": "0x123a092b9b84ce848a3daf28d957eab30383fd2d",
-      "balance_wei": "1816068482553",
-      "balance_eth": 0.000001816068482553
+      "address": "0x66bc5beabd578df96fc9e9cc01a20848c1f419c7",
+      "balance_wei": "1432720590630",
+      "balance_eth": 1.43272059063e-06
     },
     {
       "rank": 379,
-      "address": "0x1657f9c470e1a25d906885cbf7d60052264e1a01",
-      "balance_wei": "1779506373064",
-      "balance_eth": 0.000001779506373064
+      "address": "0x1c3416a34c86f9ddcd05c7828bf5693308d19e0b",
+      "balance_wei": "1416581190380",
+      "balance_eth": 1.41658119038e-06
     },
     {
       "rank": 380,
-      "address": "0xfff221b3bc3bb02b338baaf8e53053d87c67fb8a",
-      "balance_wei": "1773024665814",
-      "balance_eth": 0.000001773024665814
+      "address": "0x6cfe660be5f748ee89b3e986e0e59a90a157c7cb",
+      "balance_wei": "1374692928126",
+      "balance_eth": 1.374692928126e-06
     },
     {
       "rank": 381,
-      "address": "0xeb3dc481728603abb2c689cdab66dd9f6111bc37",
-      "balance_wei": "1707419946690",
-      "balance_eth": 0.00000170741994669
+      "address": "0x086da791cf6196bd8789266280480b63d4e2f2c0",
+      "balance_wei": "1241650099586",
+      "balance_eth": 1.241650099586e-06
     },
     {
       "rank": 382,
-      "address": "0xf3133d32b7fc27d5f82b4b3fa93bb91c921cbcb7",
-      "balance_wei": "1705836364980",
-      "balance_eth": 0.00000170583636498
+      "address": "0x26e7709c399f866fc4f1cc8a86120511566616a6",
+      "balance_wei": "1189725110656",
+      "balance_eth": 1.189725110656e-06
     },
     {
       "rank": 383,
-      "address": "0xe3fc95aba6655619db88b523ab487d5273db484f",
-      "balance_wei": "1662788230553",
-      "balance_eth": 0.000001662788230553
+      "address": "0xe5543b71a05c559a01fb0c928e201e959df51699",
+      "balance_wei": "1108619710614",
+      "balance_eth": 1.108619710614e-06
     },
     {
       "rank": 384,
-      "address": "0x67bebb1fb5044eafb1026f2342241ea4619b2872",
-      "balance_wei": "1592206209152",
-      "balance_eth": 0.000001592206209152
+      "address": "0x11e379b10c29c52a5b3f97c7d6d57a45b25f735b",
+      "balance_wei": "1059862764972",
+      "balance_eth": 1.059862764972e-06
     },
     {
       "rank": 385,
-      "address": "0x158c81cc3aa51e613c33900713051724f9b60583",
-      "balance_wei": "1507329031286",
-      "balance_eth": 0.000001507329031286
+      "address": "0xd40698132954e5559028b3bb635b02f52042dcb6",
+      "balance_wei": "1047125639335",
+      "balance_eth": 1.047125639335e-06
     },
     {
       "rank": 386,
-      "address": "0x66bc5beabd578df96fc9e9cc01a20848c1f419c7",
-      "balance_wei": "1459751466035",
-      "balance_eth": 0.000001459751466035
+      "address": "0x7df88c2b65b61d868b8bb958825506a86986b38e",
+      "balance_wei": "994430398062",
+      "balance_eth": 9.94430398062e-07
     },
     {
       "rank": 387,
-      "address": "0x1c3416a34c86f9ddcd05c7828bf5693308d19e0b",
-      "balance_wei": "1442761600644",
-      "balance_eth": 0.000001442761600644
+      "address": "0x391a3ea52c4a9f04be6900c3fd057dd9676c72e1",
+      "balance_wei": "985125525537",
+      "balance_eth": 9.85125525537e-07
     },
     {
       "rank": 388,
-      "address": "0x6cfe660be5f748ee89b3e986e0e59a90a157c7cb",
-      "balance_wei": "1399682617408",
-      "balance_eth": 0.000001399682617408
+      "address": "0x3606b3b515f3406f49023eaecc20c267f396271f",
+      "balance_wei": "967145385009",
+      "balance_eth": 9.67145385009e-07
     },
     {
       "rank": 389,
-      "address": "0x086da791cf6196bd8789266280480b63d4e2f2c0",
-      "balance_wei": "1248815732960",
-      "balance_eth": 0.00000124881573296
+      "address": "0xdfee9f4f089e279d425f3ba43f0249f6b716ab33",
+      "balance_wei": "892219684277",
+      "balance_eth": 8.92219684277e-07
     },
     {
       "rank": 390,
-      "address": "0x26e7709c399f866fc4f1cc8a86120511566616a6",
-      "balance_wei": "1196925085216",
-      "balance_eth": 0.000001196925085216
+      "address": "0x6215922866a4d1879d1b19756a4f59e49cfe3d82",
+      "balance_wei": "827988886171",
+      "balance_eth": 8.27988886171e-07
     },
     {
       "rank": 391,
-      "address": "0xe5543b71a05c559a01fb0c928e201e959df51699",
-      "balance_wei": "1118784406014",
-      "balance_eth": 0.000001118784406014
+      "address": "0x51faac1a4072bafb87a4cc50673ed4dad9a66817",
+      "balance_wei": "749060981320",
+      "balance_eth": 7.4906098132e-07
     },
     {
       "rank": 392,
-      "address": "0x11e379b10c29c52a5b3f97c7d6d57a45b25f735b",
-      "balance_wei": "1079472291349",
-      "balance_eth": 0.000001079472291349
+      "address": "0x9779b010727b2ce69fca673b3b3fbe0010b3ff85",
+      "balance_wei": "717531034750",
+      "balance_eth": 7.1753103475e-07
     },
     {
       "rank": 393,
-      "address": "0xd40698132954e5559028b3bb635b02f52042dcb6",
-      "balance_wei": "1064107676744",
-      "balance_eth": 0.000001064107676744
+      "address": "0xdc4551b2a23f52dca3a7821f2b47207a020ded88",
+      "balance_wei": "713751763693",
+      "balance_eth": 7.13751763693e-07
     },
     {
       "rank": 394,
-      "address": "0x7df88c2b65b61d868b8bb958825506a86986b38e",
-      "balance_wei": "1045940353711",
-      "balance_eth": 0.000001045940353711
+      "address": "0x4f0d861281161f39c62b790995fb1e7a0b81b07b",
+      "balance_wei": "665151080866",
+      "balance_eth": 6.65151080866e-07
     },
     {
       "rank": 395,
-      "address": "0x391a3ea52c4a9f04be6900c3fd057dd9676c72e1",
-      "balance_wei": "1036257502903",
-      "balance_eth": 0.000001036257502903
+      "address": "0x975ac139fe8d60200b9b02ef54cfa5b207ed5524",
+      "balance_wei": "627761692067",
+      "balance_eth": 6.27761692067e-07
     },
     {
       "rank": 396,
-      "address": "0x3606b3b515f3406f49023eaecc20c267f396271f",
-      "balance_wei": "999560293831",
-      "balance_eth": 9.99560293831e-7
+      "address": "0xd935c401c0f7a9d752ee90b0c98f40ece7370d30",
+      "balance_wei": "623214663018",
+      "balance_eth": 6.23214663018e-07
     },
     {
       "rank": 397,
-      "address": "0xdfee9f4f089e279d425f3ba43f0249f6b716ab33",
-      "balance_wei": "910224372659",
-      "balance_eth": 9.10224372659e-7
+      "address": "0x46acaf03cbdca1399f6784d51bd3cb6df0008a9b",
+      "balance_wei": "591000781996",
+      "balance_eth": 5.91000781996e-07
     },
     {
       "rank": 398,
-      "address": "0x6215922866a4d1879d1b19756a4f59e49cfe3d82",
-      "balance_wei": "843988365648",
-      "balance_eth": 8.43988365648e-7
+      "address": "0x0b783a88703086d53b7db0b1dc61bb55db1e2584",
+      "balance_wei": "569381448195",
+      "balance_eth": 5.69381448195e-07
     },
     {
       "rank": 399,
-      "address": "0x51faac1a4072bafb87a4cc50673ed4dad9a66817",
-      "balance_wei": "764163757269",
-      "balance_eth": 7.64163757269e-7
+      "address": "0xd92b2d4a44da3ea2a9832f4d7b9ddc3e3f142971",
+      "balance_wei": "564701650704",
+      "balance_eth": 5.64701650704e-07
     },
     {
       "rank": 400,
-      "address": "0x9779b010727b2ce69fca673b3b3fbe0010b3ff85",
-      "balance_wei": "730905938708",
-      "balance_eth": 7.30905938708e-7
+      "address": "0xbfc699a6f932a440a7745125815427103de1c1f9",
+      "balance_wei": "532668661363",
+      "balance_eth": 5.32668661363e-07
     },
     {
       "rank": 401,
-      "address": "0xdc4551b2a23f52dca3a7821f2b47207a020ded88",
-      "balance_wei": "722382008822",
-      "balance_eth": 7.22382008822e-7
+      "address": "0xbbdc1d406c4aaee056dbbd0394d80eedba67de93",
+      "balance_wei": "503189157827",
+      "balance_eth": 5.03189157827e-07
     },
     {
       "rank": 402,
-      "address": "0x4f0d861281161f39c62b790995fb1e7a0b81b07b",
-      "balance_wei": "685091012061",
-      "balance_eth": 6.85091012061e-7
+      "address": "0xbc05e632ba56f51bfb84022057bb2d75746141cc",
+      "balance_wei": "460512747668",
+      "balance_eth": 4.60512747668e-07
     },
     {
       "rank": 403,
-      "address": "0x975ac139fe8d60200b9b02ef54cfa5b207ed5524",
-      "balance_wei": "647287359769",
-      "balance_eth": 6.47287359769e-7
+      "address": "0x53ec525b9df849be99263311f5b7f9fd6cfebea6",
+      "balance_wei": "458451902551",
+      "balance_eth": 4.58451902551e-07
     },
     {
       "rank": 404,
-      "address": "0xd935c401c0f7a9d752ee90b0c98f40ece7370d30",
-      "balance_wei": "635569963663",
-      "balance_eth": 6.35569963663e-7
+      "address": "0xc4150a78869e79465e15f254958c38af8e904074",
+      "balance_wei": "370608932076",
+      "balance_eth": 3.70608932076e-07
     },
     {
       "rank": 405,
-      "address": "0x46acaf03cbdca1399f6784d51bd3cb6df0008a9b",
-      "balance_wei": "612892993576",
-      "balance_eth": 6.12892993576e-7
+      "address": "0xd2a66c9647963385dbbb66caa65a41ab160b9daa",
+      "balance_wei": "334042380398",
+      "balance_eth": 3.34042380398e-07
     },
     {
       "rank": 406,
-      "address": "0x0b783a88703086d53b7db0b1dc61bb55db1e2584",
-      "balance_wei": "587503407506",
-      "balance_eth": 5.87503407506e-7
+      "address": "0x20007c6aa01e6a0e73d1bab69666438ff43b5ed8",
+      "balance_wei": "301709197496",
+      "balance_eth": 3.01709197496e-07
     },
     {
       "rank": 407,
-      "address": "0xd92b2d4a44da3ea2a9832f4d7b9ddc3e3f142971",
-      "balance_wei": "582259985680",
-      "balance_eth": 5.8225998568e-7
+      "address": "0xc12cc48d7b313c504ce6fbf97e2ae06e9f92f2a9",
+      "balance_wei": "281185263528",
+      "balance_eth": 2.81185263528e-07
     },
     {
       "rank": 408,
-      "address": "0xbfc699a6f932a440a7745125815427103de1c1f9",
-      "balance_wei": "552501812112",
-      "balance_eth": 5.52501812112e-7
+      "address": "0xf5087f2efd4072a0909f1dd2962a53ccb92880d3",
+      "balance_wei": "251319955851",
+      "balance_eth": 2.51319955851e-07
     },
     {
       "rank": 409,
-      "address": "0xbbdc1d406c4aaee056dbbd0394d80eedba67de93",
-      "balance_wei": "508465148726",
-      "balance_eth": 5.08465148726e-7
+      "address": "0x21572b6a855ee8b1392ed1003ecf3474fa83de3e",
+      "balance_wei": "202136591875",
+      "balance_eth": 2.02136591875e-07
     },
     {
       "rank": 410,
-      "address": "0xbc05e632ba56f51bfb84022057bb2d75746141cc",
-      "balance_wei": "464690257352",
-      "balance_eth": 4.64690257352e-7
+      "address": "0x27f4eb2d758d8d5f0af8a03415a63174ea201215",
+      "balance_wei": "47849845299",
+      "balance_eth": 4.7849845299e-08
     },
     {
       "rank": 411,
-      "address": "0x53ec525b9df849be99263311f5b7f9fd6cfebea6",
-      "balance_wei": "463304948367",
-      "balance_eth": 4.63304948367e-7
+      "address": "0x45adfc3755e9cd0ccb4f9d37b79f178162a7ac33",
+      "balance_wei": "40182869335",
+      "balance_eth": 4.0182869335e-08
     },
     {
       "rank": 412,
-      "address": "0xc4150a78869e79465e15f254958c38af8e904074",
-      "balance_wei": "381987676800",
-      "balance_eth": 3.819876768e-7
+      "address": "0x9e3cdeeba08609d12da34f945943f2e1a8c6427d",
+      "balance_wei": "36160442728",
+      "balance_eth": 3.6160442728e-08
     },
     {
       "rank": 413,
-      "address": "0xd2a66c9647963385dbbb66caa65a41ab160b9daa",
-      "balance_wei": "352853797706",
-      "balance_eth": 3.52853797706e-7
+      "address": "0x13fb97da9d2407da6dbc2d6c175b51d0f5d9d903",
+      "balance_wei": "34835802925",
+      "balance_eth": 3.4835802925e-08
     },
     {
       "rank": 414,
-      "address": "0x20007c6aa01e6a0e73d1bab69666438ff43b5ed8",
-      "balance_wei": "307870051664",
-      "balance_eth": 3.07870051664e-7
+      "address": "0x7c76a64ac61d1eeafe2b8af6f7f0a6a1890418f3",
+      "balance_wei": "26145259751",
+      "balance_eth": 2.6145259751e-08
     },
     {
       "rank": 415,
-      "address": "0xc12cc48d7b313c504ce6fbf97e2ae06e9f92f2a9",
-      "balance_wei": "286867263173",
-      "balance_eth": 2.86867263173e-7
+      "address": "0xa28c09f7e19c6b56c4e10ac0b083cb3f28370951",
+      "balance_wei": "11928173759",
+      "balance_eth": 1.1928173759e-08
     },
     {
       "rank": 416,
-      "address": "0xf5087f2efd4072a0909f1dd2962a53ccb92880d3",
-      "balance_wei": "259040288302",
-      "balance_eth": 2.59040288302e-7
-    },
-    {
-      "rank": 417,
-      "address": "0x21572b6a855ee8b1392ed1003ecf3474fa83de3e",
-      "balance_wei": "203651781092",
-      "balance_eth": 2.03651781092e-7
-    },
-    {
-      "rank": 418,
-      "address": "0x27f4eb2d758d8d5f0af8a03415a63174ea201215",
-      "balance_wei": "48792717200",
-      "balance_eth": 4.87927172e-8
-    },
-    {
-      "rank": 419,
-      "address": "0x45adfc3755e9cd0ccb4f9d37b79f178162a7ac33",
-      "balance_wei": "42843226140",
-      "balance_eth": 4.284322614e-8
-    },
-    {
-      "rank": 420,
-      "address": "0x9e3cdeeba08609d12da34f945943f2e1a8c6427d",
-      "balance_wei": "38558039675",
-      "balance_eth": 3.8558039675e-8
-    },
-    {
-      "rank": 421,
-      "address": "0x13fb97da9d2407da6dbc2d6c175b51d0f5d9d903",
-      "balance_wei": "36798823735",
-      "balance_eth": 3.6798823735e-8
-    },
-    {
-      "rank": 422,
-      "address": "0x7c76a64ac61d1eeafe2b8af6f7f0a6a1890418f3",
-      "balance_wei": "26310671217",
-      "balance_eth": 2.6310671217e-8
-    },
-    {
-      "rank": 423,
-      "address": "0xa28c09f7e19c6b56c4e10ac0b083cb3f28370951",
-      "balance_wei": "12297658190",
-      "balance_eth": 1.229765819e-8
-    },
-    {
-      "rank": 424,
       "address": "0x9c68dd7b51f8ace1d4158597b28ac2aee21b1538",
-      "balance_wei": "10353393354",
-      "balance_eth": 1.0353393354e-8
+      "balance_wei": "10294690633",
+      "balance_eth": 1.0294690633e-08
     }
   ]
 }

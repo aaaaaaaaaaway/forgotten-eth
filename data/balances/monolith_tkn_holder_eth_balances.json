@@ -5,7 +5,7 @@
   "total_eth_in_balances": 191.92374441,
   "addresses_with_balance": 4263,
   "coverage_pct": 179.74,
-  "scan_date": "2026-11-13 17:32:04 UTC",
+  "scan_date": "2026-11-20 23:33:30 UTC",
   "description": "TKN holders burn tokens through the Monolith TKN token contract for a pro-rata share of ETH in Token Holder.",
   "meta": {
     "tkn_contract": "0xaaaf91d9b90df800df4f55c205fd6989c977e73a",
@@ -18,7 +18,7 @@
       "wei": "0"
     },
     "contracts_not_listed": 0,
-    "scanned_to_block": 26407556,
+    "scanned_to_block": 26459617,
     "note": "Per-entry ETH is what burn(balance) pays at the snapshot block: balance x holder ETH / totalSupply(). TKN balances sum to more than totalSupply(), so the listing is first-come-first-served and its total exceeds the Holder's ETH."
   },
   "balances": [

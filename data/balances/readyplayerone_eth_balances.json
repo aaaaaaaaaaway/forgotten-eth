@@ -4,11 +4,11 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct ReadyPlayerONE contract",
   "scan_date": "2026-03-29 19:44:58 UTC",
-  "contract_eth_balance": 24.370648,
+  "contract_eth_balance": 24.370073,
   "total_addresses_scanned": 309,
-  "addresses_with_balance": 139,
-  "total_eth_in_balances": 6.647299,
-  "coverage_pct": 27.28,
+  "addresses_with_balance": 134,
+  "total_eth_in_balances": 6.646724,
+  "coverage_pct": 27.27,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -31,8 +31,8 @@
       "total_eth": 2.857423
     },
     "<0.01 ETH": {
-      "count": 61,
-      "total_eth": 0.115154
+      "count": 56,
+      "total_eth": 0.114578
     }
   },
   "balances": [
@@ -714,8 +714,9 @@
     {
       "rank": 113,
       "address": "0xd9a8879a21b4db86d54cca1ef219baccb0d37976",
-      "balance_wei": "249850058512228",
-      "balance_eth": "0.000249850058512228"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 114,
@@ -750,8 +751,9 @@
     {
       "rank": 119,
       "address": "0xc725a0c3a1702850f1737437fd810b62a209815f",
-      "balance_wei": "115568851698522",
-      "balance_eth": "0.000115568851698522"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 120,
@@ -774,8 +776,9 @@
     {
       "rank": 123,
       "address": "0xfa64a2dd13ddb2cb170d5d0ea5481c91be06d177",
-      "balance_wei": "85562239761065",
-      "balance_eth": "0.000085562239761065"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 124,
@@ -786,14 +789,16 @@
     {
       "rank": 125,
       "address": "0x542899e9230661d5253e14c553e85db92ee9651b",
-      "balance_wei": "79089875666912",
-      "balance_eth": "0.000079089875666912"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 126,
       "address": "0xf80a1de0ef1b61cdcd49e3b2ffb3b0170a4c87a4",
-      "balance_wei": "44921122109524",
-      "balance_eth": "0.000044921122109524"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 127,
@@ -892,5 +897,5 @@
       "balance_eth": "0.000008163103020471"
     }
   ],
-  "last_event_refresh": "2026-11-06 16:23:06 UTC"
+  "last_event_refresh": "2026-11-26 04:23:05 UTC"
 }

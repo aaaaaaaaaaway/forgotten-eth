@@ -1,10 +1,10 @@
 {
   "contract": "0x53b04999c1ff2d77fcdde98935bb936a67209e4c",
   "balance_source": "eth",
-  "contract_eth_balance": 54.09177331,
-  "total_eth_in_balances": 55.49254175,
-  "addresses_with_balance": 353,
-  "coverage_pct": 102.59,
+  "contract_eth_balance": 51.99551,
+  "total_eth_in_balances": 51.995253,
+  "addresses_with_balance": 350,
+  "coverage_pct": 100,
   "scan_date": "2026-04-13",
   "distribution": {
     ">=100 ETH": {
@@ -16,23 +16,23 @@
       "total_eth": 0
     },
     "1-10 ETH": {
-      "count": 14,
-      "total_eth": 32.074869
+      "count": 13,
+      "total_eth": 30.074869
     },
     "0.1-1 ETH": {
-      "count": 85,
-      "total_eth": 18.008862
+      "count": 84,
+      "total_eth": 17.908862
     },
     "0.01-0.1 ETH": {
-      "count": 107,
-      "total_eth": 3.821897
+      "count": 106,
+      "total_eth": 3.725897
     },
     "<0.01 ETH": {
-      "count": 148,
-      "total_eth": 0.285888
+      "count": 147,
+      "total_eth": 0.285624
     }
   },
-  "last_event_refresh": "2026-11-13T05:32:13Z",
+  "last_event_refresh": "2026-11-22 15:23:05 UTC",
   "balances": [
     {
       "address": "0x58a800ed9a0243b8b61d7e6ff33cf013cfa1900c",
@@ -67,8 +67,9 @@
     {
       "address": "0xd3a3eb0de0ffbb27fa32f2cebf38f8814b7af62f",
       "rank": 6,
-      "balance_eth": 2,
-      "balance_wei": "2000000000000000000"
+      "balance_eth": 0,
+      "balance_wei": "0",
+      "claimed": true
     },
     {
       "address": "0x096031edbbf7775d7173afe9a6496cd6d4d8686a",
@@ -712,8 +713,9 @@
     {
       "address": "0x71d8f1df5e206aafe502d6ce2b76e515d3ae5243",
       "rank": 112,
-      "balance_eth": 0.096,
-      "balance_wei": "96000000000000001"
+      "balance_eth": 0,
+      "balance_wei": "0",
+      "claimed": true
     },
     {
       "address": "0x4abc6252ac885b12ac870918b40fbedcf2f4db68",
@@ -1949,8 +1951,9 @@
     {
       "address": "0x4a8beb532642e1f79d88c451e0f95026688fd3da",
       "rank": 317,
-      "balance_eth": 0.0002638,
-      "balance_wei": "263800000000000"
+      "balance_eth": 0,
+      "balance_wei": "0",
+      "claimed": true
     },
     {
       "address": "0xdd3b9186da521abe707b48b8f805fb3cd5eee0ee",

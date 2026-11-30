@@ -1,9 +1,9 @@
 {
   "contract": "0xa4dce3845cb88a6fca0291d4eca9e5a96e75e2b4",
   "balance_source": "eth",
-  "contract_eth_balance": 9.5539043,
-  "total_eth_in_balances": 5.55469903,
-  "addresses_with_balance": 175,
+  "contract_eth_balance": 9.553747,
+  "total_eth_in_balances": 5.554379,
+  "addresses_with_balance": 174,
   "coverage_pct": 58.14,
   "scan_date": "2026-04-03 13:31:46 UTC",
   "description": "ETH balances in defunct CxxMain contract",
@@ -29,13 +29,13 @@
       "total_eth": 2.286943
     },
     "<0.01 ETH": {
-      "count": 95,
-      "total_eth": 0.174787
+      "count": 94,
+      "total_eth": 0.174713
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 377,
-  "last_event_refresh": "2026-10-13 12:23:06 UTC",
+  "last_event_refresh": "2026-11-27 19:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -892,8 +892,9 @@
     {
       "rank": 142,
       "address": "0xc3dbe72f8f368239a169d5d3df2c6ae7e13eb755",
-      "balance_wei": "73777801242748",
-      "balance_eth": 0.000073777801242748
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 143,

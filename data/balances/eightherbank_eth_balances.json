@@ -1,9 +1,9 @@
 {
   "contract": "0xc6e5e9c6f4f3d1667df6086e91637cc7c64a13eb",
   "balance_source": "eth",
-  "contract_eth_balance": 14.112818,
-  "total_eth_in_balances": 12.994656,
-  "addresses_with_balance": 212,
+  "contract_eth_balance": 14.112709,
+  "total_eth_in_balances": 12.994547,
+  "addresses_with_balance": 210,
   "coverage_pct": 92.08,
   "scan_date": "2026-09-20 01:43:39 UTC",
   "description": "ETH balances in defunct Eightherbank contract",
@@ -29,8 +29,8 @@
       "total_eth": 0.75224
     },
     "<0.01 ETH": {
-      "count": 175,
-      "total_eth": 0.067841
+      "count": 173,
+      "total_eth": 0.067732
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
@@ -861,8 +861,9 @@
     {
       "rank": 138,
       "address": "0x73018870d10173ae6f71cac3047ed3b6d175f274",
-      "balance_wei": "59287728883096",
-      "balance_eth": 0.000059287728883096
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 139,
@@ -903,8 +904,9 @@
     {
       "rank": 145,
       "address": "0xbf44e48b7e8c5e30b3b119173055b47a91864bee",
-      "balance_wei": "49527580457892",
-      "balance_eth": 0.000049527580457892
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 146,
@@ -1316,5 +1318,5 @@
       "balance_eth": 7e-18
     }
   ],
-  "last_event_refresh": "2026-09-20 20:23:07 UTC"
+  "last_event_refresh": "2026-11-25 06:10:19 UTC"
 }

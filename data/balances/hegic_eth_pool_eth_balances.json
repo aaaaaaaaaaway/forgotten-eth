@@ -1,10 +1,10 @@
 {
   "contract": "0x878F15ffC8b894A1BA7647c7176E4C01f74e140b",
   "balance_source": "eth",
-  "contract_eth_balance": 60.09337642,
-  "total_eth_in_balances": 58.212979,
-  "addresses_with_balance": 391,
-  "coverage_pct": 96.87,
+  "contract_eth_balance": 59.963476,
+  "total_eth_in_balances": 58.083039,
+  "addresses_with_balance": 390,
+  "coverage_pct": 96.86,
   "scan_date": "2026-04-10 12:57:53 UTC",
   "description": "Hegic ETH Pool v1.1 — writeETH LP token holders. Direct holders call withdraw(amount, maxBurn). Stakers in StakingRewards call exit() first to unstake writeETH, then withdraw from pool.",
   "distribution": {
@@ -21,8 +21,8 @@
       "total_eth": 39.146908
     },
     "0.1-1 ETH": {
-      "count": 38,
-      "total_eth": 16.448867
+      "count": 37,
+      "total_eth": 16.318926
     },
     "0.01-0.1 ETH": {
       "count": 43,
@@ -38,7 +38,7 @@
     "0x4f439c4f249f382c91e5b5c2b98ef746e4e5789a",
     "0x9b18975e64763bda591618cdf02d2f14a9875981"
   ],
-  "last_event_refresh": "2026-11-04 15:23:22 UTC",
+  "last_event_refresh": "2026-11-20 20:23:06 UTC",
   "balances": [
     {
       "address": "0xc6e028b261dbf755df997e3af86af104674c183b",
@@ -357,9 +357,10 @@
     },
     {
       "address": "0x005b0743d8b2ed646499dc48b64b95e71b8afa43",
-      "balance_wei": "129940702488243648",
-      "balance_eth": 0.12994070248824366,
-      "writeETH_balance": "155045893046493816300"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "writeETH_balance": "155045893046493816300",
+      "claimed": true
     },
     {
       "address": "0x852f1bf3eb83bdc8c2fdb0f6520d85d2a873c756",

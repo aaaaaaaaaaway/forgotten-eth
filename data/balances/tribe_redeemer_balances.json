@@ -3,9 +3,9 @@
   "balance_source": "token",
   "contract_eth_balance": 0.0,
   "total_eth_in_balances": 0.0,
-  "addresses_with_balance": 7644,
+  "addresses_with_balance": 7639,
   "coverage_pct": 0.0,
-  "scan_date": "2026-11-13 17:32:03 UTC",
+  "scan_date": "2026-11-20 23:33:30 UTC",
   "description": "Tribe DAO post-shutdown redemption. Each TRIBE token entitles the holder to a proportional share of the 4-token basket [stETH, LQTY, FOX, DAI]. Only DAI is tracked here for the v2 hero counter; other basket items still pay out on claim.",
   "meta": {
     "tribe_token": "0xc7283b66eb1eb5fb86327f08e1b5816b0720212b",
@@ -13,15 +13,15 @@
     "dai_balance": "1783780877860104101076803",
     "min_dai_threshold": 1.0,
     "rate_dai_per_tribe": 0.07155774454568614,
-    "dai_coverage_pct": 71.41,
-    "scanned_to_block": 26407556,
+    "dai_coverage_pct": 71.35,
+    "scanned_to_block": 26459617,
     "note": "Per-entry DAI is the holder's THEORETICAL claim (TRIBE x rate). Sum across entries exceeds the contract's actual DAI cap; first-come-first-served on redemption. contract_token_balances is the actual cap."
   },
   "contract_token_balances": {
     "DAI": "1783780877860104101076803"
   },
   "token_totals": {
-    "DAI": "1273817284582552014904619"
+    "DAI": "1272710440191513817724184"
   },
   "balances": [
     {
@@ -307,9 +307,9 @@
       "address": "0xf792920694eeda57b6879b7883679e71f2208600",
       "balance_eth": 0.0,
       "balance_wei": "0",
-      "tribe_balance_raw": "68799235553881208831331",
+      "tribe_balance_raw": "68789235553881208831331",
       "token_balances": {
-        "DAI": "4923118122703118853670"
+        "DAI": "4922402545257661992296"
       }
     },
     {
@@ -1357,15 +1357,6 @@
       }
     },
     {
-      "address": "0x2acdea4470b4066b61f84ece06b4e2082027fa3a",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "7910605749080401435281",
-      "token_balances": {
-        "DAI": "566065105394331497060"
-      }
-    },
-    {
       "address": "0xcc145f212ce7a844bde13217465768c632b586bf",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -1489,15 +1480,6 @@
       "tribe_balance_raw": "7468611357346148914728",
       "token_balances": {
         "DAI": "534436983619985926783"
-      }
-    },
-    {
-      "address": "0x72009f5e5b1666537c054fc2b9c0bf404c8da41f",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "7450000000000000000000",
-      "token_balances": {
-        "DAI": "533105196865361723655"
       }
     },
     {
@@ -2176,15 +2158,6 @@
       }
     },
     {
-      "address": "0x7ce01885a13c652241ae02ea7369ee8d466802eb",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "4540183686775155477900",
-      "token_balances": {
-        "DAI": "324885304448748060386"
-      }
-    },
-    {
       "address": "0x0f1b0e2a994f1908fba7158b58a9ace0195de518",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -2281,6 +2254,15 @@
       "tribe_balance_raw": "4304516180759100785753",
       "token_balances": {
         "DAI": "308021469255532267766"
+      }
+    },
+    {
+      "address": "0x7ce01885a13c652241ae02ea7369ee8d466802eb",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "4299529039962251368309",
+      "token_balances": {
+        "DAI": "307664600708377947548"
       }
     },
     {
@@ -5731,21 +5713,12 @@
       }
     },
     {
-      "address": "0x4bba8a1a9e8dfd410885003a654b0c075fbacef8",
+      "address": "0xce6647063d8568ddd775a11e4595781be1eed78b",
       "balance_eth": 0.0,
       "balance_wei": "0",
       "tribe_balance_raw": "1670649456248034315761",
       "token_balances": {
         "DAI": "119547907015586288805"
-      }
-    },
-    {
-      "address": "0xf87bb87fd9ea1c260ddf77b9c707ad9437ff8364",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "1669390884844445707044",
-      "token_balances": {
-        "DAI": "119457846484595789493"
       }
     },
     {
@@ -5836,6 +5809,15 @@
       "tribe_balance_raw": "1634116453472094238995",
       "token_balances": {
         "DAI": "116933687735458726260"
+      }
+    },
+    {
+      "address": "0xf87bb87fd9ea1c260ddf77b9c707ad9437ff8364",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "1630892529886110126525",
+      "token_balances": {
+        "DAI": "116702991035058062743"
       }
     },
     {
@@ -6208,6 +6190,15 @@
       }
     },
     {
+      "address": "0xabb6b0a3e9a2305a790b07bf65efd2f117867d84",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "1572339233125505034679",
+      "token_balances": {
+        "DAI": "112513049183154931954"
+      }
+    },
+    {
       "address": "0xb543cc42de7a5b2b3c4bf6d7bd7d5f2232909411",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -6227,15 +6218,6 @@
     },
     {
       "address": "0xd6587009d4b1904e7849148d8e2317324b678c67",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "1572339233125505034679",
-      "token_balances": {
-        "DAI": "112513049183154931954"
-      }
-    },
-    {
-      "address": "0xdbdb893546cde8223d6568d66dca00a0af1d0e7d",
       "balance_eth": 0.0,
       "balance_wei": "0",
       "tribe_balance_raw": "1572339233125505034679",
@@ -6766,6 +6748,15 @@
       }
     },
     {
+      "address": "0xd4146e01e8380624e4f69edf178aea1e8a880cb7",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "1414524854077690818179",
+      "token_balances": {
+        "DAI": "101220208161615359561"
+      }
+    },
+    {
       "address": "0x4fb2e1e718ec713aa7346687fce8e4411b7f423e",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -7213,15 +7204,6 @@
       "tribe_balance_raw": "1306429680420816693037",
       "token_balances": {
         "DAI": "93485161338455179289"
-      }
-    },
-    {
-      "address": "0xd4146e01e8380624e4f69edf178aea1e8a880cb7",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "1293960680821069157902",
-      "token_balances": {
-        "DAI": "92592907850356182476"
       }
     },
     {
@@ -7927,6 +7909,15 @@
       }
     },
     {
+      "address": "0x4eb91340079712550055f648e0984655f3683107",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "1176013737974305973024",
+      "token_balances": {
+        "DAI": "84152890644182859603"
+      }
+    },
+    {
       "address": "0x06ca25dce7ac423b684f2d0410ccf2ad7572dd5f",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -8257,15 +8248,6 @@
       "tribe_balance_raw": "1127690065931065875085",
       "token_balances": {
         "DAI": "80694957664603169802"
-      }
-    },
-    {
-      "address": "0x4eb91340079712550055f648e0984655f3683107",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "1127688982802052167411",
-      "token_balances": {
-        "DAI": "80694880158333896887"
       }
     },
     {
@@ -12778,15 +12760,6 @@
       }
     },
     {
-      "address": "0xc94e231e88bbf06c508e5ddde96df2f0a7974887",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "724492155266095997261",
-      "token_balances": {
-        "DAI": "51843024571884875037"
-      }
-    },
-    {
       "address": "0x23b53a5697f1b3b64216dfc30cf9934e885d98fd",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -13174,6 +13147,15 @@
       }
     },
     {
+      "address": "0x9b616ac1d31f17be9b23560d93699ca7732e2808",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "696778452425534067094",
+      "token_balances": {
+        "DAI": "49859894503604888166"
+      }
+    },
+    {
       "address": "0x3f2a2a5b5f068434bfdeefa3ff2161eccd4a7dc5",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -13297,6 +13279,15 @@
       "tribe_balance_raw": "685305190000000000000",
       "token_balances": {
         "DAI": "49038893721852902073"
+      }
+    },
+    {
+      "address": "0xc94e231e88bbf06c508e5ddde96df2f0a7974887",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "684191444507027366944",
+      "token_balances": {
+        "DAI": "48959196606377857122"
       }
     },
     {
@@ -21130,6 +21121,15 @@
       }
     },
     {
+      "address": "0x72009f5e5b1666537c054fc2b9c0bf404c8da41f",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "350000000000000000000",
+      "token_balances": {
+        "DAI": "25045210590990148091"
+      }
+    },
+    {
       "address": "0x927c1b3852ef8b05f669c100d47348d43fe0786a",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -21212,15 +21212,6 @@
     },
     {
       "address": "0x4d5e524a2d169cceee7b93a07c27dc0eddbf4f7d",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "347178678227235128511",
-      "token_balances": {
-        "DAI": "24843323168293457064"
-      }
-    },
-    {
-      "address": "0x6e8c04c4f1baf61810fc19e16c1b2196ab941ea8",
       "balance_eth": 0.0,
       "balance_wei": "0",
       "tribe_balance_raw": "347178678227235128511",
@@ -23557,15 +23548,6 @@
       "tribe_balance_raw": "291597519670000000000",
       "token_balances": {
         "DAI": "20866060822701548665"
-      }
-    },
-    {
-      "address": "0x2f2afc843e6b449c0e85eb31bf72963804362671",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "291292757640000000000",
-      "token_balances": {
-        "DAI": "20844252739211583930"
       }
     },
     {
@@ -26248,15 +26230,6 @@
       "tribe_balance_raw": "238767058510000000000",
       "token_balances": {
         "DAI": "17085632178783475337"
-      }
-    },
-    {
-      "address": "0x57524efc73e194e4f19dc1606fb7a3e1dbf719b3",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "238743296566092922880",
-      "token_balances": {
-        "DAI": "17083931827671463789"
       }
     },
     {
@@ -30256,7 +30229,7 @@
       }
     },
     {
-      "address": "0xa88b0e39fd7c2cb8b53bd7cfc377049735c64d09",
+      "address": "0x50031e5d15b06a128fec08056f34e384bd06f0f8",
       "balance_eth": 0.0,
       "balance_wei": "0",
       "tribe_balance_raw": "186958746260000000000",
@@ -32467,6 +32440,15 @@
       "tribe_balance_raw": "162749083960000000000",
       "token_balances": {
         "DAI": "11645957375054105232"
+      }
+    },
+    {
+      "address": "0x02bf8169d892da7a6c45c10345b1667ce7e619f1",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "162560782190000000000",
+      "token_balances": {
+        "DAI": "11632482925098944686"
       }
     },
     {
@@ -39247,6 +39229,15 @@
       }
     },
     {
+      "address": "0x13d6ca8e6e5dd6b046b3a3ada8a3460e6056fc58",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "108888927290000000000",
+      "token_balances": {
+        "DAI": "7791846042871611898"
+      }
+    },
+    {
       "address": "0xf6530ac09237ad01bf6f00f3b2614fa5d2b68afa",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -39523,15 +39514,6 @@
       "tribe_balance_raw": "106879000000000000000",
       "token_balances": {
         "DAI": "7648020179298388679"
-      }
-    },
-    {
-      "address": "0x7ba5f7f5cbee614fb907176b8921413eb0adc6d7",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "106869736280000000000",
-      "token_balances": {
-        "DAI": "7647357288389085915"
       }
     },
     {
@@ -42586,15 +42568,6 @@
       }
     },
     {
-      "address": "0xce8a4a2a3a6bda84bf328dda218d3fcd1b998ace",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "91026729720000000000",
-      "token_balances": {
-        "DAI": "6513667472132976221"
-      }
-    },
-    {
       "address": "0x1fcc2a6d30558331a78c971be9c5e89aeff1232b",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -43204,15 +43177,6 @@
       "tribe_balance_raw": "88230381207379076773",
       "token_balances": {
         "DAI": "6313567079606138809"
-      }
-    },
-    {
-      "address": "0xaab179d799450351853ca7badd77213f51714dbb",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "88221775360000000000",
-      "token_balances": {
-        "DAI": "6312951264577787671"
       }
     },
     {
@@ -50029,15 +49993,6 @@
       }
     },
     {
-      "address": "0x13d6ca8e6e5dd6b046b3a3ada8a3460e6056fc58",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "59491121080000000000",
-      "token_balances": {
-        "DAI": "4257050444979123591"
-      }
-    },
-    {
       "address": "0x02f10b355b78b8958859f4599fc88a04f2dc9c54",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -54916,15 +54871,6 @@
       }
     },
     {
-      "address": "0xdb99de751c4f1582f913b74ed834bac516378494",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "42390186680000000000",
-      "token_balances": {
-        "DAI": "3033346149691387153"
-      }
-    },
-    {
       "address": "0x4f5a79cfc0d76b09f3669be521f84be4cffd305d",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -55021,15 +54967,6 @@
       "tribe_balance_raw": "42091453933205962752",
       "token_balances": {
         "DAI": "3011969508108868296"
-      }
-    },
-    {
-      "address": "0xdd003997b1a800b3cdf064f4dfa0d6e8ee17dd7a",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "42033663852580278757",
-      "token_balances": {
-        "DAI": "3007834180282180995"
       }
     },
     {
@@ -57589,7 +57526,7 @@
       }
     },
     {
-      "address": "0x0ebba198af6239ea72fba0e578d284a9ec9886d6",
+      "address": "0x2ddf9d82c8436b5cd372f8721ad1de40dce22af0",
       "balance_eth": 0.0,
       "balance_wei": "0",
       "tribe_balance_raw": "35672552570000000000",
@@ -60034,6 +59971,15 @@
       "tribe_balance_raw": "30054093896157646986",
       "token_balances": {
         "DAI": "2150603173573313898"
+      }
+    },
+    {
+      "address": "0xc031ddd9fb00066662dd9b56daf65efb83c57d72",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "30050635250000000000",
+      "token_balances": {
+        "DAI": "2150355680655091076"
       }
     },
     {
@@ -64798,15 +64744,6 @@
       }
     },
     {
-      "address": "0x0dc4881064670c282b803a6232e2815f4c38b35a",
-      "balance_eth": 0.0,
-      "balance_wei": "0",
-      "tribe_balance_raw": "20000000000000000000",
-      "token_balances": {
-        "DAI": "1431154890913722748"
-      }
-    },
-    {
       "address": "0x182d60c99fdfd0fcead706e189b0fdea24bc0820",
       "balance_eth": 0.0,
       "balance_wei": "0",
@@ -66199,6 +66136,15 @@
       "tribe_balance_raw": "17965000000000000000",
       "token_balances": {
         "DAI": "1285534880763251458"
+      }
+    },
+    {
+      "address": "0xf507ff473b372924ad86ccee28d3f86ecfb60cae",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "17953839890000000000",
+      "token_balances": {
+        "DAI": "1284736288462769701"
       }
     },
     {
@@ -68503,6 +68449,15 @@
       "tribe_balance_raw": "14346074660000000000",
       "token_balances": {
         "DAI": "1026572745753621108"
+      }
+    },
+    {
+      "address": "0x0e331a293bb22e93e2e5e417d84d755ae185da02",
+      "balance_eth": 0.0,
+      "balance_wei": "0",
+      "tribe_balance_raw": "14336790884513446576",
+      "token_balances": {
+        "DAI": "1025908419718934815"
       }
     },
     {

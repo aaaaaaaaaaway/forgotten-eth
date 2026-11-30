@@ -1,9 +1,9 @@
 {
   "contract": "0xb5adb233f28c86cef693451b67e1f2d41da97d21",
   "balance_source": "eth",
-  "contract_eth_balance": 2.181622,
-  "total_eth_in_balances": 2.181322,
-  "addresses_with_balance": 144,
+  "contract_eth_balance": 2.180512,
+  "total_eth_in_balances": 2.180212,
+  "addresses_with_balance": 143,
   "coverage_pct": 99.99,
   "scan_date": "2026-03-17 22:00:16 UTC",
   "description": "ETH balances in defunct Bitox contract",
@@ -29,13 +29,13 @@
       "total_eth": 1.007167
     },
     "<0.01 ETH": {
-      "count": 115,
-      "total_eth": 0.167984
+      "count": 114,
+      "total_eth": 0.166874
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 590,
-  "last_event_refresh": "2026-10-19 18:23:06 UTC",
+  "last_event_refresh": "2026-11-22 10:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -426,8 +426,9 @@
     {
       "rank": 65,
       "address": "0xa520ebc3a4359021756e03eb452c1ab0c195a8a1",
-      "balance_wei": "1110000000000000",
-      "balance_eth": 0.00111
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 66,

@@ -1,10 +1,10 @@
 {
   "contract": "0xDe5D4949F445650325c7C8739610c3A979C7a6db",
   "balance_source": "eth",
-  "contract_eth_balance": 14.1019,
-  "total_eth_in_balances": 14.045,
-  "addresses_with_balance": 53,
-  "coverage_pct": 99.6,
+  "contract_eth_balance": 13.8119,
+  "total_eth_in_balances": 13.755,
+  "addresses_with_balance": 52,
+  "coverage_pct": 99.59,
   "scan_date": "2026-09-06 01:43:50 UTC",
   "description": "ETH balances in defunct PersonaBid contract",
   "distribution": {
@@ -21,8 +21,8 @@
       "total_eth": 0
     },
     "0.1-1 ETH": {
-      "count": 49,
-      "total_eth": 13.74
+      "count": 48,
+      "total_eth": 13.45
     },
     "0.01-0.1 ETH": {
       "count": 4,
@@ -256,10 +256,11 @@
     {
       "rank": 28,
       "address": "0x8ecec0c9367490d2044aaff4030ad0becc33218b",
-      "balance_wei": "290000000000000000",
-      "balance_eth": 0.29,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "last_tx_date": "2024-02",
-      "last_tx_hash": "0x5bed93ea4315aa43f1398c008e8a3f4cbf5ae4f2c9d6246fb426292fe6add397"
+      "last_tx_hash": "0x5bed93ea4315aa43f1398c008e8a3f4cbf5ae4f2c9d6246fb426292fe6add397",
+      "claimed": true
     },
     {
       "rank": 29,
@@ -533,5 +534,5 @@
       "last_tx_hash": "0xc1b8c5938b225053bd794592917b8d28912ce30702274701e033a6ca2473d649"
     }
   ],
-  "last_event_refresh": "2026-10-29 13:23:07 UTC"
+  "last_event_refresh": "2026-11-14 19:23:06 UTC"
 }

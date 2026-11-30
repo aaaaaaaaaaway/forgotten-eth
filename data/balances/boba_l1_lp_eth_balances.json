@@ -1,20 +1,40 @@
 {
   "contract": "0x1a26ef6575b7bbb864d984d9255c069f6c361a14",
   "balance_source": "token",
-  "contract_eth_balance": 14.40111005,
-  "total_eth_in_balances": 14.39702133,
-  "addresses_with_balance": 145,
+  "contract_eth_balance": 14.398824,
+  "total_eth_in_balances": 14.394735,
+  "addresses_with_balance": 143,
   "coverage_pct": 99.97,
-  "scan_date": "2026-11-13 17:31:59 UTC",
+  "scan_date": "2026-11-20 23:33:26 UTC",
   "description": "Boba Network L1 liquidity pool (retired fast bridge), ETH pool. Each row is an LP's principal (withdrawLiquidity) plus accrued fee reward (withdrawReward), two separate calls. The pool holds less ETH than it owes in total; the operator's own position is not listed and absorbs that shortfall first, so the listed amounts can all be paid together. Positions under 0.0001 ETH are not listed.",
   "distribution": {
-    ">0.001 ETH": 100,
-    ">0.01 ETH": 51,
-    ">0.1 ETH": 30,
-    ">1 ETH": 4
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "1-10 ETH": {
+      "count": 4,
+      "total_eth": 6.141636
+    },
+    "0.1-1 ETH": {
+      "count": 26,
+      "total_eth": 7.358365
+    },
+    "0.01-0.1 ETH": {
+      "count": 21,
+      "total_eth": 0.702108
+    },
+    "<0.01 ETH": {
+      "count": 92,
+      "total_eth": 0.192623
+    }
   },
   "meta": {
-    "block": 26407555,
+    "block": 26459616,
     "implementation": "0xd24484926f1d130778b9ebd7ec594548b2d53cb1",
     "owner": "0x1f2414d0af8741bc822dbc2f88069c2b2907a840",
     "proxy_owner": "0x1f2414d0af8741bc822dbc2f88069c2b2907a840",
@@ -657,10 +677,11 @@
     },
     {
       "address": "0x112369b5b5429899469b895e16237ae473c40d68",
-      "balance_wei": "1827972298620000",
-      "balance_eth": 0.00182797229862,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "lp_amount_wei": "0",
-      "reward_wei": "1827972298620000"
+      "reward_wei": "1827972298620000",
+      "claimed": true
     },
     {
       "address": "0x839377bb58f4512767afc63b05e12c927712fe49",
@@ -881,10 +902,11 @@
     },
     {
       "address": "0xe262ae584d91f7473c4a9a67d37626005f800d2f",
-      "balance_wei": "458233166000000",
-      "balance_eth": 0.000458233166,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "lp_amount_wei": "0",
-      "reward_wei": "458233166000000"
+      "reward_wei": "458233166000000",
+      "claimed": true
     },
     {
       "address": "0xe84eaa1529b2776341085561b11dc06d7551bd29",
@@ -1068,5 +1090,6 @@
       "lp_amount_wei": "0",
       "reward_wei": "111118884000000"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-11-26 16:23:06 UTC"
 }

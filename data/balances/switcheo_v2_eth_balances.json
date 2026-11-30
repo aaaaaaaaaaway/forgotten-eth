@@ -1,10 +1,10 @@
 {
   "contract": "0x7ee7ca6e75de79e618e88bdf80d0b1db136b22d0",
   "balance_source": "eth",
-  "contract_eth_balance": 406.35956896,
-  "total_eth_in_balances": 410.49947114,
-  "addresses_with_balance": 2865,
-  "coverage_pct": 101.02,
+  "contract_eth_balance": 405.80875897,
+  "total_eth_in_balances": 405.534022,
+  "addresses_with_balance": 2864,
+  "coverage_pct": 99.93,
   "scan_date": "2026-09-20 01:43:41 UTC",
   "description": "ETH balances in defunct Switcheo BrokerV2 contract",
   "distribution": {
@@ -21,12 +21,12 @@
       "total_eth": 128.10539
     },
     "0.1-1 ETH": {
-      "count": 200,
-      "total_eth": 57.336588
+      "count": 199,
+      "total_eth": 56.785779
     },
     "0.01-0.1 ETH": {
-      "count": 539,
-      "total_eth": 19.040154
+      "count": 538,
+      "total_eth": 18.96056
     },
     "<0.01 ETH": {
       "count": 2075,
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 10106,
-  "last_event_refresh": "2026-11-10T17:28:58Z",
+  "last_event_refresh": "2026-11-15 11:46:14 UTC",
   "balances": [
     {
       "rank": 1,
@@ -511,8 +511,9 @@
     {
       "rank": 79,
       "address": "0x4485cf67571face8b1eae32dcd6e3f788b83ac54",
-      "balance_wei": "550809984000000000",
-      "balance_eth": 0.550809984
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 80,

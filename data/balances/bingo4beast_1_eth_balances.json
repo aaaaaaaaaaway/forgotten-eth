@@ -1,10 +1,10 @@
 {
   "contract": "0x05aa2fdf9f58b426b49900834cce0565d88e52eb",
   "balance_source": "eth",
-  "contract_eth_balance": 120.19038504,
-  "total_eth_in_balances": 119.96207126,
-  "addresses_with_balance": 291,
-  "coverage_pct": 99.81,
+  "contract_eth_balance": 90.565152,
+  "total_eth_in_balances": 90.336839,
+  "addresses_with_balance": 290,
+  "coverage_pct": 99.75,
   "scan_date": "2026-09-06 01:43:13 UTC",
   "description": "ETH balances in defunct Bingo4Beast Long Official contract",
   "distribution": {
@@ -13,8 +13,8 @@
       "total_eth": 0
     },
     "10-100 ETH": {
-      "count": 3,
-      "total_eth": 111.180473
+      "count": 2,
+      "total_eth": 81.55524
     },
     "1-10 ETH": {
       "count": 1,
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 890,
-  "last_event_refresh": "2026-11-01T23:25:02Z",
+  "last_event_refresh": "2026-11-26 09:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -46,8 +46,9 @@
     {
       "rank": 2,
       "address": "0x6d5bf6d847b4cb1272ee359e01d83223e4b8126c",
-      "balance_wei": "29625232548604606400",
-      "balance_eth": 29.625232548604608
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 3,

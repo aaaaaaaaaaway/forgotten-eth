@@ -1,10 +1,10 @@
 {
   "contract": "0xf7686cf0d88b3c1b474ec76735b4e94a0c3a28f3",
   "balance_source": "eth",
-  "contract_eth_balance": 25.6388406,
-  "total_eth_in_balances": 25.6388406,
-  "addresses_with_balance": 15,
-  "coverage_pct": 100.0,
+  "contract_eth_balance": 25.638741,
+  "total_eth_in_balances": 25.638741,
+  "addresses_with_balance": 14,
+  "coverage_pct": 100,
   "scan_date": "2026-06-08 00:00:00 UTC",
   "description": "PledgeDeposit ETH pool deposits reconstructed from Deposit/Withdraw events. Users withdraw each matured ETH deposit with withdraw(0, depositId).",
   "meta": {
@@ -26,14 +26,14 @@
           "deposit_id": 0,
           "user_order_id": 14,
           "wei": "10000000000000000000",
-          "eth": 10.0,
+          "eth": 10,
           "pledge_wei": "19328200000000000000",
           "first_block": 12438872,
           "last_block": 12438872
         }
       ],
       "balance_wei": "10000000000000000000",
-      "balance_eth": 10.0,
+      "balance_eth": 10,
       "rank": 1
     },
     {
@@ -116,14 +116,14 @@
           "deposit_id": 1,
           "user_order_id": 3,
           "wei": "1000000000000000000",
-          "eth": 1.0,
+          "eth": 1,
           "pledge_wei": "2966700000000000000",
           "first_block": 12733738,
           "last_block": 12733738
         }
       ],
       "balance_wei": "1000000000000000000",
-      "balance_eth": 1.0,
+      "balance_eth": 1,
       "rank": 6
     },
     {
@@ -272,21 +272,12 @@
     },
     {
       "address": "0x2127dde6647573a1b5d420b6a00bfed686192f04",
-      "pledge_deposits": [
-        {
-          "pool_id": 0,
-          "deposit_id": 0,
-          "user_order_id": 1,
-          "wei": "100000000000000",
-          "eth": 0.0001,
-          "pledge_wei": "100000000000000",
-          "first_block": 11820716,
-          "last_block": 11820716
-        }
-      ],
-      "balance_wei": "100000000000000",
-      "balance_eth": 0.0001,
-      "rank": 15
+      "pledge_deposits": [],
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "rank": 15,
+      "claimed": true
     }
-  ]
+  ],
+  "last_event_refresh": "2026-11-23 08:23:06 UTC"
 }

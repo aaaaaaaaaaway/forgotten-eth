@@ -1,10 +1,10 @@
 {
   "contract": "0xa146240bf2c04005a743032dc0d241ec0bb2ba2b",
   "balance_source": "eth",
-  "contract_eth_balance": 25.337485,
-  "total_eth_in_balances": 23.526364,
-  "addresses_with_balance": 1711,
-  "coverage_pct": 92.85,
+  "contract_eth_balance": 25.17665988,
+  "total_eth_in_balances": 23.52666388,
+  "addresses_with_balance": 1710,
+  "coverage_pct": 93.45,
   "scan_date": "2026-08-30 01:43:41 UTC",
   "description": "ETH balances in defunct POWM contract",
   "distribution": {
@@ -29,13 +29,13 @@
       "total_eth": 6.336262
     },
     "<0.01 ETH": {
-      "count": 1483,
-      "total_eth": 0.688363
+      "count": 1482,
+      "total_eth": 0.688297
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 1823,
-  "last_event_refresh": "2026-11-07 12:23:07 UTC",
+  "last_event_refresh": "2026-11-20T23:32:21Z",
   "balances": [
     {
       "rank": 1,
@@ -4490,8 +4490,9 @@
     {
       "rank": 742,
       "address": "0x8f759f6bc20fdb4926e1e5ee52f82f3a787b3486",
-      "balance_wei": "65700407748819",
-      "balance_eth": 0.000065700407748819
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 743,

@@ -1,9 +1,9 @@
 {
   "contract": "0x2f23228b905ceb4734eb42d9b42805296667c93b",
   "balance_source": "eth",
-  "contract_eth_balance": 17.347975,
-  "total_eth_in_balances": 17.347774,
-  "addresses_with_balance": 205,
+  "contract_eth_balance": 17.344201,
+  "total_eth_in_balances": 17.344,
+  "addresses_with_balance": 202,
   "coverage_pct": 100,
   "scan_date": "2026-03-31 08:31:34 UTC",
   "description": "ETH balances in defunct Coinchangex contract",
@@ -29,13 +29,13 @@
       "total_eth": 1.614455
     },
     "<0.01 ETH": {
-      "count": 146,
-      "total_eth": 0.284664
+      "count": 143,
+      "total_eth": 0.28089
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 559,
-  "last_event_refresh": "2026-10-06 14:23:06 UTC",
+  "last_event_refresh": "2026-11-24 22:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -626,8 +626,9 @@
     {
       "rank": 98,
       "address": "0xfabb258ff32de6408eb58108d145f49a5dc53c8b",
-      "balance_wei": "2801520000000000",
-      "balance_eth": 0.00280152
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 99,
@@ -795,8 +796,9 @@
     {
       "rank": 126,
       "address": "0xadc7099d04a87210ddd28abf8371e2bb015121c3",
-      "balance_wei": "873292792343734",
-      "balance_eth": 0.000873292792343734
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 127,
@@ -1025,8 +1027,9 @@
     {
       "rank": 164,
       "address": "0x6c13b4872f6ce008f2d6f3994953ee9b6fe91b68",
-      "balance_wei": "99439510517400",
-      "balance_eth": 0.0000994395105174
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 165,

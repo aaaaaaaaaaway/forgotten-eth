@@ -1,9 +1,9 @@
 {
   "contract": "0x0061c52768378b84306b2665f098c3e0b2c03308",
   "balance_source": "weth",
-  "contract_eth_balance": 48.661001,
-  "total_eth_in_balances": 48.314848,
-  "addresses_with_balance": 322,
+  "contract_eth_balance": 48.569434,
+  "total_eth_in_balances": 48.22328,
+  "addresses_with_balance": 318,
   "coverage_pct": 99.29,
   "scan_date": "2026-09-20 01:47:29 UTC",
   "description": "WETH reward pool — CoFiX Staking. Claim via getReward().",
@@ -25,16 +25,16 @@
       "total_eth": 7.71357
     },
     "0.01-0.1 ETH": {
-      "count": 102,
-      "total_eth": 3.294767
+      "count": 100,
+      "total_eth": 3.21158
     },
     "<0.01 ETH": {
-      "count": 183,
-      "total_eth": 0.476016
+      "count": 181,
+      "total_eth": 0.467635
     }
   },
   "name": "CoFiX Staking",
-  "last_event_refresh": "2026-11-10 03:23:06 UTC",
+  "last_event_refresh": "2026-11-27 12:17:40 UTC",
   "balances": [
     {
       "rank": 1,
@@ -310,8 +310,9 @@
     {
       "rank": 46,
       "address": "0xe59b150ab850ce59c3be44aaa963fd5239d658f6",
-      "balance_wei": "70568764030860336",
-      "balance_eth": 0.070569
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 47,
@@ -824,8 +825,9 @@
     {
       "rank": 131,
       "address": "0xf495e080adcc153579423a3860801a4e282b26f2",
-      "balance_wei": "12617911140451112",
-      "balance_eth": 0.012618
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 132,
@@ -1007,8 +1009,9 @@
     {
       "rank": 161,
       "address": "0xf627e5f4bad95a956468d8bb6ee20b119f992e96",
-      "balance_wei": "8148664432821693",
-      "balance_eth": 0.008149
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 162,
@@ -1790,8 +1793,9 @@
     {
       "rank": 291,
       "address": "0x9b959697b7eca47e22914ab3a8b39d8e4217d9d4",
-      "balance_wei": "231804176992117",
-      "balance_eth": 0.000232
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 292,

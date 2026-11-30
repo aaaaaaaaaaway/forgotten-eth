@@ -4,11 +4,11 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct FoMo3D Lightning contract",
   "scan_date": "2026-04-03 13:29:11 UTC",
-  "contract_eth_balance": 7.350896,
+  "contract_eth_balance": 7.350344,
   "total_addresses_scanned": 893,
-  "addresses_with_balance": 356,
-  "total_eth_in_balances": 4.722593,
-  "coverage_pct": 64.25,
+  "addresses_with_balance": 351,
+  "total_eth_in_balances": 4.722041,
+  "coverage_pct": 64.24,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -31,8 +31,8 @@
       "total_eth": 2.021869
     },
     "<0.01 ETH": {
-      "count": 294,
-      "total_eth": 0.234329
+      "count": 289,
+      "total_eth": 0.233777
     }
   },
   "balances": [
@@ -1286,8 +1286,9 @@
     {
       "rank": 208,
       "address": "0xb175aA93b1F7955534CB6134d8Bd66609A10627c",
-      "balance_wei": "184280165799224",
-      "balance_eth": "0.000184280165799224"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 209,
@@ -1406,8 +1407,9 @@
     {
       "rank": 228,
       "address": "0xA2C37c300F259fcc244C20899DF9eBBCccB7fbe6",
-      "balance_wei": "126595678568370",
-      "balance_eth": "0.000126595678568370"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 229,
@@ -1527,8 +1529,9 @@
     {
       "rank": 248,
       "address": "0x13FB97da9d2407DA6dBc2D6C175b51d0f5d9d903",
-      "balance_wei": "88042893317788",
-      "balance_eth": "0.000088042893317788"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 249,
@@ -1539,8 +1542,9 @@
     {
       "rank": 250,
       "address": "0x05A0fA3b8f65C62A77e388dABaf2ec7176c3635E",
-      "balance_wei": "85629329166073",
-      "balance_eth": "0.000085629329166073"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 251,
@@ -1713,8 +1717,9 @@
     {
       "rank": 279,
       "address": "0x82f17237Ad6C1A27FbE5dCc0171Aa23f64E85bD3",
-      "balance_wei": "67042818785222",
-      "balance_eth": "0.000067042818785222"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 280,
@@ -2221,5 +2226,5 @@
       "balance_eth": "0.000007500000000010"
     }
   ],
-  "last_event_refresh": "2026-10-11 16:33:31 UTC"
+  "last_event_refresh": "2026-11-28 21:23:06 UTC"
 }

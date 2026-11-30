@@ -1,9 +1,9 @@
 {
   "contract": "0x9a2d163ab40f88c625fd475e807bbc3556566f80",
   "balance_source": "eth",
-  "contract_eth_balance": 854.980006,
-  "total_eth_in_balances": 854.947008,
-  "addresses_with_balance": 4811,
+  "contract_eth_balance": 854.753204,
+  "total_eth_in_balances": 854.72034,
+  "addresses_with_balance": 4808,
   "coverage_pct": 100,
   "scan_date": "2026-09-06 01:43:06 UTC",
   "description": "ETH balances in defunct SingularX contract",
@@ -21,12 +21,12 @@
       "total_eth": 260.813215
     },
     "0.1-1 ETH": {
-      "count": 475,
-      "total_eth": 155.43035
+      "count": 474,
+      "total_eth": 155.23035
     },
     "0.01-0.1 ETH": {
-      "count": 790,
-      "total_eth": 29.981017
+      "count": 788,
+      "total_eth": 29.954348
     },
     "<0.01 ETH": {
       "count": 3425,
@@ -35,6 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 7319,
+  "last_event_refresh": "2026-11-27 03:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -2410,7 +2411,8 @@
       "rank": 396,
       "address": "0x3ef431c3dfb26eb81e02d6d74f2d38f7dc222fb6",
       "balance_wei": "200000000000000000",
-      "balance_eth": 0.2
+      "balance_eth": 0.2,
+      "claimed": true
     },
     {
       "rank": 397,
@@ -7221,8 +7223,9 @@
     {
       "rank": 1198,
       "address": "0x0877ee91a576f0339a8553e6d985302630a86b16",
-      "balance_wei": "16219500000000000",
-      "balance_eth": 0.0162195
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1199,
@@ -7979,8 +7982,9 @@
     {
       "rank": 1324,
       "address": "0x4a0697a48a4e2c7b9e2145c208e9b3564a716123",
-      "balance_wei": "10448658057000435",
-      "balance_eth": 0.010448658057000435
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1325,
@@ -28965,6 +28969,5 @@
       "balance_wei": "1",
       "balance_eth": 1e-18
     }
-  ],
-  "last_event_refresh": "2026-11-04 15:23:22 UTC"
+  ]
 }

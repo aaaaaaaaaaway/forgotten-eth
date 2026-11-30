@@ -1,9 +1,9 @@
 {
   "contract": "0xd48b633045af65ff636f3c6edd744748351e020d",
   "balance_source": "eth",
-  "contract_eth_balance": 275.940988,
-  "total_eth_in_balances": 139.15221,
-  "addresses_with_balance": 1952,
+  "contract_eth_balance": 275.940616,
+  "total_eth_in_balances": 139.152162,
+  "addresses_with_balance": 1949,
   "coverage_pct": 50.43,
   "scan_date": "2026-09-20 01:43:18 UTC",
   "description": "ETH balances in defunct Zethr contract",
@@ -29,13 +29,13 @@
       "total_eth": 6.603222
     },
     "<0.01 ETH": {
-      "count": 1624,
-      "total_eth": 0.957582
+      "count": 1621,
+      "total_eth": 0.957534
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 2498,
-  "last_event_refresh": "2026-11-04 15:23:22 UTC",
+  "last_event_refresh": "2026-11-22 10:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -6711,8 +6711,9 @@
     {
       "rank": 1111,
       "address": "0x7f13568424a6ac702fefe1df6908405ca10cf093",
-      "balance_wei": "41905612406418",
-      "balance_eth": 0.000041905612406418
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1112,
@@ -8766,8 +8767,9 @@
     {
       "rank": 1453,
       "address": "0x0151cc37e580002656bd501d6084e6a2131d8b04",
-      "balance_wei": "5947730030613",
-      "balance_eth": 0.000005947730030613
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1454,
@@ -11453,8 +11455,9 @@
     {
       "rank": 1900,
       "address": "0x87d641600c7962ab5cd87802b15b97ade5b73b2a",
-      "balance_wei": "114920222914",
-      "balance_eth": 1.14920222914e-7
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1901,

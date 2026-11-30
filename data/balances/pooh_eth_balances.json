@@ -1,10 +1,10 @@
 {
   "contract": "0x4c29d75cc423e8adaa3839892feb66977e295829",
   "balance_source": "eth",
-  "contract_eth_balance": 15.61244129,
-  "total_eth_in_balances": 19.98141068,
-  "addresses_with_balance": 1173,
-  "coverage_pct": 127.98,
+  "contract_eth_balance": 15.59114,
+  "total_eth_in_balances": 19.959832,
+  "addresses_with_balance": 1171,
+  "coverage_pct": 128.02,
   "scan_date": "2026-03-30 13:15:25 UTC",
   "description": "ETH balances in defunct POOH contract",
   "distribution": {
@@ -25,17 +25,17 @@
       "total_eth": 9.062504
     },
     "0.01-0.1 ETH": {
-      "count": 129,
-      "total_eth": 4.237433
+      "count": 128,
+      "total_eth": 4.221516
     },
     "<0.01 ETH": {
-      "count": 1009,
-      "total_eth": 0.465241
+      "count": 1008,
+      "total_eth": 0.459751
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 1235,
-  "last_event_refresh": "2026-10-14 16:36:38 UTC",
+  "last_event_refresh": "2026-11-29 18:15:32 UTC",
   "balances": [
     {
       "rank": 1,
@@ -864,8 +864,9 @@
     {
       "rank": 138,
       "address": "0xdf173317b27b2d09a5a152ba453dde4b18acde52",
-      "balance_wei": "15917268128527283",
-      "balance_eth": 0.015917268128527284
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 139,
@@ -1224,8 +1225,9 @@
     {
       "rank": 198,
       "address": "0x4906e4f95ad546ce865916f65c825e00630bffa8",
-      "balance_wei": "5490368220013437",
-      "balance_eth": 0.005490368220013437
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 199,

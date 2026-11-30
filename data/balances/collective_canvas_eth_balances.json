@@ -1,9 +1,9 @@
 {
   "contract": "0x3a56ab63c7ef4f07fe353beb132e0fd5ad270ca0",
   "balance_source": "token",
-  "contract_eth_balance": 57.594429,
-  "total_eth_in_balances": 57.59443,
-  "addresses_with_balance": 261,
+  "contract_eth_balance": 54.861898,
+  "total_eth_in_balances": 54.861899,
+  "addresses_with_balance": 260,
   "coverage_pct": 100,
   "scan_date": "2026-09-09 16:12:49 UTC",
   "description": "Collective Canvas per-NFT mint-fee escrow. NFT owner calls withdraw(tokenId, amount) to claim accumulated ETH share for each owned tokenId.",
@@ -15,35 +15,11 @@
   "balances": [
     {
       "address": "0x1964f9cffa39ce77611b44dddd21a22290a5283c",
-      "balance_wei": "2732530746165134564",
-      "balance_eth": 2.7325307461651347,
-      "collective_canvas_items": [
-        {
-          "token_id": 398,
-          "wei": 571438944871605500
-        },
-        {
-          "token_id": 438,
-          "wei": 474405784142529900
-        },
-        {
-          "token_id": 446,
-          "wei": 454989052027470000
-        },
-        {
-          "token_id": 457,
-          "wei": 428334528365917760
-        },
-        {
-          "token_id": 464,
-          "wei": 411363086573119170
-        },
-        {
-          "token_id": 472,
-          "wei": 391999350184492160
-        }
-      ],
-      "rank": 1
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "collective_canvas_items": [],
+      "rank": 1,
+      "claimed": true
     },
     {
       "address": "0xaf62d4322e35323da92a562c0e9a5568b3b30229",
@@ -3886,5 +3862,5 @@
       "rank": 268
     }
   ],
-  "last_event_refresh": "2026-10-23 07:23:05 UTC"
+  "last_event_refresh": "2026-11-18 19:23:07 UTC"
 }

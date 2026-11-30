@@ -1,29 +1,41 @@
 {
   "contract": "0xf61a285edf078536a410a5fbc28013f9660e54a8",
   "balance_source": "eth",
-  "contract_eth_balance": 0.46859864,
-  "total_eth_in_balances": 0.47122565,
-  "addresses_with_balance": 38,
+  "contract_eth_balance": 0.468522,
+  "total_eth_in_balances": 0.471149,
+  "addresses_with_balance": 37,
   "coverage_pct": 100.56,
   "scan_date": "2026-03-17 21:59:55 UTC",
   "description": "ETH balances in defunct TradexOne contract",
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "1-10 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "0.1-1 ETH": {
       "count": 2,
-      "total_eth": 0.27249650000000003
+      "total_eth": 0.272496
     },
     "0.01-0.1 ETH": {
       "count": 5,
-      "total_eth": 0.15865584999999996
+      "total_eth": 0.158656
     },
     "<0.01 ETH": {
-      "count": 31,
-      "total_eth": 0.040073299999999985
+      "count": 30,
+      "total_eth": 0.039996
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 58,
-  "last_event_refresh": "2026-11-02T11:28:04Z",
+  "last_event_refresh": "2026-11-22 12:17:48 UTC",
   "balances": [
     {
       "rank": 1,
@@ -191,67 +203,68 @@
       "rank": 28,
       "address": "0xf33d8f109c8fe86b0d0a8e1c8fc0468eaa09941c",
       "balance_wei": "80000000000000",
-      "balance_eth": 8e-05
+      "balance_eth": 0.00008
     },
     {
       "rank": 29,
       "address": "0x09cfaf9cfe55524ba854ddc7501924d5bf4f9566",
-      "balance_wei": "76999999999998",
-      "balance_eth": 7.6999999999998e-05
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 30,
       "address": "0x09abdb7967d780fba0807e401da812fce3f165a7",
       "balance_wei": "10417099999996",
-      "balance_eth": 1.0417099999996e-05
+      "balance_eth": 0.000010417099999996
     },
     {
       "rank": 31,
       "address": "0xbb2bdab1447465eb281d8bf8f31bf83b70049d07",
       "balance_wei": "10000000000000",
-      "balance_eth": 1e-05
+      "balance_eth": 0.00001
     },
     {
       "rank": 32,
       "address": "0x62992719c0588d184d0490636476b25d0c3662cb",
       "balance_wei": "9760000000001",
-      "balance_eth": 9.760000000001e-06
+      "balance_eth": 0.000009760000000001
     },
     {
       "rank": 33,
       "address": "0x6914176d6e8167bb7ce68b4dd2d3014e1c4c4707",
       "balance_wei": "9536392657585",
-      "balance_eth": 9.536392657585e-06
+      "balance_eth": 0.000009536392657585
     },
     {
       "rank": 34,
       "address": "0x1e0325e7661f8ef11a8ca019118c96107e275043",
       "balance_wei": "2970000000000",
-      "balance_eth": 2.97e-06
+      "balance_eth": 0.00000297
     },
     {
       "rank": 35,
       "address": "0xea9a8ce1dfd3b52bbabfa7d89d8acb70afcb8f54",
       "balance_wei": "420000000000",
-      "balance_eth": 4.2e-07
+      "balance_eth": 4.2e-7
     },
     {
       "rank": 36,
       "address": "0x1b1e02ff02773cf60908dc3c13d088cea4ea9acb",
       "balance_wei": "200000000000",
-      "balance_eth": 2e-07
+      "balance_eth": 2e-7
     },
     {
       "rank": 37,
       "address": "0xe0325825de0be62f41a47471fe1717e5e91992ce",
       "balance_wei": "170000000000",
-      "balance_eth": 1.7e-07
+      "balance_eth": 1.7e-7
     },
     {
       "rank": 38,
       "address": "0x18b75a65533bae496fd9a066e92a9df2bb7d45dd",
       "balance_wei": "40000000000",
-      "balance_eth": 4e-08
+      "balance_eth": 4e-8
     }
   ]
 }

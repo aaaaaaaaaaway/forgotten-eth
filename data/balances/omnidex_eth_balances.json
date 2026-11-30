@@ -1,10 +1,10 @@
 {
   "contract": "0x433e631ac0c03e49ca034dbf5543964c80c6b391",
   "balance_source": "eth",
-  "contract_eth_balance": 1.97531891,
-  "total_eth_in_balances": 1.7690403,
-  "addresses_with_balance": 152,
-  "coverage_pct": 89.56,
+  "contract_eth_balance": 1.97517,
+  "total_eth_in_balances": 1.610699,
+  "addresses_with_balance": 150,
+  "coverage_pct": 81.55,
   "scan_date": "2026-03-19 21:24:08 UTC",
   "description": "ETH balances in defunct OmniDex contract",
   "distribution": {
@@ -21,21 +21,21 @@
       "total_eth": 0
     },
     "0.1-1 ETH": {
-      "count": 4,
-      "total_eth": 1.380253
+      "count": 3,
+      "total_eth": 1.222028
     },
     "0.01-0.1 ETH": {
       "count": 11,
       "total_eth": 0.342345
     },
     "<0.01 ETH": {
-      "count": 138,
-      "total_eth": 0.046441
+      "count": 136,
+      "total_eth": 0.046324
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 171,
-  "last_event_refresh": "2026-10-14T16:19:22Z",
+  "last_event_refresh": "2026-11-27 19:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -269,8 +269,9 @@
     {
       "rank": 39,
       "address": "0x6f3793dc982cb952016e498b8df45a111fa04489",
-      "balance_wei": "87703488804154",
-      "balance_eth": 0.000087703488804154
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 40,
@@ -371,8 +372,9 @@
     {
       "rank": 56,
       "address": "0xbc8ed7efaa48627bf70fecc69af254a07bc63c22",
-      "balance_wei": "29064654455881",
-      "balance_eth": 0.000029064654455881
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 57,

@@ -1,9 +1,9 @@
 {
   "contract": "0x49128CF8ABE9071ee24540a296b5DED3F9D50443",
   "balance_source": "token",
-  "contract_eth_balance": 269.734841,
-  "total_eth_in_balances": 269.734841,
-  "addresses_with_balance": 1219,
+  "contract_eth_balance": 268.934841,
+  "total_eth_in_balances": 268.934841,
+  "addresses_with_balance": 1218,
   "coverage_pct": 100,
   "scan_date": "2026-09-09 16:12:29 UTC",
   "description": "Foundation NFT marketplace bid escrow (FETH). Single-call withdrawAvailableBalance() returns the holder's full balance, including auto-collected expired lockups.",
@@ -361,9 +361,10 @@
     },
     {
       "address": "0x67d21ebd269d61ef8cd9f0f3698869b3d818a4b5",
-      "balance_wei": "800000000000000000",
-      "balance_eth": 0.8,
-      "rank": 59
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "rank": 59,
+      "claimed": true
     },
     {
       "address": "0x8e8cf8791d52e253402bbc3aaf6ed4ff4d7559fe",
@@ -7459,5 +7460,5 @@
       "rank": 1238
     }
   ],
-  "last_event_refresh": "2026-11-13 10:23:06 UTC"
+  "last_event_refresh": "2026-11-27 00:14:44 UTC"
 }
