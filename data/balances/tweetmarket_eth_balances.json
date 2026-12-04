@@ -1,9 +1,9 @@
 {
   "contract": "0xe14ab3ee81abe340b45bb26b1b166a7d2df22585",
   "balance_source": "eth",
-  "contract_eth_balance": 85.25884,
-  "total_eth_in_balances": 85.257926,
-  "addresses_with_balance": 1746,
+  "contract_eth_balance": 84.87417,
+  "total_eth_in_balances": 84.873256,
+  "addresses_with_balance": 1743,
   "coverage_pct": 100,
   "scan_date": "2026-09-09 16:11:49 UTC",
   "description": "Current TweetMarket high bidders can cancel each bid by tweet ID after the lockup.",
@@ -1457,18 +1457,11 @@
     },
     {
       "address": "0x8115afd8dffce5579381ad27524b6feeae917bef",
-      "balance_wei": "321502810000000000",
-      "balance_eth": 0.32150281,
-      "tweetmarket_bids": [
-        {
-          "tweet_id": "266031293945503744",
-          "wei": "321502810000000000",
-          "eth": "0.321502810000000028",
-          "last_tx_hash": "0x04c27420c5f2efd40cd05c0d2982b6c5fedbd5aac3fd9d7c058ec1d2fc4f6de4",
-          "last_tx_date": "2021-03-09 17:15:35.000 UTC"
-        }
-      ],
-      "rank": 37
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "tweetmarket_bids": [],
+      "rank": 37,
+      "claimed": true
     },
     {
       "address": "0x060953559f4745f8cfa22aaa8d21a7a8f02a67a6",
@@ -8675,18 +8668,11 @@
     },
     {
       "address": "0x38f82e5881835ca39e4ad06a04beaa8f98e6a7d9",
-      "balance_wei": "35921120000000000",
-      "balance_eth": 0.03592112,
-      "tweetmarket_bids": [
-        {
-          "tweet_id": "1442546882920730626",
-          "wei": "35921120000000000",
-          "eth": "0.035921120000000001",
-          "last_tx_hash": "0x71caf26ce8ebfccaed99b318764f7dd15fa6bbbf72f83516938d7adb2f4aff63",
-          "last_tx_date": "2021-09-27 18:13:53.000 UTC"
-        }
-      ],
-      "rank": 283
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "tweetmarket_bids": [],
+      "rank": 283,
+      "claimed": true
     },
     {
       "address": "0xac2fadd8b3061ad73dbae25f795f715dd0433863",
@@ -9717,18 +9703,11 @@
     },
     {
       "address": "0x34cae1d9e2d014b7b9e6295c66c554d7e79713d3",
-      "balance_wei": "27246000000000000",
-      "balance_eth": 0.027246,
-      "tweetmarket_bids": [
-        {
-          "tweet_id": "1361729564871962650",
-          "wei": "27246000000000000",
-          "eth": "0.027245999999999999",
-          "last_tx_hash": "0x05667624852b407dfff3267e22f9dc7abc566b8231f2cf85c6b83b3a2455d0a1",
-          "last_tx_date": "2021-03-09 13:46:16.000 UTC"
-        }
-      ],
-      "rank": 338
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "tweetmarket_bids": [],
+      "rank": 338,
+      "claimed": true
     },
     {
       "address": "0xb2c9df86ce05b4e4516703d3c0e2f20fea441cf8",
@@ -35113,5 +35092,5 @@
       "rank": 1780
     }
   ],
-  "last_event_refresh": "2026-11-16 10:23:05 UTC"
+  "last_event_refresh": "2026-12-02 08:23:07 UTC"
 }

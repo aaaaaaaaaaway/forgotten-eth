@@ -1,9 +1,9 @@
 {
   "contract": "0x53b04999c1ff2d77fcdde98935bb936a67209e4c",
   "balance_source": "eth",
-  "contract_eth_balance": 51.99551,
-  "total_eth_in_balances": 51.995253,
-  "addresses_with_balance": 350,
+  "contract_eth_balance": 51.845509,
+  "total_eth_in_balances": 51.845252,
+  "addresses_with_balance": 349,
   "coverage_pct": 100,
   "scan_date": "2026-04-13",
   "distribution": {
@@ -20,8 +20,8 @@
       "total_eth": 30.074869
     },
     "0.1-1 ETH": {
-      "count": 84,
-      "total_eth": 17.908862
+      "count": 83,
+      "total_eth": 17.758861
     },
     "0.01-0.1 ETH": {
       "count": 106,
@@ -32,7 +32,7 @@
       "total_eth": 0.285624
     }
   },
-  "last_event_refresh": "2026-11-22 15:23:05 UTC",
+  "last_event_refresh": "2026-12-02 00:19:25 UTC",
   "balances": [
     {
       "address": "0x58a800ed9a0243b8b61d7e6ff33cf013cfa1900c",
@@ -423,8 +423,9 @@
     {
       "address": "0xc424e90ace50df63efe178ed5f28cf3759cf51ea",
       "rank": 64,
-      "balance_eth": 0.150001,
-      "balance_wei": "150001000000000000"
+      "balance_eth": 0,
+      "balance_wei": "0",
+      "claimed": true
     },
     {
       "address": "0xfea32b15ea4887967068e2bcde7ef3ca63f243f6",

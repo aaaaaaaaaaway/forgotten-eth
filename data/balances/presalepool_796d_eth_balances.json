@@ -1,18 +1,19 @@
 {
   "contract": "0x796dbc51b37f2d92b0af1271fd9520c8efd1be61",
   "balance_source": "eth",
-  "contract_eth_balance": 34.99542363,
-  "total_eth_in_balances": 34.99542363,
-  "addresses_with_balance": 3,
-  "coverage_pct": 100.0,
+  "contract_eth_balance": 2.999608,
+  "total_eth_in_balances": 2.999608,
+  "addresses_with_balance": 1,
+  "coverage_pct": 100,
   "scan_date": "2026-05-09 19:33:53 UTC",
   "description": "Presale Pool 0x796dbc",
   "balances": [
     {
       "address": "0xe52a18a3a94f53fd917763672ddeb3937615ab8d",
-      "balance_wei": "29996077393897937304",
-      "balance_eth": 29.996077393897938,
-      "rank": 1
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "rank": 1,
+      "claimed": true
     },
     {
       "address": "0x648c79d95170570059b6952591e8e5d928f27f4a",
@@ -22,9 +23,11 @@
     },
     {
       "address": "0xf00842072f75b37dc1be02a523a4c59ff51507d2",
-      "balance_wei": "1999738492926529153",
-      "balance_eth": 1.9997384929265294,
-      "rank": 3
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "rank": 3,
+      "claimed": true
     }
-  ]
+  ],
+  "last_event_refresh": "2026-12-04 00:38:26 UTC"
 }

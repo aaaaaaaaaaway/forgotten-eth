@@ -4,27 +4,35 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct TwelveHourToken contract",
   "scan_date": "2026-03-19 21:23:43 UTC",
-  "contract_eth_balance": 3.109844,
+  "contract_eth_balance": 3.10797,
   "total_addresses_scanned": 69,
-  "addresses_with_balance": 54,
-  "total_eth_in_balances": 4.379060215965903,
-  "coverage_pct": 140.81,
+  "addresses_with_balance": 53,
+  "total_eth_in_balances": 4.377186,
+  "coverage_pct": 140.84,
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "1-10 ETH": {
       "count": 2,
-      "total_eth": 2.489099977467715
+      "total_eth": 2.4891
     },
     "0.1-1 ETH": {
       "count": 5,
-      "total_eth": 1.716057894827459
+      "total_eth": 1.716058
     },
     "0.01-0.1 ETH": {
       "count": 6,
-      "total_eth": 0.1542411828370255
+      "total_eth": 0.154241
     },
     "<0.01 ETH": {
-      "count": 41,
-      "total_eth": 0.019661160833703565
+      "count": 40,
+      "total_eth": 0.017783
     }
   },
   "balances": [
@@ -127,8 +135,9 @@
     {
       "rank": 17,
       "address": "0x074f21a36217d7615d0202faa926aefebb5a9999",
-      "balance_wei": "1874012624921572",
-      "balance_eth": "0.001874012624921572"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 18,
@@ -352,5 +361,6 @@
       "balance_wei": "11625763867",
       "balance_eth": "0.000000011625763867"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-12-01 14:23:06 UTC"
 }

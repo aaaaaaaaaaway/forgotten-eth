@@ -1,10 +1,10 @@
 {
   "contract": "0xd18475521245a127a933a4fcaf99e8c45a416f7e",
   "balance_source": "token",
-  "contract_eth_balance": 243.664304,
-  "total_eth_in_balances": 238.126572,
-  "addresses_with_balance": 924,
-  "coverage_pct": 97.73,
+  "contract_eth_balance": 242.785285,
+  "total_eth_in_balances": 237.635596,
+  "addresses_with_balance": 920,
+  "coverage_pct": 97.88,
   "scan_date": "2026-09-09 16:11:37 UTC",
   "description": "QDT holders can call sellTokens(tokenAmount) to redeem ETH from the payout pool.",
   "meta": {
@@ -448,10 +448,11 @@
     },
     {
       "address": "0xc717185d569e002bbbf3e7e7f1e994533d8a361d",
-      "balance_wei": "362802000000000000",
-      "balance_eth": 0.362802,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "token_balance_wei": "132822337583",
-      "rank": 62
+      "rank": 62,
+      "claimed": true
     },
     {
       "address": "0x7be72101ce6b214f9ae30d9cb2b4f75fbdc9ed12",
@@ -780,10 +781,11 @@
     },
     {
       "address": "0x2c49697df359ddb4eccf8adc487eae42fc6c692c",
-      "balance_wei": "6474000000000000",
-      "balance_eth": 0.006474,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "token_balance_wei": "46980855931",
-      "rank": 109
+      "rank": 109,
+      "claimed": true
     },
     {
       "address": "0x134dbb5c597a249ed0d50d56a8bde401bcb4b316",
@@ -1511,10 +1513,11 @@
     },
     {
       "address": "0x8aaaba0ee24dc830fc7dfc1a023e8cca67366cc3",
-      "balance_wei": "95317459531716630",
-      "balance_eth": 0.09531745953171664,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "token_balance_wei": "18340897237",
-      "rank": 212
+      "rank": 212,
+      "claimed": true
     },
     {
       "address": "0xbcf0fd3929ce93ce858cac1234cbdf9a526c61f7",
@@ -2541,10 +2544,11 @@
     },
     {
       "address": "0xea41bf44e2dfdfacb7d101cc4e1f9b3eb95c346d",
-      "balance_wei": "26382229893670710",
-      "balance_eth": 0.02638222989367071,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "token_balance_wei": "5076444229",
-      "rank": 358
+      "rank": 358,
+      "claimed": true
     },
     {
       "address": "0x987207960c32389d1e9656b45eba59e5aeaea7ea",
@@ -6858,5 +6862,5 @@
       "rank": 971
     }
   ],
-  "last_event_refresh": "2026-11-30 15:23:05 UTC"
+  "last_event_refresh": "2026-12-03 16:23:08 UTC"
 }

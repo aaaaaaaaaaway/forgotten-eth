@@ -2,16 +2,35 @@
   "contract": "0x4d37ef04724fec8b80aab3f6b7e7f4ef4181d9a9",
   "balance_source": "token",
   "contract_eth_balance": 29.08900985,
-  "total_eth_in_balances": 29.08900985,
+  "total_eth_in_balances": 29.08901,
   "addresses_with_balance": 73,
   "coverage_pct": 100.0,
   "scan_date": "2026-11-20 23:46:00 UTC",
   "distribution": {
-    ">=10 ETH": 1,
-    "1-10 ETH": 6,
-    "0.1-1 ETH": 12,
-    "0.01-0.1 ETH": 14,
-    "<0.01 ETH": 40
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0.0
+    },
+    "10-100 ETH": {
+      "count": 1,
+      "total_eth": 10.0
+    },
+    "1-10 ETH": {
+      "count": 6,
+      "total_eth": 16.124128
+    },
+    "0.1-1 ETH": {
+      "count": 12,
+      "total_eth": 2.397196
+    },
+    "0.01-0.1 ETH": {
+      "count": 14,
+      "total_eth": 0.491549
+    },
+    "<0.01 ETH": {
+      "count": 40,
+      "total_eth": 0.076129
+    }
   },
   "meta": {
     "prai": "0x715c3830fb0c4bab9a8e31c922626e1757716f3a",
@@ -1430,5 +1449,6 @@
       "proxy": null,
       "rank": 73
     }
-  ]
+  ],
+  "last_event_refresh": "2026-12-03 16:23:08 UTC"
 }

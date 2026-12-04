@@ -334,7 +334,7 @@
   },
   "presalepool_48c1": {
     "name": "Presale Pool 0x48c128",
-    "desc": "An early-2018 ICO presale pool (unverified) holding ~98 ETH for 7 contributors. withdrawAll() returns each contributor's full deposit \u2014 100% recoverable, wei-exact verified via debug_traceCall.",
+    "desc": "An early-2018 ICO presale pool (unverified). In November 2026 a third party triggered its payouts, which returned every listed contributor's deposit.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0x48c128eafc3b937fb1f97889ad174ac02b4952cb",
@@ -361,7 +361,7 @@
   },
   "presalepool_b990": {
     "name": "Presale Pool 0xb9906c",
-    "desc": "An April 2018 ICO presale pool (unverified) \u2014 small remaining balance after most contributors withdrew. ~2.5 ETH recoverable across 2 holders via withdrawAll(). Trace-verified.",
+    "desc": "An April 2018 ICO presale pool (unverified). In November 2026 a third party triggered its payouts, which returned the last two deposits to their contributors.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0xb9906cf500d5e61b9673115151104c990a804dcb",
@@ -370,7 +370,7 @@
   },
   "presalepool_d677": {
     "name": "Presale Pool 0xd6770a",
-    "desc": "A mid-2018 ICO presale pool (unverified) holding ~37 ETH across 23 contributors. withdrawAll() returns each contributor's deposit \u2014 100% recoverable, wei-exact verified.",
+    "desc": "A mid-2018 ICO presale pool (unverified). In November 2026 a third party triggered payouts that returned most deposits to their contributors; a few small deposits remain.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0xd6770aac65a48f5715889a4cdbf30a4faf73a073",
@@ -379,7 +379,7 @@
   },
   "presalepool_796d": {
     "name": "Presale Pool 0x796dbc",
-    "desc": "An August 2018 ICO presale pool (unverified) holding 35 ETH for 3 contributors. withdrawAll() returns each contributor's deposit; 100% recoverable, wei-exact verified.",
+    "desc": "An August 2018 ICO presale pool (unverified). In November 2026 a third party triggered payouts that returned two of its three deposits; one remains.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0x796dbc51b37f2d92b0af1271fd9520c8efd1be61",
@@ -388,7 +388,7 @@
   },
   "presalepool_50c1": {
     "name": "Presale Pool 0x50c19f",
-    "desc": "An August 2018 ICO presale pool (unverified) holding 34 ETH for 2 large contributors. withdrawAll() returns each deposit; 100% recoverable, wei-exact verified.",
+    "desc": "An August 2018 ICO presale pool (unverified) that held 34 ETH for two contributors. In November 2026 a third party triggered its payouts, which returned both deposits.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0x50c19ffdbda85d1a07c09f01e113a94923801d32",
@@ -397,7 +397,7 @@
   },
   "presalepool_6f40": {
     "name": "Presale Pool 0x6f40d9",
-    "desc": "A 2018 ICO presale pool (unverified) holding 28 ETH across 285 contributors \u2014 the largest by holder count in this batch. withdrawAll() returns each contributor's deposit; 100% recoverable, wei-exact verified.",
+    "desc": "A 2018 ICO presale pool (unverified) with the most contributors in this batch. In November 2026 a third party triggered payouts for many of them; the other deposits remain.",
     "category": "ico",
     "color": "#10b981",
     "contract": "0x6f40d96713b60d5083bc2493251907ca673de1b8",

@@ -2,8 +2,8 @@
   "contract": "0x1E0447b19BB6EcFdAe1e4AE1694b0C3659614e4e",
   "balance_source": "token",
   "contract_eth_balance": 1692.68707138,
-  "total_eth_in_balances": 1601.278797,
-  "addresses_with_balance": 16188,
+  "total_eth_in_balances": 1601.228786,
+  "addresses_with_balance": 16187,
   "coverage_pct": 94.6,
   "scan_date": "2026-08-06 11:26:53 UTC",
   "description": "dYdX's original Solo Margin lending and margin-trading contract. The v1/v2 web app was retired when dYdX moved to StarkEx and then to its own chain, but Solo itself was never wound down: it still holds the WETH, USDC and DAI its suppliers deposited, and every balance remains withdrawable by its owner. Positions are held in numbered sub-accounts rather than against a plain address, so a single wallet may have several separate balances to claim.",
@@ -46163,8 +46163,8 @@
     },
     {
       "address": "0x9572db3ad5c2bbdfe8ec3d4939555725558bb90f",
-      "balance_eth": 0.05001139029028319,
-      "balance_wei": "50011390290283191",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -46173,7 +46173,8 @@
           "amount": 0.05001139029028319,
           "amount_raw": "50011390290283191"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xad25d4dd9edb1275e813c4ecbb395c7771e655fe",
@@ -358222,7 +358223,8 @@
           "amount": 8.908636318563884,
           "amount_raw": "8908636318563884930"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x1459012c720fa8f190b64a84ceddafe6eb27349d",
@@ -364197,7 +364199,8 @@
           "amount": 213.8662209609119,
           "amount_raw": "213866220960911894641"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x23209f260bcd0c06d8489f84d2640f2d651c201f",
@@ -448547,5 +448550,5 @@
       ]
     }
   ],
-  "last_event_refresh": "2026-11-30 12:23:07 UTC"
+  "last_event_refresh": "2026-12-02 07:23:07 UTC"
 }

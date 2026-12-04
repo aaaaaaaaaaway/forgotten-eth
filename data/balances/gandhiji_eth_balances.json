@@ -1,9 +1,9 @@
 {
   "contract": "0x167cB3F2446F829eb327344b66E271D1a7eFeC9A",
   "balance_source": "eth",
-  "contract_eth_balance": 658.225065,
-  "total_eth_in_balances": 760.584178,
-  "addresses_with_balance": 11135,
+  "contract_eth_balance": 658.224983,
+  "total_eth_in_balances": 760.584095,
+  "addresses_with_balance": 11133,
   "coverage_pct": 115.55,
   "scan_date": "2026-09-20 01:43:17 UTC",
   "description": "ETH balances in defunct GandhiJi contract",
@@ -29,13 +29,13 @@
       "total_eth": 63.358338
     },
     "<0.01 ETH": {
-      "count": 8423,
-      "total_eth": 12.039213
+      "count": 8421,
+      "total_eth": 12.039131
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 11761,
-  "last_event_refresh": "2026-11-30 12:23:07 UTC",
+  "last_event_refresh": "2026-12-01 06:17:55 UTC",
   "balances": [
     {
       "rank": 1,
@@ -46232,8 +46232,9 @@
     {
       "rank": 7688,
       "address": "0xe0f64ef186dc70bf9239b86d022c70e9ccb02751",
-      "balance_wei": "42335288923482",
-      "balance_eth": 0.000042335288923482
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 7689,
@@ -46448,8 +46449,9 @@
     {
       "rank": 7724,
       "address": "0x39c4bd3ad694af083993773a3f422b41bda17677",
-      "balance_wei": "40463049937711",
-      "balance_eth": 0.000040463049937711
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 7725,

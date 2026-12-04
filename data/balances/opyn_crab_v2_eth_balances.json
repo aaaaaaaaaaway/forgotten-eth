@@ -1,9 +1,9 @@
 {
   "contract": "0x3b960e47784150f5a63777201ee2b15253d713e8",
   "balance_source": "token",
-  "contract_eth_balance": 75.335411,
-  "total_eth_in_balances": 75.324305,
-  "addresses_with_balance": 1936,
+  "contract_eth_balance": 75.323098,
+  "total_eth_in_balances": 75.311992,
+  "addresses_with_balance": 1935,
   "coverage_pct": 99.99,
   "scan_date": "2026-09-09 16:12:48 UTC",
   "description": "Opyn's Squeeth Crab Strategy V2 in shutdown state. Each crab token is redeemable for proportional ETH via withdrawShutdown(uint256 _crabAmount).",
@@ -2609,10 +2609,11 @@
     },
     {
       "address": "0x3ee2652a16dee6b69b4f16a4ed389e578e75799f",
-      "balance_wei": "12312711669516881",
-      "balance_eth": 0.012312711669516882,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "crab_balance_wei": "17006750686042131",
-      "rank": 364
+      "rank": 364,
+      "claimed": true
     },
     {
       "address": "0x23157b84dc0b69a304c9933ff7762ed33afd8dfb",
@@ -15915,5 +15916,5 @@
       "rank": 2230
     }
   ],
-  "last_event_refresh": "2026-11-25 03:23:06 UTC"
+  "last_event_refresh": "2026-12-02 13:23:07 UTC"
 }
