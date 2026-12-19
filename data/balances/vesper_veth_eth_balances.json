@@ -1,56 +1,50 @@
 {
   "contract": "0x103cc17c2b1586e5cd9bad308690bcd0bbe54d5e",
   "balance_source": "token",
-  "contract_eth_balance": 455.82615601,
-  "total_eth_in_balances": 451.4477463,
-  "addresses_with_balance": 253,
+  "contract_eth_balance": 455.93978501,
+  "total_eth_in_balances": 451.58233881,
+  "addresses_with_balance": 254,
   "coverage_pct": 99.04,
-  "scan_date": "2026-12-08 05:38:48 UTC",
+  "scan_date": "2026-12-19 11:56:20 UTC",
   "description": "Vesper vETH pool (2020). Holders exit pro-rata with withdrawETH(shares) on the 2020 pool, which pulls WETH back from the 2022 pool behind it and pays native ETH. Amounts are per holder at the scan block. Contract holders, holders whose claim reverts and dust are not listed.",
   "distribution": {
-    ">0.01 ETH": 175,
+    ">0.01 ETH": 176,
     ">0.1 ETH": 105,
     ">1 ETH": 38,
     ">10 ETH": 9
   },
   "meta": {
-    "scan_block": 26583459,
+    "scan_block": 26664249,
     "claim_contract": "0x103cc17c2b1586e5cd9bad308690bcd0bbe54d5e",
     "v5_pool": "0x951397286e4b78ae5827502ed494d7902d3cca8c",
     "bridge_strategy": "0x99bfef73a7935492a19b63526d983e21eb37b12e",
-    "total_supply_wei": "436955337180461180765",
-    "total_value_wei": "455826156006965947005",
+    "total_supply_wei": "436943728934257155821",
+    "total_value_wei": "455939785006517929781",
     "withdraw_fee_wad": "0",
     "v2_weth_wei": "0",
-    "v5_price_per_share": "1036542563171841333",
-    "v5_weth_wei": "180053978253227165",
-    "v5_total_debt_wei": "466168905190996390072",
-    "v5_total_supply_wei": "449908161747079939931",
-    "v5_shares_backing_v2_wei": "439756332448258212666",
+    "v5_price_per_share": "1036828498593470025",
+    "v5_weth_wei": "0",
+    "v5_total_debt_wei": "464036976502909670279",
+    "v5_total_supply_wei": "447554226308794660682",
+    "v5_shares_backing_v2_wei": "439744649790232387572",
     "v5_direct_holders": [
       {
         "address": "0xb5abdabe50b5193d4db92a16011792b22ba3ef51",
         "v5_shares_wei": "6772701383707559092",
-        "eth_wei": "7020193251865709777",
+        "eth_wei": "7022129807091425424",
         "is_contract": false
       },
       {
         "address": "0x45ff0e3bd649a1d4b78982c8eeae0839aaa7f84f",
-        "v5_shares_wei": "467668216580540089",
-        "eth_wei": "484758011928396849",
+        "v5_shares_wei": "591811866404655334",
+        "eth_wei": "613607408894138053",
         "is_contract": true
       },
       {
         "address": "0x9520b477aa81180e6ddc006fc09fb6d3eb4e807a",
         "v5_shares_wei": "445063268450058683",
-        "eth_wei": "461327021052861130",
+        "eth_wei": "461454280406176841",
         "is_contract": true
-      },
-      {
-        "address": "0xf4087b7ab24bde9c445ddd0bc4df257f81277214",
-        "v5_shares_wei": "171705838951123806",
-        "eth_wei": "177980410417969261",
-        "is_contract": false
       },
       {
         "address": "0x80d426d65d926df121dc58c18d043b73e998ce2b",
@@ -59,61 +53,61 @@
         "is_contract": true
       }
     ],
-    "v5_direct_holders_eth_wei": "10522803162283669938",
-    "v5_unattributed_shares_wei": "2294690591132445594",
-    "holders": 1551,
+    "v5_direct_holders_eth_wei": "8097191496391740319",
+    "v5_unattributed_shares_wei": "0",
+    "holders": 1552,
     "protocol_held_shares_wei": "2445442808085952866",
-    "protocol_held_eth_wei": "2551054307146119524",
+    "protocol_held_eth_wei": "2551758028165234672",
     "excluded_contract_holders": [
       {
         "address": "0x0b276d9b1cbdf7bc9556635059c6ce672e6f4052",
-        "veth_shares_wei": "983105497184387543",
-        "eth_wei": "1025562938817708407"
+        "veth_shares_wei": "971497250980362599",
+        "eth_wei": "1013732932674851135"
       },
       {
         "address": "0x5b8a47228ba1b1f529c048d90a883888293b72ee",
         "veth_shares_wei": "192531886768165995",
-        "eth_wei": "200846773998909846"
+        "eth_wei": "200902178580493458"
       },
       {
         "address": "0xd83876465ce58cc1530f140eb55902a5cac9e9d0",
         "veth_shares_wei": "54778296668300821",
-        "eth_wei": "57144010561904356"
+        "eth_wei": "57159774021441968"
       },
       {
         "address": "0xe2e3c6f8163a077cba241adc06dce5828ef9cd8a",
         "veth_shares_wei": "10000004349325523",
-        "eth_wei": "10431875193513073"
-      },
-      {
-        "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
-        "veth_shares_wei": "9639337978151106",
-        "eth_wei": "10055632700094303"
+        "eth_wei": "10434752878171489"
       },
       {
         "address": "0xa50c71c05dba66e9a289d0baf933bbd1f8849169",
         "veth_shares_wei": "783112893005142",
-        "eth_wei": "816933240915200"
+        "eth_wei": "817158596012986"
       },
       {
         "address": "0x7ebc565b4e9379efb2f41fab19dafc7b9226b80c",
         "veth_shares_wei": "131849354917493",
-        "eth_wei": "137543541662285"
+        "eth_wei": "137581483732370"
       },
       {
         "address": "0xbdb5bf7ce88a2b1b9cf8c969fac509aca7a4736f",
         "veth_shares_wei": "97392832257506",
-        "eth_wei": "101598942896618"
+        "eth_wei": "101626969470351"
       },
       {
         "address": "0x74e2b8eee3ea8f4639b81e1e9b230cc9c06e5f6a",
         "veth_shares_wei": "13256137845045",
-        "eth_wei": "13828631540229"
+        "eth_wei": "13832446237020"
       },
       {
         "address": "0xa70d78396683b417ba8bbe2e982de23c410bf2c7",
         "veth_shares_wei": "82",
         "eth_wei": "85"
+      },
+      {
+        "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "veth_shares_wei": "1",
+        "eth_wei": "1"
       },
       {
         "address": "0x11fd5e1ce2e39f04cc69b328868e61bfd215db22",
@@ -146,1538 +140,1544 @@
         "eth_wei": "1"
       }
     ],
-    "excluded_contract_eth_wei": "1305111135629144408",
+    "excluded_contract_eth_wei": "1283299837650410869",
     "reverting_holders": [
       {
         "address": "0x960e1e5bcdbd8d801750fb7d0be3ac94b2d8e7cd",
         "veth_shares_wei": "497601911500449885",
-        "eth_wei": "519091877912667762",
+        "eth_wei": "519235071989060341",
         "eip7702": true
       }
     ],
-    "reverting_eth_wei": "519091877912667762",
+    "reverting_eth_wei": "519235071989060341",
     "min_listed_wei": "100000000000000",
     "below_floor_holders": 1280,
-    "below_floor_eth_wei": "3152387308158584"
+    "below_floor_eth_wei": "3153256909876951"
   },
   "token": "0x103cc17c2b1586e5cd9bad308690bcd0bbe54d5e",
   "balances": [
     {
       "address": "0x374ee47e1bd5fb06181d2aaba24df4c5adc92d7b",
-      "balance_wei": "187150449010694304155",
-      "balance_eth": 187.1504490106943,
+      "balance_wei": "187202075392906840807",
+      "balance_eth": 187.20207539290686,
       "veth_shares_wei": "179402578095349421839"
     },
     {
       "address": "0x04efd5b8f6a498ed0b0df0490f1761f1e5fcfffd",
-      "balance_wei": "41584097559203684258",
-      "balance_eth": 41.584097559203684,
+      "balance_wei": "41595568739347271227",
+      "balance_eth": 41.595568739347264,
       "veth_shares_wei": "39862550954731431068"
     },
     {
       "address": "0x5620d31742440359f4d950574a66a6363da5e8fd",
-      "balance_wei": "39438322761477340950",
-      "balance_eth": 39.438322761477345,
+      "balance_wei": "39449202018970274174",
+      "balance_eth": 39.44920201897027,
       "veth_shares_wei": "37805609425822059571"
     },
     {
       "address": "0x4d6c598340893de68e929250a045d0e07418406a",
-      "balance_wei": "22845081994037443355",
-      "balance_eth": 22.845081994037443,
+      "balance_wei": "22851383923532859748",
+      "balance_eth": 22.85138392353286,
       "veth_shares_wei": "21899314846398072990"
     },
     {
       "address": "0xfba5df95d53df30b72bded56115cdcbef4a6df22",
-      "balance_wei": "15509527301034387998",
-      "balance_eth": 15.509527301034387,
+      "balance_wei": "15513805681281999474",
+      "balance_eth": 15.513805681282,
       "veth_shares_wei": "14867445937502285906"
     },
     {
       "address": "0x992e922f98f6619059ad94cd6bbaa74ceb22a075",
-      "balance_wei": "11604511711465388281",
-      "balance_eth": 11.604511711465388,
+      "balance_wei": "11607712873739766451",
+      "balance_eth": 11.607712873739766,
       "veth_shares_wei": "11124094703377397965"
     },
     {
       "address": "0x9dcd1c00be6d54d51707bd0c1ebd19ca1285f4d8",
-      "balance_wei": "11436745825552576677",
-      "balance_eth": 11.436745825552576,
+      "balance_wei": "11439900708772888219",
+      "balance_eth": 11.439900708772889,
       "veth_shares_wei": "10963274183799115780"
     },
     {
       "address": "0xf49950ee8598587c09ab8add87075929efc769cf",
-      "balance_wei": "10396556879812964508",
-      "balance_eth": 10.396556879812964,
+      "balance_wei": "10399424821738879583",
+      "balance_eth": 10.39942482173888,
       "veth_shares_wei": "9966148184057023867"
     },
     {
       "address": "0xc2c101eb6b67dfb044944abe25be01012c2f8936",
-      "balance_wei": "10293472671726869615",
-      "balance_eth": 10.293472671726871,
+      "balance_wei": "10296312177361261685",
+      "balance_eth": 10.296312177361262,
       "veth_shares_wei": "9867331575337553926"
     },
     {
       "address": "0x44b13585f20b44a420b5d4588494b19488441d51",
-      "balance_wei": "9430225498377575356",
-      "balance_eth": 9.430225498377574,
+      "balance_wei": "9432826872985561628",
+      "balance_eth": 9.432826872985562,
       "veth_shares_wei": "9039822107681738868"
     },
     {
       "address": "0xd6b4a9d889c10d9451b03d07da3bbfcb1306376a",
-      "balance_wei": "8358233041801255463",
-      "balance_eth": 8.358233041801256,
+      "balance_wei": "8360538701958195973",
+      "balance_eth": 8.360538701958196,
       "veth_shares_wei": "8012209235657215438"
     },
     {
       "address": "0xcfab0803ab5fadcdce7a71990bacc8fa73f4bef2",
-      "balance_wei": "6236030242317033283",
-      "balance_eth": 6.2360302423170335,
+      "balance_wei": "6237750482276278050",
+      "balance_eth": 6.237750482276279,
       "veth_shares_wei": "5977863844122079816"
     },
     {
       "address": "0x57c458c1354fee3aba912794709c91180869f953",
-      "balance_wei": "5214731341283678034",
-      "balance_eth": 5.214731341283678,
+      "balance_wei": "5216169850861314266",
+      "balance_eth": 5.216169850861314,
       "veth_shares_wei": "4998845857150212389"
     },
     {
       "address": "0x7421190d17c351e3a8bc303d49dc10173386729f",
-      "balance_wei": "5198012194900460531",
-      "balance_eth": 5.1980121949004605,
+      "balance_wei": "5199446092418408902",
+      "balance_eth": 5.199446092418408,
       "veth_shares_wei": "4982818869341428883"
     },
     {
       "address": "0xc3e620be0bf8ab44fa979b57481773b769b9edea",
-      "balance_wei": "4469856473500983524",
-      "balance_eth": 4.469856473500983,
+      "balance_wei": "4471089505641467230",
+      "balance_eth": 4.4710895056414675,
       "veth_shares_wei": "4284808181338855983"
     },
     {
       "address": "0x70dc1e66a2e52ccd7569725860bba22139706e22",
-      "balance_wei": "3638964580857638033",
-      "balance_eth": 3.638964580857638,
+      "balance_wei": "3639968407336828069",
+      "balance_eth": 3.639968407336828,
       "veth_shares_wei": "3488314513026991384"
     },
     {
       "address": "0x30b7cb61c82ae3e2e514167ee3cb50eb9cea25c8",
-      "balance_wei": "3638903544176267893",
-      "balance_eth": 3.6389035441762676,
+      "balance_wei": "3639907353818185788",
+      "balance_eth": 3.639907353818186,
       "veth_shares_wei": "3488256003212806745"
     },
     {
       "address": "0x291a5effa15e877c71014e8ad470903e76abd8c8",
-      "balance_wei": "3118807316940276319",
-      "balance_eth": 3.118807316940276,
+      "balance_wei": "3119667655451045341",
+      "balance_eth": 3.119667655451045,
       "veth_shares_wei": "2989691321604857330"
     },
     {
       "address": "0xce62c3f30bcea043e38dd2ac8deaf4b57f6136ea",
-      "balance_wei": "2910480267743359002",
-      "balance_eth": 2.9104802677433588,
+      "balance_wei": "2911283138201425488",
+      "balance_eth": 2.9112831382014255,
       "veth_shares_wei": "2789988836729771720"
     },
     {
       "address": "0x030e9653fa3e7315483b96c36ea1720a8e5b8b9a",
-      "balance_wei": "2362941797731437009",
-      "balance_eth": 2.362941797731437,
+      "balance_wei": "2363593626979192064",
+      "balance_eth": 2.363593626979192,
       "veth_shares_wei": "2265117998076807310"
     },
     {
       "address": "0xaeb6c1a9d402a19d9763ccef964c461de18f1f34",
-      "balance_wei": "2099996926739786054",
-      "balance_eth": 2.0999969267397858,
+      "balance_wei": "2100576221337037196",
+      "balance_eth": 2.1005762213370374,
       "veth_shares_wei": "2013058823213937268"
     },
     {
       "address": "0xe398b5aeade4457e1d926af280e02aa3639ac9a6",
-      "balance_wei": "1906193695283199169",
-      "balance_eth": 1.9061936952831993,
+      "balance_wei": "1906719528295110322",
+      "balance_eth": 1.9067195282951104,
       "veth_shares_wei": "1827278882261005752"
     },
     {
       "address": "0xd0de7ea528d036f54173a92c944ace4b64f1fabd",
-      "balance_wei": "1580167254639180645",
-      "balance_eth": 1.5801672546391805,
+      "balance_wei": "1580603151635842809",
+      "balance_eth": 1.5806031516358428,
       "veth_shares_wei": "1514749661583340942"
     },
     {
       "address": "0xf83364aafdda8aea8b7404bfd3ebe34d02184511",
-      "balance_wei": "1558964111794314631",
-      "balance_eth": 1.5589641117943147,
+      "balance_wei": "1559394159798562390",
+      "balance_eth": 1.5593941597985623,
       "veth_shares_wei": "1494424310988667461"
     },
     {
       "address": "0x0875325aae87ec35e6576ad1cb58c5a6f22e83e7",
-      "balance_wei": "1350524445771670705",
-      "balance_eth": 1.3505244457716707,
+      "balance_wei": "1350896994657304415",
+      "balance_eth": 1.3508969946573044,
       "veth_shares_wei": "1294613871529560982"
     },
     {
       "address": "0x4506c7b99867391fd90bddb93f8759cb5a80a056",
-      "balance_wei": "1304077054906117301",
-      "balance_eth": 1.3040770549061174,
+      "balance_wei": "1304436791047959714",
+      "balance_eth": 1.3044367910479597,
       "veth_shares_wei": "1250089363514052532"
     },
     {
       "address": "0x3e71d081fd0214d876c838322f8609505c9a88c1",
-      "balance_wei": "1136051319165697047",
-      "balance_eth": 1.1360513191656971,
+      "balance_wei": "1136364704572605439",
+      "balance_eth": 1.1363647045726055,
       "veth_shares_wei": "1089019751672101986"
     },
     {
       "address": "0xf195d8e553c5573c8ff2e03f10938fcc5cac8b2a",
-      "balance_wei": "1049732565702831227",
-      "balance_eth": 1.0497325657028311,
+      "balance_wei": "1050022139652262812",
+      "balance_eth": 1.0500221396522629,
       "veth_shares_wei": "1006274521879305198"
     },
     {
       "address": "0x826ac47e4234cd7e940aa7d46f1e59276a2748e6",
-      "balance_wei": "1043187065635294385",
-      "balance_eth": 1.0431870656352944,
+      "balance_wei": "1043474833975976190",
+      "balance_eth": 1.0434748339759763,
       "veth_shares_wei": "1000000000000000000"
     },
     {
       "address": "0xe93227c49941ae8dc7fcee157c45f925a33c9be8",
-      "balance_wei": "1041538247480468122",
-      "balance_eth": 1.0415382474804682,
+      "balance_wei": "1041825560986460991",
+      "balance_eth": 1.0418255609864608,
       "veth_shares_wei": "998419441527659142"
     },
     {
       "address": "0xfcfb5e3ad381437b192a2594e68c78cd0bb27e61",
-      "balance_wei": "1040459133918799701",
-      "balance_eth": 1.0404591339187998,
+      "balance_wei": "1040746149745949266",
+      "balance_eth": 1.0407461497459494,
       "veth_shares_wei": "997385002358293821"
     },
     {
       "address": "0x20796fdf285e98bdec744958e9b4728cafc59284",
-      "balance_wei": "1040169315469351988",
-      "balance_eth": 1.0401693154693519,
+      "balance_wei": "1040456251348640767",
+      "balance_eth": 1.0404562513486408,
       "veth_shares_wei": "997107182148482059"
     },
     {
       "address": "0x54bb51a767c2cd5d622566f988c8b2dbf2da806f",
-      "balance_wei": "1039911628094223992",
-      "balance_eth": 1.039911628094224,
+      "balance_wei": "1040198492889168651",
+      "balance_eth": 1.0401984928891685,
       "veth_shares_wei": "996860162813583514"
     },
     {
       "address": "0xeda4707280abf3abb881161ee3b4d910a99aeed9",
-      "balance_wei": "1039602438980092105",
-      "balance_eth": 1.0396024389800922,
+      "balance_wei": "1039889218483681779",
+      "balance_eth": 1.0398892184836819,
       "veth_shares_wei": "996563773868285776"
     },
     {
       "address": "0x867042b229203000b015fda9c4e172da6022f268",
-      "balance_wei": "1039117464834472032",
-      "balance_eth": 1.039117464834472,
+      "balance_wei": "1039404110555531462",
+      "balance_eth": 1.0394041105555316,
       "veth_shares_wei": "996098877243705095"
     },
     {
       "address": "0x67688ef08cb07dfac0914b4cfdfbdab476624b8c",
-      "balance_wei": "1037950605317039522",
-      "balance_eth": 1.0379506053170395,
+      "balance_wei": "1038236929154097317",
+      "balance_eth": 1.0382369291540974,
       "veth_shares_wei": "994980324727218611"
     },
     {
       "address": "0xcb6fbf9b4e822bed1a8365c0c32e66bd7a779bae",
-      "balance_wei": "1036974678404195378",
-      "balance_eth": 1.0369746784041953,
+      "balance_wei": "1037260733026960179",
+      "balance_eth": 1.03726073302696,
       "veth_shares_wei": "994044800366350687"
     },
     {
       "address": "0xa14a37fc27f513d402ead3ed4a2fbf0b6a622744",
-      "balance_wei": "1010242648811652464",
-      "balance_eth": 1.0102426488116525,
+      "balance_wei": "1010521329271093817",
+      "balance_eth": 1.0105213292710937,
       "veth_shares_wei": "968419454277283454"
     },
     {
       "address": "0x47ce996ba2aa7e0fe7bccf40903dbd2dea481e65",
-      "balance_wei": "935680034072643741",
-      "balance_eth": 0.9356800340726437,
+      "balance_wei": "935938146063948198",
+      "balance_eth": 0.9359381460639482,
       "veth_shares_wei": "896943668969688063"
     },
     {
       "address": "0xf7ddad0af912aec943f9a9e27241fb7af04cebb9",
-      "balance_wei": "935484725385036864",
-      "balance_eth": 0.9354847253850368,
+      "balance_wei": "935742783499468414",
+      "balance_eth": 0.9357427834994684,
       "veth_shares_wei": "896756445897201121"
     },
     {
       "address": "0x7565418203eb0fe12cc3e262c13edac4eaed3856",
-      "balance_wei": "841777833935239120",
-      "balance_eth": 0.8417778339352392,
+      "balance_wei": "842010042537582888",
+      "balance_eth": 0.8420100425375828,
       "veth_shares_wei": "806928940805647063"
     },
     {
       "address": "0x228bd981369e9eabb81ddb439a297fc165611053",
-      "balance_wei": "831791392741895924",
-      "balance_eth": 0.831791392741896,
+      "balance_wei": "832020846534765732",
+      "balance_eth": 0.8320208465347657,
       "veth_shares_wei": "797355929864161208"
     },
     {
       "address": "0xc6a5bd469f19f4b81a41b2374573df02c96624fe",
-      "balance_wei": "812282166541238399",
-      "balance_eth": 0.8122821665412384,
+      "balance_wei": "812506238617025345",
+      "balance_eth": 0.8125062386170254,
       "veth_shares_wei": "778654369191745730"
     },
     {
       "address": "0xcf780dd5ed152d7d924d60b64e8762ec74e374e7",
-      "balance_wei": "781188514792825091",
-      "balance_eth": 0.7811885147928251,
+      "balance_wei": "781404009530122962",
+      "balance_eth": 0.781404009530123,
       "veth_shares_wei": "748847968429407415"
     },
     {
       "address": "0xf4680600aa39f147e9a9de89d03d0d679f2220bc",
-      "balance_wei": "773159546028567769",
-      "balance_eth": 0.7731595460285678,
+      "balance_wei": "773372825934897362",
+      "balance_eth": 0.7733728259348974,
       "veth_shares_wei": "741151392207607991"
     },
     {
       "address": "0x72cfe1ab4d509a24aa56bca7a669d68d5140842e",
-      "balance_wei": "676472268191301043",
-      "balance_eth": 0.676472268191301,
+      "balance_wei": "676658876431133960",
+      "balance_eth": 0.676658876431134,
       "veth_shares_wei": "648466886214059481"
     },
     {
       "address": "0x8170eae62f5d2c22a1eb7b38cdeba83bd5794a1c",
-      "balance_wei": "670543573142159407",
-      "balance_eth": 0.6705435731421594,
+      "balance_wei": "670728545921974747",
+      "balance_eth": 0.6707285459219748,
       "veth_shares_wei": "642783634145044325"
     },
     {
       "address": "0x5dbe6d80699af4e5e3b5184aea997c4c469203b3",
-      "balance_wei": "646792196585819750",
-      "balance_eth": 0.6467921965858198,
+      "balance_wei": "646970617430276915",
+      "balance_eth": 0.6469706174302768,
       "veth_shares_wei": "620015544567672871"
     },
     {
       "address": "0xac06a4d2b15566c2e827fc827e214098a8bd7411",
-      "balance_wei": "624266130175419210",
-      "balance_eth": 0.6242661301754192,
+      "balance_wei": "624438337092416432",
+      "balance_eth": 0.6244383370924164,
       "veth_shares_wei": "598422038328518816"
     },
     {
       "address": "0x3e3eee1d5a95b81d1a344b8608c7c47c5ef01aa7",
-      "balance_wei": "613474725225510548",
-      "balance_eth": 0.6134747252255105,
+      "balance_wei": "613643955279777814",
+      "balance_eth": 0.6136439552797778,
       "veth_shares_wei": "588077388451809729"
     },
     {
       "address": "0x7f5de314f2ae73610490bc18a38e551fc40682b8",
-      "balance_wei": "556000890088955154",
-      "balance_eth": 0.5560008900889551,
+      "balance_wei": "556154265699935402",
+      "balance_eth": 0.5561542656999354,
       "veth_shares_wei": "532982921668372198"
     },
     {
       "address": "0x38e0fbd29d6e2a92fe692dfdd56b17ce123e12d3",
-      "balance_wei": "519822241151468744",
-      "balance_eth": 0.5198222411514687,
+      "balance_wei": "519965636702193443",
+      "balance_eth": 0.5199656367021934,
       "veth_shares_wei": "498302038316493368"
     },
     {
       "address": "0x52d907e5f52aa37183bba3f57b99fe89fd1c02ee",
-      "balance_wei": "519570581648567837",
-      "balance_eth": 0.5195705816485678,
+      "balance_wei": "519713907777766951",
+      "balance_eth": 0.5197139077777669,
       "veth_shares_wei": "498060797304990174"
     },
     {
       "address": "0xa4d31a4c0206053344d370c5d0228f6c7894e26c",
-      "balance_wei": "519526583921768615",
-      "balance_eth": 0.5195265839217686,
+      "balance_wei": "519669897913975954",
+      "balance_eth": 0.5196698979139759,
       "veth_shares_wei": "498018621047012485"
     },
     {
       "address": "0x9243f3cba20989ece48706d3f851b57bf2768a45",
-      "balance_wei": "498997713669250156",
-      "balance_eth": 0.49899771366925016,
+      "balance_wei": "499135364670491401",
+      "balance_eth": 0.4991353646704914,
       "veth_shares_wei": "478339628727436029"
     },
     {
       "address": "0x65191dde4e911a9bd3cdae8ed35a2707a1102057",
-      "balance_wei": "498512431276420260",
-      "balance_eth": 0.4985124312764203,
+      "balance_wei": "498649948410099735",
+      "balance_eth": 0.4986499484100997,
       "veth_shares_wei": "477874436616820315"
     },
     {
       "address": "0x7a0f3d8b7477630d5823cbdda6dedf3433784785",
-      "balance_wei": "416888716866976821",
-      "balance_eth": 0.4168887168669768,
+      "balance_wei": "417003717693054661",
+      "balance_eth": 0.41700371769305467,
       "veth_shares_wei": "399629875216190689"
     },
     {
       "address": "0x68a318d88100e849a2a03291c45a698c5c00683d",
-      "balance_wei": "381668997447745125",
-      "balance_eth": 0.38166899744774513,
+      "balance_wei": "381774282739044571",
+      "balance_eth": 0.38177428273904457,
       "veth_shares_wei": "365868222508406101"
     },
     {
       "address": "0xad7862d9b154074c37f440bf0f1e59f96d1f4e79",
-      "balance_wei": "353407710360540435",
-      "balance_eth": 0.3534077103605404,
+      "balance_wei": "353505199635230276",
+      "balance_eth": 0.35350519963523025,
       "veth_shares_wei": "338776928896561188"
     },
     {
       "address": "0x3c0086e2ad9c89cee17522fcf3f599faacb094c5",
-      "balance_wei": "339730598468775116",
-      "balance_eth": 0.3397305984687751,
+      "balance_wei": "339824314844122100",
+      "balance_eth": 0.3398243148441221,
       "veth_shares_wei": "325666037914188776"
     },
     {
       "address": "0xd7286a4767e7accafa4b288babf142f5dd636a63",
-      "balance_wei": "322276756083828552",
-      "balance_eth": 0.32227675608382855,
+      "balance_wei": "322365657729941351",
+      "balance_eth": 0.32236565772994136,
       "veth_shares_wei": "308934769899168590"
     },
     {
       "address": "0x4a81f86f09092dbaeb6ec486552d8da6be5920dd",
-      "balance_wei": "310018319782324230",
-      "balance_eth": 0.31001831978232425,
+      "balance_wei": "310103839877811984",
+      "balance_eth": 0.310103839877812,
       "veth_shares_wei": "297183822532850344"
     },
     {
       "address": "0x47f02c5876ccfa5f37de3409078240451fdb230e",
-      "balance_wei": "301416339145730526",
-      "balance_eth": 0.3014163391457305,
+      "balance_wei": "301499486342074959",
+      "balance_eth": 0.30149948634207496,
       "veth_shares_wei": "288937956647468462"
     },
     {
       "address": "0xb2da4ead9e7ee86b8ccf1474bbb226e2d2240696",
-      "balance_wei": "276318645878079406",
-      "balance_eth": 0.2763186458780794,
+      "balance_wei": "276394869750904510",
+      "balance_eth": 0.2763948697509045,
       "veth_shares_wei": "264879286736366006"
     },
     {
       "address": "0xf0abe183a7b9e8772529cece39f8d040ac9bb0c2",
-      "balance_wei": "263883489538120741",
-      "balance_eth": 0.26388348953812074,
+      "balance_wei": "263956283111219219",
+      "balance_eth": 0.2639562831112192,
       "veth_shares_wei": "252958935392299319"
     },
     {
       "address": "0xb8207927dacd9b45d65f719229034e7290abc62d",
-      "balance_wei": "259727949819459665",
-      "balance_eth": 0.2597279498194597,
+      "balance_wei": "259799597066257837",
+      "balance_eth": 0.2597995970662578,
       "veth_shares_wei": "248975431516960931"
     },
     {
       "address": "0x99bed578339569141f0a408d0dedfede6b35d485",
-      "balance_wei": "258271954556309504",
-      "balance_eth": 0.2582719545563095,
+      "balance_wei": "258343200159572476",
+      "balance_eth": 0.25834320015957246,
       "veth_shares_wei": "247579713231033499"
     },
     {
       "address": "0xd4ca6ff3dd02bab5036d217ff7f87e7dad6d9066",
-      "balance_wei": "250284920934694922",
-      "balance_eth": 0.2502849209346949,
+      "balance_wei": "250353963275007292",
+      "balance_eth": 0.2503539632750073,
       "veth_shares_wei": "239923336072301639"
     },
     {
       "address": "0xd27a66280be064724b80b678fb5697f35f4d22f3",
-      "balance_wei": "238236664332990653",
-      "balance_eth": 0.23823666433299065,
+      "balance_wei": "238302383101793563",
+      "balance_eth": 0.23830238310179358,
       "veth_shares_wei": "228373867143287496"
     },
     {
       "address": "0x8ca7578fa23c5b32937b75578164898c46b5623b",
-      "balance_wei": "234790386333679268",
-      "balance_eth": 0.23479038633367927,
+      "balance_wei": "234855154429554897",
+      "balance_eth": 0.2348551544295549,
       "veth_shares_wei": "225070262149668616"
     },
     {
       "address": "0x3ba599d75b60cfc19d0105690b0c0efc2454ef45",
-      "balance_wei": "209464579562541051",
-      "balance_eth": 0.20946457956254105,
+      "balance_wei": "209522361408652818",
+      "balance_eth": 0.20952236140865282,
       "veth_shares_wei": "200792922441938479"
     },
     {
       "address": "0x04bea0bc46ba40be2e19fae16b3bad67aa36079e",
-      "balance_wei": "208029759129933122",
-      "balance_eth": 0.20802975912993313,
+      "balance_wei": "208087145173692013",
+      "balance_eth": 0.208087145173692,
       "veth_shares_wei": "199417502366408562"
     },
     {
       "address": "0x8eabd37f16ffd68cf1c0b777e5266a355c108f91",
-      "balance_wei": "208000175776534952",
-      "balance_eth": 0.20800017577653496,
+      "balance_wei": "208057553659578666",
+      "balance_eth": 0.20805755365957865,
       "veth_shares_wei": "199389143738917189"
     },
     {
       "address": "0xb09791d5fe357e1af9367096f5b6651eedfeed8f",
-      "balance_wei": "207920487796018420",
-      "balance_eth": 0.20792048779601843,
+      "balance_wei": "207977843696736355",
+      "balance_eth": 0.20797784369673636,
       "veth_shares_wei": "199312754773657155"
     },
     {
       "address": "0xc6d43310f15d866b84b5413b389a89a30405c97a",
-      "balance_wei": "207873637269829760",
-      "balance_eth": 0.20787363726982977,
+      "balance_wei": "207930980246597020",
+      "balance_eth": 0.20793098024659704,
       "veth_shares_wei": "199267843819781276"
     },
     {
       "address": "0x97c37f3576d2ac387690d3361aacf44c862abd0c",
-      "balance_wei": "205190277215590614",
-      "balance_eth": 0.20519027721559063,
+      "balance_wei": "205246879974140358",
+      "balance_eth": 0.20524687997414034,
       "veth_shares_wei": "196695572611064749"
     },
     {
       "address": "0x5c3b89dba81d86cefc079cd74f86e27921f9e4c5",
-      "balance_wei": "182918814974748974",
-      "balance_eth": 0.18291881497474896,
+      "balance_wei": "182969274039665302",
+      "balance_eth": 0.18296927403966531,
       "veth_shares_wei": "175346130143353112"
     },
     {
       "address": "0xabd8a94ba0f9dfad17893d120b8d19fe4e878760",
-      "balance_wei": "182656134101193883",
-      "balance_eth": 0.18265613410119388,
+      "balance_wei": "182706520704284714",
+      "balance_eth": 0.1827065207042847,
       "veth_shares_wei": "175094324036655346"
     },
     {
       "address": "0x15b3fadff6f0178949a41be1fc278e63b6d287d1",
-      "balance_wei": "172605479206164177",
-      "balance_eth": 0.1726054792061642,
+      "balance_wei": "172653093286112050",
+      "balance_eth": 0.17265309328611206,
       "veth_shares_wei": "165459757786632949"
     },
     {
       "address": "0x8cca7a52117f848fb1ed872b6427bc8ee6027f6a",
-      "balance_wei": "164756481773929591",
-      "balance_eth": 0.1647564817739296,
+      "balance_wei": "164801930668896270",
+      "balance_eth": 0.16480193066889626,
       "veth_shares_wei": "157935702235335833"
     },
     {
       "address": "0x11b0f867516ece858f97aa0687d206e302602782",
-      "balance_wei": "131345598718125097",
-      "balance_eth": 0.1313455987181251,
+      "balance_wei": "131381831054821062",
+      "balance_eth": 0.13138183105482107,
       "veth_shares_wei": "125908001589471828"
     },
     {
       "address": "0xa7e94b8cfdee7080f76a73b15c6976ad7d404823",
-      "balance_wei": "127653994147523667",
-      "balance_eth": 0.12765399414752365,
+      "balance_wei": "127689208136737448",
+      "balance_eth": 0.12768920813673745,
       "veth_shares_wei": "122369226337927402"
     },
     {
       "address": "0x21107a1074be3d196f0973c9a0d80fc06d3047ae",
-      "balance_wei": "125292835476807738",
-      "balance_eth": 0.12529283547680775,
+      "balance_wei": "125327398128658220",
+      "balance_eth": 0.12532739812865823,
       "veth_shares_wei": "120105817646909940"
     },
     {
       "address": "0x3e92aead51277195357ca7cd570b7772f46a3f19",
-      "balance_wei": "120589169412021739",
-      "balance_eth": 0.12058916941202175,
+      "balance_wei": "120622434534193055",
+      "balance_eth": 0.12062243453419305,
       "veth_shares_wei": "115596879394381382"
     },
     {
       "address": "0x0f7d32e3883022e0974a46576f336e8c3414312b",
-      "balance_wei": "119774164009832955",
-      "balance_eth": 0.11977416400983296,
+      "balance_wei": "119807204308710386",
+      "balance_eth": 0.11980720430871038,
       "veth_shares_wei": "114815614529203581"
     },
     {
       "address": "0x4e5cade43c7ba1ea5a5979182636d2da803b94a0",
-      "balance_wei": "117465484361099166",
-      "balance_eth": 0.11746548436109917,
+      "balance_wei": "117497887799212533",
+      "balance_eth": 0.11749788779921252,
       "veth_shares_wei": "112602512272871618"
     },
     {
       "address": "0x67bd3fa309ef0915c288bcebc4c4fb03fea17e81",
-      "balance_wei": "117102322840307229",
-      "balance_eth": 0.11710232284030724,
+      "balance_wei": "117134626098508785",
+      "balance_eth": 0.11713462609850879,
       "veth_shares_wei": "112254385333077964"
     },
     {
       "address": "0xa61d91a00b09ffb957655eb69a1e463492a17085",
-      "balance_wei": "117102322840307229",
-      "balance_eth": 0.11710232284030724,
+      "balance_wei": "117134626098508785",
+      "balance_eth": 0.11713462609850879,
       "veth_shares_wei": "112254385333077964"
     },
     {
       "address": "0xb46046794ba74056059b178a83f9d899266a7bc2",
-      "balance_wei": "117102322840307229",
-      "balance_eth": 0.11710232284030724,
+      "balance_wei": "117134626098508785",
+      "balance_eth": 0.11713462609850879,
       "veth_shares_wei": "112254385333077964"
     },
     {
       "address": "0xf17b6bec7fcb48c5587d9ecdcf37abe7c823a052",
-      "balance_wei": "117102322840307229",
-      "balance_eth": 0.11710232284030724,
+      "balance_wei": "117134626098508785",
+      "balance_eth": 0.11713462609850879,
       "veth_shares_wei": "112254385333077964"
     },
     {
       "address": "0x7ac5147d51fe688a3912d467c5fe6622fb2d09a5",
-      "balance_wei": "116571157104819962",
-      "balance_eth": 0.11657115710481997,
+      "balance_wei": "116603313838311460",
+      "balance_eth": 0.11660331383831146,
       "veth_shares_wei": "111745209411534314"
     },
     {
       "address": "0xa14f723e2597888aecb87edaf3b5e959c3979786",
-      "balance_wei": "114655576430547522",
-      "balance_eth": 0.11465557643054752,
+      "balance_wei": "114687204741582265",
+      "balance_eth": 0.11468720474158227,
       "veth_shares_wei": "109908932163305720"
     },
     {
       "address": "0xfc048d97bb2d76f506f19a0d1913a909eaf1d512",
-      "balance_wei": "109275380869159263",
-      "balance_eth": 0.10927538086915926,
+      "balance_wei": "109305525026488265",
+      "balance_eth": 0.10930552502648827,
       "veth_shares_wei": "104751472165360142"
     },
     {
       "address": "0x00702230169e365dcf04e9fe8bb14ca468bbfa1f",
-      "balance_wei": "107335360344181121",
-      "balance_eth": 0.10733536034418112,
+      "balance_wei": "107364969337198992",
+      "balance_eth": 0.107364969337199,
       "veth_shares_wei": "102891766855654561"
     },
     {
       "address": "0x8e0de84eb840886f369b27d74a8bc41d8c13e287",
-      "balance_wei": "106426321229599250",
-      "balance_eth": 0.10642632122959925,
+      "balance_wei": "106455679459655965",
+      "balance_eth": 0.10645567945965596,
       "veth_shares_wei": "102020361194553623"
     },
     {
       "address": "0x1ef6c805644aa17d2b9a79280151c303051bbdaf",
-      "balance_wei": "104318706563529438",
-      "balance_eth": 0.10431870656352944,
+      "balance_wei": "104347483397597619",
+      "balance_eth": 0.10434748339759761,
       "veth_shares_wei": "100000000000000000"
     },
     {
       "address": "0x82f41d55a6ec460319f03ee31bd4a5650c766f84",
-      "balance_wei": "104153824748046812",
-      "balance_eth": 0.10415382474804681,
+      "balance_wei": "104182556098646098",
+      "balance_eth": 0.1041825560986461,
       "veth_shares_wei": "99841944152765914"
     },
     {
       "address": "0xec560f729787cd919a49c18cf7d0742c90eb707a",
-      "balance_wei": "104014879564966561",
-      "balance_eth": 0.10401487956496656,
+      "balance_wei": "104043572586846006",
+      "balance_eth": 0.104043572586846,
       "veth_shares_wei": "99708751183204281"
     },
     {
       "address": "0x48d1031e190eabe1a156ac562d87064dc513e70d",
-      "balance_wei": "104011483942107838",
-      "balance_eth": 0.10401148394210784,
+      "balance_wei": "104040176027287828",
+      "balance_eth": 0.10404017602728782,
       "veth_shares_wei": "99705496136271107"
     },
     {
       "address": "0x288825a2c5959014fec1a78e7e1deffbc69319fa",
-      "balance_wei": "104004635506307861",
-      "balance_eth": 0.10400463550630785,
+      "balance_wei": "104033325702312774",
+      "balance_eth": 0.10403332570231277,
       "veth_shares_wei": "99698931219943463"
     },
     {
       "address": "0x472486499491dbbca34887abe1da864d984ec4d0",
-      "balance_wei": "103960243898009209",
-      "balance_eth": 0.10396024389800922,
+      "balance_wei": "103988921848368177",
+      "balance_eth": 0.10398892184836818,
       "veth_shares_wei": "99656377386828577"
     },
     {
       "address": "0x7ee7f0ad3a744452efd3b236a23d3a4be1c78eb5",
-      "balance_wei": "103960243898009209",
-      "balance_eth": 0.10396024389800922,
+      "balance_wei": "103988921848368177",
+      "balance_eth": 0.10398892184836818,
       "veth_shares_wei": "99656377386828577"
     },
     {
       "address": "0x6c33c2b957ee484151791e0502641ee5cdd994bf",
-      "balance_wei": "103956535921293493",
-      "balance_eth": 0.10395653592129349,
+      "balance_wei": "103985212848788641",
+      "balance_eth": 0.10398521284878864,
       "veth_shares_wei": "99652822917224932"
     },
     {
       "address": "0x5d6f6e24cad35350687558b6463e4055a86b8070",
-      "balance_wei": "103942692016018797",
-      "balance_eth": 0.1039426920160188,
+      "balance_wei": "103971365124603817",
+      "balance_eth": 0.10397136512460382,
       "veth_shares_wei": "99639552137965159"
     },
     {
       "address": "0xd2874db8c33d99e967a695ee80e7888a429f464c",
-      "balance_wei": "103921717245599094",
-      "balance_eth": 0.1039217172455991,
+      "balance_wei": "103950384568189369",
+      "balance_eth": 0.10395038456818938,
       "veth_shares_wei": "99619445705369650"
     },
     {
       "address": "0xbeba9898d6e3a701094b91f6c4ab5b9b71fd82e5",
-      "balance_wei": "97563681328425674",
-      "balance_eth": 0.09756368132842567,
+      "balance_wei": "97590594755184461",
+      "balance_eth": 0.09759059475518446,
       "veth_shares_wei": "93524627118540819"
     },
     {
       "address": "0x34e20e9701d4ed4a2d9335f238ff6a54d7283a5a",
-      "balance_wei": "93612232793001415",
-      "balance_eth": 0.0936122327930014,
+      "balance_wei": "93638056193027905",
+      "balance_eth": 0.09363805619302791,
       "veth_shares_wei": "89736765223399460"
     },
     {
       "address": "0x0a861d2c7d51856658382d3084157c0fd70baae5",
-      "balance_wei": "91302109207007121",
-      "balance_eth": 0.09130210920700713,
+      "balance_wei": "91327295347952272",
+      "balance_eth": 0.09132729534795227,
       "veth_shares_wei": "87522278807593065"
     },
     {
       "address": "0x6ec854ea11b33c186794db26bcd63ca0752f663e",
-      "balance_wei": "88108824798399264",
-      "balance_eth": 0.08810882479839927,
+      "balance_wei": "88133130055957474",
+      "balance_eth": 0.08813313005595748,
       "veth_shares_wei": "84461193683168936"
     },
     {
       "address": "0xca167f29337425f321d9cee84ddea9c58d0888e0",
-      "balance_wei": "86889773162625272",
-      "balance_eth": 0.08688977316262528,
+      "balance_wei": "86913742138726408",
+      "balance_eth": 0.0869137421387264,
       "veth_shares_wei": "83292609758068602"
     },
     {
       "address": "0xb780a0633bb5d8de15cdd9c6726bbfe9fae8ca2d",
-      "balance_wei": "86447196951655461",
-      "balance_eth": 0.08644719695165545,
+      "balance_wei": "86471043840907506",
+      "balance_eth": 0.08647104384090751,
       "veth_shares_wei": "82868355829363797"
     },
     {
       "address": "0xd30a9c6d33b29f5d192889cc8e4f83559ce74941",
-      "balance_wei": "82875547831768952",
-      "balance_eth": 0.08287554783176895,
+      "balance_wei": "82898409463846531",
+      "balance_eth": 0.08289840946384652,
       "veth_shares_wei": "79444569973936806"
     },
     {
       "address": "0x2b81152922213bca141e9706b9964b989c9c8228",
-      "balance_wei": "80666411103666314",
-      "balance_eth": 0.08066641110366632,
+      "balance_wei": "80688663334389594",
+      "balance_eth": 0.0806886633343896,
       "veth_shares_wei": "77326889645186480"
     },
     {
       "address": "0xe6359515825058ef7f33c4d0fc1acb8e9b9e0a00",
-      "balance_wei": "78346641765398880",
-      "balance_eth": 0.07834664176539888,
+      "balance_wei": "78368254076212080",
+      "balance_eth": 0.07836825407621208,
       "veth_shares_wei": "75103156803124535"
     },
     {
       "address": "0x8bf0ff8bb32d72e9b6386c4f1d4e6b2c76a1aa24",
-      "balance_wei": "72763189768603226",
-      "balance_eth": 0.07276318976860323,
+      "balance_wei": "72783261856412017",
+      "balance_eth": 0.07278326185641201,
       "veth_shares_wei": "69750855014954485"
     },
     {
       "address": "0x8405b4412f82d4acbd730078754402d6dfc60ae6",
-      "balance_wei": "72719201728104320",
-      "balance_eth": 0.07271920172810432,
+      "balance_wei": "72739261681593351",
+      "balance_eth": 0.07273926168159335,
       "veth_shares_wei": "69708688042272440"
     },
     {
       "address": "0x764237e48d0662bcbb4b7261c4cc011518513789",
-      "balance_wei": "69516415588834023",
-      "balance_eth": 0.06951641558883402,
+      "balance_wei": "69535592037836449",
+      "balance_eth": 0.06953559203783645,
       "veth_shares_wei": "66638494550830116"
     },
     {
       "address": "0x1a7d35e8c79db4195f560ec875dc4d3c7e0c3e08",
-      "balance_wei": "67238809986054589",
-      "balance_eth": 0.0672388099860546,
+      "balance_wei": "67257358146223085",
+      "balance_eth": 0.06725735814622309,
       "veth_shares_wei": "64455179901129790"
     },
     {
       "address": "0x8b1e2ecfb6ce2e992cd009604df4091e2645815e",
-      "balance_wei": "67089597319403431",
-      "balance_eth": 0.06708959731940344,
+      "balance_wei": "67108104318515674",
+      "balance_eth": 0.06710810431851567,
       "veth_shares_wei": "64312144513166761"
     },
     {
       "address": "0x2e88435f98b73b02621d2411c81b5cdc1fb97364",
-      "balance_wei": "63747429012217936",
-      "balance_eth": 0.06374742901221793,
+      "balance_wei": "63765014057579293",
+      "balance_eth": 0.0637650140575793,
       "veth_shares_wei": "61108339158131866"
     },
     {
       "address": "0x2fefed3f9fd41179e1bbb432600d29bb7a6f1edd",
-      "balance_wei": "63528233309810222",
-      "balance_eth": 0.06352823330981022,
+      "balance_wei": "63545757888946829",
+      "balance_eth": 0.06354575788894683,
       "veth_shares_wei": "60898217973132102"
     },
     {
       "address": "0xa510f8464846805659327df9733f422bdf72ec44",
-      "balance_wei": "62436983965562178",
-      "balance_eth": 0.06243698396556217,
+      "balance_wei": "62454207518139494",
+      "balance_eth": 0.062454207518139494,
       "veth_shares_wei": "59852145432361593"
     },
     {
       "address": "0xe513a4b56f5be2568733fa2a2f5569e032d5a80f",
-      "balance_wei": "62356412713521526",
-      "balance_eth": 0.06235641271352153,
+      "balance_wei": "62373614040118221",
+      "balance_eth": 0.06237361404011822,
       "veth_shares_wei": "59774909762274384"
     },
     {
       "address": "0x989729426d918b4e310e5270c416826d28459890",
-      "balance_wei": "62257351579960403",
-      "balance_eth": 0.0622573515799604,
+      "balance_wei": "62274525580050692",
+      "balance_eth": 0.062274525580050685,
       "veth_shares_wei": "59679949676183980"
     },
     {
       "address": "0x458f6fbf4ebf5cc97d0ae6e2854f7ff750c85a51",
-      "balance_wei": "58641955509314852",
-      "balance_eth": 0.05864195550931485,
+      "balance_wei": "58658132184416718",
+      "balance_eth": 0.05865813218441672,
       "veth_shares_wei": "56214227956902695"
     },
     {
       "address": "0xb875974aaae3dcd3bd85dcd969524436b728e53e",
-      "balance_wei": "57518230706177058",
-      "balance_eth": 0.05751823070617706,
+      "balance_wei": "57534097396202772",
+      "balance_eth": 0.05753409739620277,
       "veth_shares_wei": "55137024413879994"
     },
     {
       "address": "0x3c4d838c0f994e02f9075b3344ac47fbde6e74a3",
-      "balance_wei": "56340883069935869",
-      "balance_eth": 0.05634088306993587,
+      "balance_wei": "56356424982760209",
+      "balance_eth": 0.05635642498276021,
       "veth_shares_wei": "54008417977867301"
     },
     {
       "address": "0xdf8e4b2a40301f3599f112f7630b2bc1321e955b",
-      "balance_wei": "55254916413901649",
-      "balance_eth": 0.05525491641390165,
+      "balance_wei": "55270158757422518",
+      "balance_eth": 0.05527015875742252,
       "veth_shares_wei": "52967409426469213"
     },
     {
       "address": "0x7cda6d373e25433912ec3bf4dcf3e80a9e437ea3",
-      "balance_wei": "54648741455003090",
-      "balance_eth": 0.05464874145500309,
+      "balance_wei": "54663816582146541",
+      "balance_eth": 0.05466381658214654,
       "veth_shares_wei": "52386329600168451"
     },
     {
       "address": "0xc0f089bf54a843922b76f289152a3593ab1cf363",
-      "balance_wei": "53983592604796654",
-      "balance_eth": 0.053983592604796654,
+      "balance_wei": "53998484247321444",
+      "balance_eth": 0.05399848424732144,
       "veth_shares_wei": "51748717351974629"
     },
     {
       "address": "0x930706675a72e198c2570d330e0f52097f3fc2f7",
-      "balance_wei": "52264761674994486",
-      "balance_eth": 0.05226476167499449,
+      "balance_wei": "52279179169458131",
+      "balance_eth": 0.05227917916945813,
       "veth_shares_wei": "50101044574556313"
     },
     {
       "address": "0x7cd6d8b9006d49739cb03710848be1ed850432c9",
-      "balance_wei": "52008465773467598",
-      "balance_eth": 0.0520084657734676,
+      "balance_wei": "52022812567432037",
+      "balance_eth": 0.05202281256743204,
       "veth_shares_wei": "49855359107424102"
     },
     {
       "address": "0xb56a950e70985647d3644f7845590b7cbe5394b6",
-      "balance_wei": "51971789583673724",
-      "balance_eth": 0.051971789583673725,
+      "balance_wei": "51986126260328787",
+      "balance_eth": 0.05198612626032879,
       "veth_shares_wei": "49820201280988113"
     },
     {
       "address": "0x4e04dcb185e9b5b0f6d9e5e43331cb6675354c62",
-      "balance_wei": "47925893574767351",
-      "balance_eth": 0.04792589357476735,
+      "balance_wei": "47939114170884793",
+      "balance_eth": 0.04793911417088479,
       "veth_shares_wei": "45941801958195084"
     },
     {
       "address": "0xc52ad04d85c034ae1fe293f9ad6e62cd7c554dad",
-      "balance_wei": "46751855989413152",
-      "balance_eth": 0.04675185598941315,
+      "balance_wei": "46764752721423221",
+      "balance_eth": 0.046764752721423226,
       "veth_shares_wei": "44816368539751368"
     },
     {
       "address": "0x63afb55e9590ff8756c52bdfded82ca0cfe73be9",
-      "balance_wei": "44513524962721807",
-      "balance_eth": 0.04451352496272181,
+      "balance_wei": "44525804239985103",
+      "balance_eth": 0.0445258042399851,
       "veth_shares_wei": "42670702531777797"
     },
     {
       "address": "0x53a117ce60c5265db816b9e44770922ef0783616",
-      "balance_wei": "43844905219650485",
-      "balance_eth": 0.04384490521965049,
+      "balance_wei": "43857000054832060",
+      "balance_eth": 0.04385700005483206,
       "veth_shares_wei": "42029763082759479"
     },
     {
       "address": "0xdead40123c47ba567b32632f478640ff7bd62925",
-      "balance_wei": "41533873965868799",
-      "balance_eth": 0.0415338739658688,
+      "balance_wei": "41545331291584361",
+      "balance_eth": 0.04154533129158436,
       "veth_shares_wei": "39814406575847382"
     },
     {
       "address": "0x5911410c62ea39e14429dc988b569d12da0c0125",
-      "balance_wei": "35441226483503251",
-      "balance_eth": 0.03544122648350325,
+      "balance_wei": "35451003122107062",
+      "balance_eth": 0.03545100312210706,
       "veth_shares_wei": "33973989566214346"
     },
     {
       "address": "0xbfface7a3f1535ccfe5370808580a2a38f94847c",
-      "balance_wei": "35039496103506703",
-      "balance_eth": 0.035039496103506707,
+      "balance_wei": "35049161922787056",
+      "balance_eth": 0.03504916192278706,
       "veth_shares_wei": "33588890485493002"
     },
     {
       "address": "0x09cc473b67696f31a8536d43c7cf4b32ade588c8",
-      "balance_wei": "34683744592869790",
-      "balance_eth": 0.03468374459286979,
+      "balance_wei": "34693312276326489",
+      "balance_eth": 0.034693312276326486,
       "veth_shares_wei": "33247866787676865"
     },
     {
       "address": "0xc5aa303ee7a62f07ad7102995926e4eb1c97b596",
-      "balance_wei": "34468623123083240",
-      "balance_eth": 0.03446862312308324,
+      "balance_wei": "34478131464212523",
+      "balance_eth": 0.034478131464212525,
       "veth_shares_wei": "33041651165500279"
     },
     {
       "address": "0x79aca1c005b23d53a8e09152063ea29b2d65f2af",
-      "balance_wei": "33417743290371370",
-      "balance_eth": 0.033417743290371366,
+      "balance_wei": "33426961741071911",
+      "balance_eth": 0.03342696174107191,
       "veth_shares_wei": "32034276872499540"
     },
     {
       "address": "0x33383961303b04ff1e85856a691218fd7ad6bb15",
-      "balance_wei": "31188073169402762",
-      "balance_eth": 0.03118807316940276,
+      "balance_wei": "31196676554510453",
+      "balance_eth": 0.03119667655451045,
       "veth_shares_wei": "29896913216048573"
     },
     {
       "address": "0xe1ce0a3d6f3e677e7096eb3d3d0096f6fafbda58",
-      "balance_wei": "31176562982670842",
-      "balance_eth": 0.03117656298267084,
+      "balance_wei": "31185163192636273",
+      "balance_eth": 0.031185163192636273,
       "veth_shares_wei": "29885879541350056"
     },
     {
       "address": "0xcf070ab1cc1db37dfe4f09167909df1b52acd0f4",
-      "balance_wei": "28711180169999731",
-      "balance_eth": 0.028711180169999732,
+      "balance_wei": "28719100291853912",
+      "balance_eth": 0.028719100291853913,
       "veth_shares_wei": "27522561500045826"
     },
     {
       "address": "0x785fe773b61ae39a9cadb66df21b6e3986773c24",
-      "balance_wei": "26505140876142107",
-      "balance_eth": 0.026505140876142107,
+      "balance_wei": "26512452451084632",
+      "balance_eth": 0.02651245245108463,
       "veth_shares_wei": "25407850374372350"
     },
     {
       "address": "0x484b61ddecba649dfda5b98882a5a9fe8ada044c",
-      "balance_wei": "25987543811258065",
-      "balance_eth": 0.025987543811258063,
+      "balance_wei": "25994712604475806",
+      "balance_eth": 0.02599471260447581,
       "veth_shares_wei": "24911681391900516"
     },
     {
       "address": "0x536a06814d3680176aa9a36411c24c217cc039d4",
-      "balance_wei": "25158379023318228",
-      "balance_eth": 0.025158379023318227,
+      "balance_wei": "25165319087305098",
+      "balance_eth": 0.025165319087305096,
       "veth_shares_wei": "24116843327612515"
     },
     {
       "address": "0xf6b18a499d2171a1fdb69aa8ab1333a5e7c9f3c9",
-      "balance_wei": "24489679083977941",
-      "balance_eth": 0.02448967908397794,
+      "balance_wei": "24496434683760550",
+      "balance_eth": 0.024496434683760553,
       "veth_shares_wei": "23475827002383202"
     },
     {
       "address": "0x239121b79edc1c900242df0ec6d0aadb04dc44f6",
-      "balance_wei": "24410928551156879",
-      "balance_eth": 0.02441092855115688,
+      "balance_wei": "24417662427213318",
+      "balance_eth": 0.02441766242721332,
       "veth_shares_wei": "23400336675273842"
     },
     {
       "address": "0xfd58728c80cf42e3613e0f70c3ec0d8ca2e2e3e0",
-      "balance_wei": "23340938974378495",
-      "balance_eth": 0.023340938974378497,
+      "balance_wei": "23347377688488243",
+      "balance_eth": 0.023347377688488245,
       "veth_shares_wei": "22374643765511040"
     },
     {
       "address": "0xd4579f3f055b2a60a146c30041785200785814b9",
-      "balance_wei": "20860086866880690",
-      "balance_eth": 0.02086008686688069,
+      "balance_wei": "20865841225597268",
+      "balance_eth": 0.02086584122559727,
       "veth_shares_wei": "19996496845153106"
     },
     {
       "address": "0xef9be1ace449eb63622b5c2bd4ee7af3b09dcc60",
-      "balance_wei": "20790593668746377",
-      "balance_eth": 0.020790593668746377,
+      "balance_wei": "20796328857418604",
+      "balance_eth": 0.020796328857418604,
       "veth_shares_wei": "19929880606873741"
     },
     {
       "address": "0x8e1f65356ec75fd5f09ef5fd13c2de5637d054dc",
-      "balance_wei": "20780870562894041",
-      "balance_eth": 0.02078087056289404,
+      "balance_wei": "20786603069399157",
+      "balance_eth": 0.020786603069399157,
       "veth_shares_wei": "19920560029412003"
     },
     {
       "address": "0xedc777b705ae7ba5b1b6a5464c10e068bf0d9f1c",
-      "balance_wei": "20043040057935101",
-      "balance_eth": 0.0200430400579351,
+      "balance_wei": "20048569030225587",
+      "balance_eth": 0.020048569030225588,
       "veth_shares_wei": "19213275085738353"
     },
     {
       "address": "0x6321a5ef9b5dfa19fb12d554ac5307a0b5eaa77b",
-      "balance_wei": "19084858303622482",
-      "balance_eth": 0.01908485830362248,
+      "balance_wei": "19090122956710216",
+      "balance_eth": 0.019090122956710216,
       "veth_shares_wei": "18294761248788992"
     },
     {
       "address": "0x46a6a27046f8a04b588d71989fc7a71e8f8ced4c",
-      "balance_wei": "18949217737881986",
-      "balance_eth": 0.018949217737881986,
+      "balance_wei": "18954444973845008",
+      "balance_eth": 0.01895444497384501,
       "veth_shares_wei": "18164736088193378"
     },
     {
       "address": "0xdf31466fd44fd1d725ecddbb94a357391067391a",
-      "balance_wei": "18014078164453302",
-      "balance_eth": 0.0180140781644533,
+      "balance_wei": "18019047437513777",
+      "balance_eth": 0.018019047437513775,
       "veth_shares_wei": "17268310505252327"
     },
     {
       "address": "0x0702e6b144e4fa736fcb4f2a94516217e30eb94d",
-      "balance_wei": "15575021506380311",
-      "balance_eth": 0.015575021506380312,
+      "balance_wei": "15579317953530224",
+      "balance_eth": 0.015579317953530224,
       "veth_shares_wei": "14930228737925562"
     },
     {
       "address": "0x87c56b962c400315a676b4f8518828dca58d2452",
-      "balance_wei": "13307832965866747",
-      "balance_eth": 0.013307832965866748,
+      "balance_wei": "13311503997781168",
+      "balance_eth": 0.013311503997781167,
       "veth_shares_wei": "12756899892889643"
     },
     {
       "address": "0x8af045a165ebf01c53d104643a4396ef063814f5",
-      "balance_wei": "12470949960569330",
-      "balance_eth": 0.01247094996056933,
+      "balance_wei": "12474390134144232",
+      "balance_eth": 0.012474390134144232,
       "veth_shares_wei": "11954663138940090"
     },
     {
       "address": "0x9beb9a8b40847fab6ffc1aeff5c1d7434fb173e4",
-      "balance_wei": "12467993189331223",
-      "balance_eth": 0.012467993189331224,
+      "balance_wei": "12471432547266073",
+      "balance_eth": 0.012471432547266072,
       "veth_shares_wei": "11951828775540170"
     },
     {
       "address": "0x19edc2ea800ceadf627c738b29a1fe3ec1f15f03",
-      "balance_wei": "12069053439610579",
-      "balance_eth": 0.01206905343961058,
+      "balance_wei": "12072382748031214",
+      "balance_eth": 0.012072382748031215,
       "veth_shares_wei": "11569404795352406"
     },
     {
       "address": "0xa2a08008db248b5a564794d4833faf43f8dfddbb",
-      "balance_wei": "11779793422024426",
-      "balance_eth": 0.011779793422024426,
+      "balance_wei": "11783042936630482",
+      "balance_eth": 0.011783042936630482,
       "veth_shares_wei": "11292119898793613"
     },
     {
       "address": "0x041a7223547f07c1e9784e53d43a3dec479f358d",
-      "balance_wei": "11543505910539694",
-      "balance_eth": 0.011543505910539695,
+      "balance_wei": "11546690244060455",
+      "balance_eth": 0.011546690244060456,
       "veth_shares_wei": "11065614491212822"
     },
     {
       "address": "0xe453b17dbaaabbe152062f5c931dab59b650b7a1",
-      "balance_wei": "11081288778318946",
-      "balance_eth": 0.011081288778318946,
+      "balance_wei": "11084345606944799",
+      "balance_eth": 0.0110843456069448,
       "veth_shares_wei": "10622532758849451"
     },
     {
       "address": "0xf484b6b2c20f88dbed83cd352fe6efc8f15f8c8d",
-      "balance_wei": "10564767472225227",
-      "balance_eth": 0.010564767472225229,
+      "balance_wei": "10567681815879708",
+      "balance_eth": 0.010567681815879708,
       "veth_shares_wei": "10127394999660344"
     },
     {
       "address": "0xf027433bc8d0ec87f1d970b2b6fd5f8a9d237464",
-      "balance_wei": "10396024389800920",
-      "balance_eth": 0.01039602438980092,
+      "balance_wei": "10398892184836817",
+      "balance_eth": 0.010398892184836816,
       "veth_shares_wei": "9965637738682857"
     },
     {
       "address": "0x9d71e1cbb2f6125f768cfeb7fb0e5489d6e28de1",
-      "balance_wei": "10394570332866964",
-      "balance_eth": 0.010394570332866964,
+      "balance_wei": "10397437726794023",
+      "balance_eth": 0.010397437726794023,
       "veth_shares_wei": "9964243878480928"
     },
     {
       "address": "0x44ab739ec53574f9c36d6f1b9880e43ba3043b9c",
-      "balance_wei": "10392732804886096",
-      "balance_eth": 0.010392732804886095,
+      "balance_wei": "10395599691921922",
+      "balance_eth": 0.010395599691921923,
       "veth_shares_wei": "9962482422610356"
     },
     {
       "address": "0xf485ec2a15d763a916a25320a9335244e228d2eb",
-      "balance_wei": "10390507814526817",
-      "balance_eth": 0.010390507814526816,
+      "balance_wei": "10393374087787986",
+      "balance_eth": 0.010393374087787986,
       "veth_shares_wei": "9960349544977404"
     },
     {
       "address": "0x31f22fb2c1d01a807a48b941da429f8459b9e167",
-      "balance_wei": "10368812708848274",
-      "balance_eth": 0.010368812708848273,
+      "balance_wei": "10371672997406634",
+      "balance_eth": 0.010371672997406633,
       "veth_shares_wei": "9939552598395890"
     },
     {
       "address": "0x0daea0fa2134c9bf9237c4aec63b9acf62b66363",
-      "balance_wei": "10366903934074013",
-      "balance_eth": 0.010366903934074013,
+      "balance_wei": "10369763696087358",
+      "balance_eth": 0.010369763696087358,
       "veth_shares_wei": "9937722845289147"
     },
     {
       "address": "0x9505d130796f587a25bab9cfcedf91b2641e172c",
-      "balance_wei": "10357927214166439",
-      "balance_eth": 0.01035792721416644,
+      "balance_wei": "10360784499906948",
+      "balance_eth": 0.010360784499906949,
       "veth_shares_wei": "9929117754022886"
     },
     {
+      "address": "0xbef1854299b3d370794d953cbce2e34db14a6fde",
+      "balance_wei": "10058406596389546",
+      "balance_eth": 0.010058406596389546,
+      "veth_shares_wei": "9639337978151105"
+    },
+    {
       "address": "0xdf419f2b53b165c60d3249fb85db7abe059cc5e3",
-      "balance_wei": "8908337910778527",
-      "balance_eth": 0.008908337910778528,
+      "balance_wei": "8910795320099698",
+      "balance_eth": 0.008910795320099698,
       "veth_shares_wei": "8539540226520548"
     },
     {
       "address": "0xd47e2465eaa10ec27ec3c8fbf46c81672a90bf3a",
-      "balance_wei": "8604162256096321",
-      "balance_eth": 0.008604162256096322,
+      "balance_wei": "8606535757050233",
+      "balance_eth": 0.008606535757050233,
       "veth_shares_wei": "8247957187675099"
     },
     {
       "address": "0x94e9f401bbe036268137aa7269276127c8d4874e",
-      "balance_wei": "8317493815260040",
-      "balance_eth": 0.00831749381526004,
+      "balance_wei": "8319788237298709",
+      "balance_eth": 0.008319788237298708,
       "veth_shares_wei": "7973156578772129"
     },
     {
       "address": "0x449e56bd89bd12fae88515501a6e0cd50d8a0cbf",
-      "balance_wei": "8280073938820750",
-      "balance_eth": 0.00828007393882075,
+      "balance_wei": "8282358038400384",
+      "balance_eth": 0.008282358038400384,
       "veth_shares_wei": "7937285853691291"
     },
     {
       "address": "0xdcc2361445a157fdb26ecef8adaf63b0847fdb7f",
-      "balance_wei": "7815402862581539",
-      "balance_eth": 0.007815402862581538,
+      "balance_wei": "7817558780333602",
+      "balance_eth": 0.007817558780333602,
       "veth_shares_wei": "7491851768524381"
     },
     {
       "address": "0x2df6deff41e24f6f292e90247b3cd029baad985b",
-      "balance_wei": "7286366754508004",
-      "balance_eth": 0.007286366754508004,
+      "balance_wei": "7288376735018323",
+      "balance_eth": 0.007288376735018323,
       "veth_shares_wei": "6984717309613739"
     },
     {
       "address": "0xe6885003a78afba70e6da485d8f7762471ff8b94",
-      "balance_wei": "6772578983005925",
-      "balance_eth": 0.006772578983005925,
+      "balance_wei": "6774447232603987",
+      "balance_eth": 0.006774447232603987,
       "veth_shares_wei": "6492199918987174"
     },
     {
       "address": "0xd419d53817e1daa7b2f72e51707774f3ff0a54a3",
-      "balance_wei": "6449184710761119",
-      "balance_eth": 0.006449184710761119,
+      "balance_wei": "6450963750440676",
+      "balance_eth": 0.006450963750440676,
       "veth_shares_wei": "6182193897154588"
     },
     {
       "address": "0xee33c2557980aff1560eaad40564d95d7fe153ea",
-      "balance_wei": "5203081997130180",
-      "balance_eth": 0.00520308199713018,
+      "balance_wei": "5204517293178290",
+      "balance_eth": 0.00520451729317829,
       "veth_shares_wei": "4987678786030132"
     },
     {
       "address": "0x1dc9ee19bc6ece2df030eb1f4f5d775e817d798d",
-      "balance_wei": "5197157553221445",
-      "balance_eth": 0.005197157553221445,
+      "balance_wei": "5198591214982235",
+      "balance_eth": 0.005198591214982235,
       "veth_shares_wei": "4981999609107892"
     },
     {
       "address": "0x6cf9aa65ebad7028536e353393630e2340ca6049",
-      "balance_wei": "4813983683613038",
-      "balance_eth": 0.004813983683613038,
+      "balance_wei": "4815311644956058",
+      "balance_eth": 0.004815311644956058,
       "veth_shares_wei": "4614688814878425"
     },
     {
       "address": "0x68c7dfd627f01d1fef512c3f1b1cef46ed78b377",
-      "balance_wei": "4270129835094850",
-      "balance_eth": 0.00427012983509485,
+      "balance_wei": "4271307771648725",
+      "balance_eth": 0.004271307771648725,
       "veth_shares_wei": "4093350057493637"
     },
     {
       "address": "0x666994dc53b7b287250482edbfcb444ce29e4e48",
-      "balance_wei": "4164543340094755",
-      "balance_eth": 0.004164543340094755,
+      "balance_wei": "4165692150088816",
+      "balance_eth": 0.004165692150088816,
       "veth_shares_wei": "3992134754430237"
     },
     {
       "address": "0xd2f64813db4db53f8c05e8aad3eac401fc069bb7",
-      "balance_wei": "4023255039942410",
-      "balance_eth": 0.00402325503994241,
+      "balance_wei": "4024364874856131",
+      "balance_eth": 0.004024364874856131,
       "veth_shares_wei": "3856695670869226"
     },
     {
       "address": "0xe942077897ae16a0af2c8e03b791d087a3886b1b",
-      "balance_wei": "3989649340141023",
-      "balance_eth": 0.003989649340141023,
+      "balance_wei": "3990749904755305",
+      "balance_eth": 0.003990749904755305,
       "veth_shares_wei": "3824481218726914"
     },
     {
       "address": "0xcaa3c21be87013f122aea557d3d5f71d38c3860c",
-      "balance_wei": "3961585155568680",
-      "balance_eth": 0.00396158515556868,
+      "balance_wei": "3962677978538061",
+      "balance_eth": 0.003962677978538061,
       "veth_shares_wei": "3797578867751873"
     },
     {
       "address": "0xe802c2ee3184a65af2cfcc6434a5698d9cfe64cc",
-      "balance_wei": "3937811968399059",
-      "balance_eth": 0.003937811968399059,
+      "balance_wei": "3938898233416516",
+      "balance_eth": 0.003938898233416516,
       "veth_shares_wei": "3774789870502235"
     },
     {
       "address": "0xebaec01b7c58bb10b4b903ee073a4fcb9ba354f3",
-      "balance_wei": "3588473497051641",
-      "balance_eth": 0.003588473497051641,
+      "balance_wei": "3589463395314230",
+      "balance_eth": 0.00358946339531423,
       "veth_shares_wei": "3439913717551975"
     },
     {
       "address": "0x4e6f69d18cf03d51468550ad7355c9b172307db4",
-      "balance_wei": "3120507946408055",
-      "balance_eth": 0.003120507946408055,
+      "balance_wei": "3121368754045922",
+      "balance_eth": 0.003121368754045922,
       "veth_shares_wei": "2991321546445446"
     },
     {
       "address": "0x146b9b481c2f75930f32c1672c0e383886dcd9ef",
-      "balance_wei": "2580838680307490",
-      "balance_eth": 0.00258083868030749,
+      "balance_wei": "2581550617494084",
+      "balance_eth": 0.002581550617494084,
       "veth_shares_wei": "2473994133291689"
     },
     {
       "address": "0x7adacb3615864ec6c7b2748e42ed66f9b73366bc",
-      "balance_wei": "2576039387952995",
-      "balance_eth": 0.002576039387952995,
+      "balance_wei": "2576750001230922",
+      "balance_eth": 0.002576750001230922,
       "veth_shares_wei": "2469393527597281"
     },
     {
       "address": "0x990cc19a2c0434dc122fa253c6aace06f06781d5",
-      "balance_wei": "2445540956133153",
-      "balance_eth": 0.002445540956133153,
+      "balance_wei": "2446215570769587",
+      "balance_eth": 0.002446215570769587,
       "veth_shares_wei": "2344297620910239"
     },
     {
       "address": "0x8a79395be6b98bb08acd1a2a92cf541c0cf2649d",
-      "balance_wei": "2076564004776963",
-      "balance_eth": 0.002076564004776963,
+      "balance_wei": "2077136835286139",
+      "balance_eth": 0.002077136835286139,
       "veth_shares_wei": "1990596004478208"
     },
     {
       "address": "0xc3b34e09e0fef4e9afe752679c43f74e45496512",
-      "balance_wei": "2073276769796050",
-      "balance_eth": 0.00207327676979605,
+      "balance_wei": "2073848693505106",
+      "balance_eth": 0.002073848693505106,
       "veth_shares_wei": "1987444858256019"
     },
     {
       "address": "0x3be394bf4a6320a049354ad55b889d815bc3e156",
-      "balance_wei": "1772943533335921",
-      "balance_eth": 0.001772943533335921,
+      "balance_wei": "1773432608627896",
+      "balance_eth": 0.001773432608627896,
       "veth_shares_wei": "1699545164755479"
     },
     {
       "address": "0x7f7514c1aae77a7617094c47f83d5c3b1c2ccaba",
-      "balance_wei": "1705748511500149",
-      "balance_eth": 0.001705748511500149,
+      "balance_wei": "1706219050711135",
+      "balance_eth": 0.001706219050711135,
       "veth_shares_wei": "1635131960212102"
     },
     {
       "address": "0x03ae239531ac741da9f49313ffd881883674330a",
-      "balance_wei": "1205656514081265",
-      "balance_eth": 0.001205656514081265,
+      "balance_wei": "1205989100427395",
+      "balance_eth": 0.001205989100427395,
       "veth_shares_wei": "1155743350160336"
     },
     {
       "address": "0xcc72737c6119caea3e9956624cd16ed55281711d",
-      "balance_wei": "1093417382143999",
-      "balance_eth": 0.001093417382143999,
+      "balance_wei": "1093719006767326",
+      "balance_eth": 0.001093719006767326,
       "veth_shares_wei": "1048150823724137"
     },
     {
       "address": "0xa9702237c06498a538aa60b1892f3e8500f97451",
-      "balance_wei": "1042603210452446",
-      "balance_eth": 0.001042603210452446,
+      "balance_wei": "1042890817733772",
+      "balance_eth": 0.001042890817733772,
       "veth_shares_wei": "999440315929826"
     },
     {
       "address": "0x1a5a61a3f5b458e58b30fd6f0441ff71b3b66fc3",
-      "balance_wei": "1041538247480467",
-      "balance_eth": 0.001041538247480467,
+      "balance_wei": "1041825560986460",
+      "balance_eth": 0.00104182556098646,
       "veth_shares_wei": "998419441527659"
     },
     {
       "address": "0x366e58737164430af4aed2856840be9bb148bdc7",
-      "balance_wei": "1040459133918798",
-      "balance_eth": 0.001040459133918798,
+      "balance_wei": "1040746149745948",
+      "balance_eth": 0.001040746149745948,
       "veth_shares_wei": "997385002358293"
     },
     {
       "address": "0xa00e8e2c5c791b8182ef7c562c3a839f16994c78",
-      "balance_wei": "1040201183127631",
-      "balance_eth": 0.001040201183127631,
+      "balance_wei": "1040488127797772",
+      "balance_eth": 0.001040488127797772,
       "veth_shares_wei": "997137730512557"
     },
     {
       "address": "0xcc0fac1f6299886e9406b1532bc82e63c555bf30",
-      "balance_wei": "1040201183127631",
-      "balance_eth": 0.001040201183127631,
+      "balance_wei": "1040488127797772",
+      "balance_eth": 0.001040488127797772,
       "veth_shares_wei": "997137730512557"
     },
     {
       "address": "0xdf5c8f9459ef9965fa55dc2cb2c2c136b01b3986",
-      "balance_wei": "951066726920852",
-      "balance_eth": 0.000951066726920852,
+      "balance_wei": "951329083407909",
+      "balance_eth": 0.000951329083407909,
       "veth_shares_wei": "911693365697224"
     },
     {
       "address": "0x8080f749091365c41cc869ae707b2f37daecd308",
-      "balance_wei": "520100591563815",
-      "balance_eth": 0.000520100591563815,
+      "balance_wei": "520244063898885",
+      "balance_eth": 0.000520244063898885,
       "veth_shares_wei": "498568865256278"
     },
     {
       "address": "0x9beda2d5861beed8deeaa41883f95f88569f46c9",
-      "balance_wei": "155169134567044",
-      "balance_eth": 0.000155169134567044,
+      "balance_wei": "155211938744598",
+      "balance_eth": 0.000155211938744598,
       "veth_shares_wei": "148745263125504"
     },
     {
       "address": "0xcf90d846f8d40a57406358b5093709961c091093",
-      "balance_wei": "141327633634988",
-      "balance_eth": 0.000141327633634988,
+      "balance_wei": "141366619565665",
+      "balance_eth": 0.000141366619565665,
       "veth_shares_wei": "135476788670612"
     },
     {
       "address": "0x84f918ba377cbd0385b4ef28f6b2b6d7e9b54a4b",
-      "balance_wei": "107403178845660",
-      "balance_eth": 0.00010740317884566,
+      "balance_wei": "107432806546749",
+      "balance_eth": 0.000107432806546749,
       "veth_shares_wei": "102956777728310"
     },
     {
       "address": "0x16562e41112bf3f574a82cf17ad04ef3afdcd1de",
-      "balance_wei": "104061639942602",
-      "balance_eth": 0.000104061639942602,
+      "balance_wei": "104090345863565",
+      "balance_eth": 0.000104090345863565,
       "veth_shares_wei": "99753575720602"
     },
     {
       "address": "0x03d291aac50ba79940e5672344a25665bcbba6d5",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x0d0212bdcf8b00714cf80e4b44404c65a8d2bfd2",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x1703326f748c107e2272a816cb322199d94d6ce1",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x25a68e5322a7591a8ecec6e46173e5c885f9664d",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x2647e6497d8ef373ff5af886ce7d1befe48ab217",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x2b216a740b36c2c35a2e6dbcb030058fad6f28b1",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x2ca922dcfeaceb7848b32291a7dc8ba47fec0669",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x334170a095712a01485dc7952d728b57085c0811",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x3cb13b70b82bea68ae746e1e1fd7ba0221f76954",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x4deb650c6d44587499d1cf34110506d0a6e713ba",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x55bd420bd0f284faad52c8f4ca12ccff67d2a1b9",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x5dcdfb7639e4b10b459c61937f2042d69e738d5e",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x68528968cf1b5ccaf945be5999511aa6bfd319b4",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x6a31eb2569e9dc72f172aef7f57216b24231ba88",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x6f409c390b009887341a637984ec460df8667a93",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x8b10451fce966bcfeaddc0c7fb0700dacc24542e",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x8ea6f18613be530bd99584e10717a1fdded44975",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xa00f86ee70d316fc22adfa534b889903b2fca4ad",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xa0486a95496d075a39f44d9e5b1465797c9a7c70",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xaa7d15600dea70dd6ce14676948fe7d2c03f3188",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xaaaa7b52705e7cb27349d01f9f019c4e504c437c",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xaeed445b70cc0f87750af6d1a8d9c54b61dbdb49",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xb4858e05da3584410ab485b9b36d35ffa7ad3499",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xb8e2df4d00b7f5333d596b8a62e6a8f782a3c6fd",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xb9a5263374282d12efb887e3ac1cbb9bd8bef00d",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xc2b84621a8a014429c2275ccd7a41b19dbdf654f",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xc8b868727340c70c69352580b97e8ee9e95c9296",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xcaecad0b3d1bb14c1ab4ffdda75d7b8c12dac098",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xcced5fad452103f9cf13f710954be6286712dc34",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xcecc8751884e8c500873cc9ffa5e3e50fba24116",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xd2b367b1c42c5ddcfa9d6d0a526174dccf758f8f",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xe0e047ea58baa38977ac4a2233823231981377db",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xe969f55e30ed133988aeb76b621bae126fa887e6",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xf8031d02536ec12a1f5cc554caf9edfcf210a1ca",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0xf8323f3493693a1a091ffb06bc3578da626404ab",
-      "balance_wei": "104020118312762",
-      "balance_eth": 0.000104020118312762,
+      "balance_wei": "104048812779776",
+      "balance_eth": 0.000104048812779776,
       "veth_shares_wei": "99713773051255"
     },
     {
       "address": "0x7f324340fa0af5b11f6fa494555cfe20d629a523",
-      "balance_wei": "104016931546934",
-      "balance_eth": 0.000104016931546934,
+      "balance_wei": "104045625134863",
+      "balance_eth": 0.000104045625134863,
       "veth_shares_wei": "99710718214848"
     },
     {
       "address": "0xddbbf84382db98573bcc656fa7c6ac8b52466c8b",
-      "balance_wei": "104011483942107",
-      "balance_eth": 0.000104011483942107,
+      "balance_wei": "104040176027287",
+      "balance_eth": 0.000104040176027287,
       "veth_shares_wei": "99705496136271"
     },
     {
       "address": "0xb722ca0b4dafa8bf236a0058f48dd9ae2c5fd5ce",
-      "balance_wei": "103960243898008",
-      "balance_eth": 0.000103960243898008,
+      "balance_wei": "103988921848367",
+      "balance_eth": 0.000103988921848367,
       "veth_shares_wei": "99656377386828"
     },
     {
       "address": "0x57edc5e093f18ac8bd3ee7acacf6ee34b52229ac",
-      "balance_wei": "103804835666763",
-      "balance_eth": 0.000103804835666763,
+      "balance_wei": "103833470746988",
+      "balance_eth": 0.000103833470746988,
       "veth_shares_wei": "99507402925425"
     }
   ]

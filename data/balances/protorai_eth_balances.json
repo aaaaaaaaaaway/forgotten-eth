@@ -2,35 +2,16 @@
   "contract": "0x4d37ef04724fec8b80aab3f6b7e7f4ef4181d9a9",
   "balance_source": "token",
   "contract_eth_balance": 28.67513902,
-  "total_eth_in_balances": 28.675139,
+  "total_eth_in_balances": 28.67513902,
   "addresses_with_balance": 73,
   "coverage_pct": 100.0,
-  "scan_date": "2026-12-17 01:29:06 UTC",
+  "scan_date": "2026-12-19 12:10:30 UTC",
   "distribution": {
-    ">=100 ETH": {
-      "count": 0,
-      "total_eth": 0.0
-    },
-    "10-100 ETH": {
-      "count": 1,
-      "total_eth": 10.0
-    },
-    "1-10 ETH": {
-      "count": 5,
-      "total_eth": 15.002026
-    },
-    "0.1-1 ETH": {
-      "count": 13,
-      "total_eth": 3.115263
-    },
-    "0.01-0.1 ETH": {
-      "count": 13,
-      "total_eth": 0.481549
-    },
-    "<0.01 ETH": {
-      "count": 41,
-      "total_eth": 0.076293
-    }
+    ">=10 ETH": 1,
+    "1-10 ETH": 5,
+    "0.1-1 ETH": 13,
+    "0.01-0.1 ETH": 13,
+    "<0.01 ETH": 41
   },
   "meta": {
     "prai": "0x715c3830fb0c4bab9a8e31c922626e1757716f3a",
@@ -48,12 +29,12 @@
     "final_coin_per_collateral_price": "1408803003974588705515881",
     "accumulated_rate": "1003780882956070313962213806",
     "collateral_shortfall": "0",
-    "weth_in_collateral_join": 42.838124746635636,
+    "weth_in_collateral_join": 42.82262754327918,
     "contract_held": [
       {
         "address": "0xebde9f61e34b7ac5aae5a4170e964ea85988008c",
-        "prai_wei": "2787787623700441618029",
-        "eth_equivalent": 3.9562716772840747,
+        "prai_wei": "2776867407073106424072",
+        "eth_equivalent": 3.940774318954036,
         "note": "contract-held PRAI; no depositor can sign a claim"
       },
       {
@@ -1438,6 +1419,5 @@
       "proxy": null,
       "rank": 73
     }
-  ],
-  "last_event_refresh": "2026-12-17 02:23:09 UTC"
+  ]
 }

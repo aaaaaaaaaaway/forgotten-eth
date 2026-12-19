@@ -2,10 +2,10 @@
   "contract": "0x717170b66654292dfbd89c39f5ae6753d2ac1381",
   "balance_source": "weth",
   "contract_eth_balance": 0.46020769,
-  "total_eth_in_balances": 0.43568913,
-  "addresses_with_balance": 52,
-  "coverage_pct": 94.67,
-  "scan_date": "2026-12-08 05:38:46 UTC",
+  "total_eth_in_balances": 0.43690869,
+  "addresses_with_balance": 56,
+  "coverage_pct": 94.94,
+  "scan_date": "2026-12-19 11:56:13 UTC",
   "description": "Cryptex TCAP ETH vault handler: ETH collateral locked in per-user vaults to mint TCAP. Listed per vault owner is the collateral removeCollateralETH(amount) pays out in native ETH without burning TCAP: all of it for a vault with no debt, and for a vault with debt the part above the minimum collateral ratio, less a price buffer. Collateral that needs TCAP burned first is counted in meta only.",
   "distribution": {
     ">0.01 ETH": 6,
@@ -14,7 +14,7 @@
     ">10 ETH": 0
   },
   "meta": {
-    "snapshot_block": 26583459,
+    "snapshot_block": 26664248,
     "claim_call": "removeCollateralETH(uint256)",
     "vault_counter": 625,
     "vaults_total": 624,
@@ -27,8 +27,8 @@
     "min_ratio_pct": 150,
     "safety_buffer_bps": 500,
     "min_list_wei": "100000000000000",
-    "tcap_price_wei": "173475157472912700000",
-    "collateral_price_wei": "1449050000000000000000",
+    "tcap_price_wei": "177918871605640260000",
+    "collateral_price_wei": "1564761134590000000000",
     "zero_debt_vaults": {
       "addresses": 41,
       "collateral_wei": "412052027804360167"
@@ -37,26 +37,26 @@
       "addresses": 72,
       "collateral_wei": "48155666032327270",
       "debt_tcap_wei": "125160841511809470",
-      "removable_wei": "25815521640373642",
-      "listed_wei": "23746659780914566"
+      "removable_wei": "26914118889083525",
+      "listed_wei": "24966222645921910"
     },
     "token_gated": {
       "addresses": 72,
-      "weth_wei": "22340144391953628",
+      "weth_wei": "21241547143243745",
       "tcap_debt_wei": "125160841511809470"
     },
-    "safety_buffer_held_back_wei": "1089054276394063",
+    "safety_buffer_held_back_wei": "1038964336034729",
     "below_min_ratio": {
-      "addresses": 7,
-      "collateral_wei": "559058864072430",
-      "debt_tcap_wei": "3868231303901402"
+      "addresses": 3,
+      "collateral_wei": "319805470237649",
+      "debt_tcap_wei": "2492466716751001"
     },
     "dust_unlisted": {
-      "addresses": 54,
-      "wei": "1089364319657477"
+      "addresses": 50,
+      "wei": "1018488643719350"
     },
     "listed_owner_kinds": {
-      "eoa": 47,
+      "eoa": 51,
       "eip7702": 5,
       "contract": 0
     }
@@ -163,13 +163,13 @@
     },
     {
       "address": "0x42703d57290c883d30ccfba2fd95cfdd6ad43389",
-      "balance_wei": "3707094241552892",
-      "balance_eth": 0.003707094241552892,
+      "balance_wei": "3708616522977666",
+      "balance_eth": 0.003708616522977666,
       "vault_id": 83,
       "collateral_wei": "3737402570345373",
       "debt_wei": "160741313421802",
-      "removable_wei": "3708537495304915",
-      "vault_ratio_pct": 19421
+      "removable_wei": "3709987287138033",
+      "vault_ratio_pct": 20448
     },
     {
       "address": "0x0fdc77a3432fcdd187b19a820aafd5225915edca",
@@ -191,63 +191,63 @@
     },
     {
       "address": "0x429fc000c964502ee09322f5a5cb250b9d494501",
-      "balance_wei": "2162996179444991",
-      "balance_eth": 0.002162996179444991,
+      "balance_wei": "2164796170240252",
+      "balance_eth": 0.002164796170240252,
       "vault_id": 151,
       "collateral_wei": "2198833648101170",
       "debt_wei": "190065305842134",
-      "removable_wei": "2164702725571476",
-      "vault_ratio_pct": 9663
+      "removable_wei": "2166417002519343",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xac7c15ba75ea3ae015e9034f5f2d1ecfc5faf307",
-      "balance_wei": "2049623716237376",
-      "balance_eth": 0.002049623716237376,
+      "balance_wei": "2051329361331915",
+      "balance_eth": 0.002051329361331915,
       "vault_id": 26,
       "collateral_wei": "2083582780236493",
       "debt_wei": "180103119085447",
-      "removable_wei": "2051240814523049",
-      "vault_ratio_pct": 9663
+      "removable_wei": "2052865238422609",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x9ba7ec4c0d21974c6d5582d3b58a81b9102f2bcc",
-      "balance_wei": "1761928939956455",
-      "balance_eth": 0.001761928939956455,
+      "balance_wei": "1763395172723745",
+      "balance_eth": 0.001763395172723745,
       "vault_id": 441,
       "collateral_wei": "1791121350816980",
       "debt_wei": "154823002475602",
-      "removable_wei": "1763319054759337",
-      "vault_ratio_pct": 9663
+      "removable_wei": "1764715466918661",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x28f00731408efd5851adbe89748c047fb94abd35",
-      "balance_wei": "1642894155119980",
-      "balance_eth": 0.00164289415511998,
+      "balance_wei": "1644261330145487",
+      "balance_eth": 0.001644261330145487,
       "vault_id": 494,
       "collateral_wei": "1670114345497126",
       "debt_wei": "144363260104905",
-      "removable_wei": "1644190354661749",
-      "vault_ratio_pct": 9663
+      "removable_wei": "1645492426114613",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x3954a503bf87f49443af1e37a23393b77ffaf1cd",
-      "balance_wei": "1623238499998313",
-      "balance_eth": 0.001623238499998313,
+      "balance_wei": "1624589318084021",
+      "balance_eth": 0.001624589318084021,
       "vault_id": 417,
       "collateral_wei": "1650133026867112",
       "debt_wei": "142636091958364",
-      "removable_wei": "1624519191753970",
-      "vault_ratio_pct": 9663
+      "removable_wei": "1625805685168930",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xe31ce47f1a20388a47e75f064a58864cd2fb8e9b",
-      "balance_wei": "1365096205091014",
-      "balance_eth": 0.001365096205091014,
+      "balance_wei": "1366232203678140",
+      "balance_eth": 0.00136623220367814,
       "vault_id": 575,
       "collateral_wei": "1387713717284295",
       "debt_wei": "119952790573645",
-      "removable_wei": "1366173229481170",
-      "vault_ratio_pct": 9663
+      "removable_wei": "1367255132897481",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x4a7982854f0deff87334e7e519edb3478624680f",
@@ -260,13 +260,13 @@
     },
     {
       "address": "0x40d5bdc556148def83e819aee4104819da7dcdc5",
-      "balance_wei": "1314856185475859",
-      "balance_eth": 0.001314856185475859,
+      "balance_wei": "1315396118106911",
+      "balance_eth": 0.001315396118106911,
       "vault_id": 436,
       "collateral_wei": "1325606139749354",
       "debt_wei": "57012769690375",
-      "removable_wei": "1315368088060311",
-      "vault_ratio_pct": 19421
+      "removable_wei": "1315882309613694",
+      "vault_ratio_pct": 20448
     },
     {
       "address": "0xb44373deb287e83ba5fd8909f4076c9b9ccf0ec4",
@@ -279,13 +279,13 @@
     },
     {
       "address": "0x320408feb1e086b1fbd27c598a735699ea10bd9a",
-      "balance_wei": "1075286299791536",
-      "balance_eth": 0.001075286299791536,
+      "balance_wei": "1076181125894461",
+      "balance_eth": 0.001076181125894461,
       "vault_id": 25,
       "collateral_wei": "1093102114461669",
       "debt_wei": "94486814808048",
-      "removable_wei": "1076134671918685",
-      "vault_ratio_pct": 9663
+      "removable_wei": "1076986887254804",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x71f2a07aff9ccff1a3d4752511d5b63436db21ce",
@@ -307,13 +307,23 @@
     },
     {
       "address": "0x06355362cd8ab65f6349535d0aac83dd911c3d54",
-      "balance_wei": "738840544360319",
-      "balance_eth": 0.000738840544360319,
+      "balance_wei": "739455388802326",
+      "balance_eth": 0.000739455388802326,
       "vault_id": 508,
       "collateral_wei": "751081978303684",
       "debt_wei": "64922885840901",
-      "removable_wei": "739423469786193",
-      "vault_ratio_pct": 9663
+      "removable_wei": "740009035921438",
+      "vault_ratio_pct": 10174
+    },
+    {
+      "address": "0x3213977900a71e183818472e795c76af8cbc3a3e",
+      "balance_wei": "542567372706179",
+      "balance_eth": 0.000542567372706179,
+      "vault_id": 64,
+      "collateral_wei": "2257788854964600",
+      "debt_wei": "9577798241824800",
+      "removable_wei": "624244586147057",
+      "vault_ratio_pct": 207
     },
     {
       "address": "0xf0177f327dca75588b96c96b4418064894ee234f",
@@ -325,244 +335,274 @@
       "removable_wei": "540900653886000"
     },
     {
-      "address": "0x275ce75e597a67d13f0ddb772e734a679a922cec",
-      "balance_wei": "509693809040683",
-      "balance_eth": 0.000509693809040683,
-      "vault_id": 606,
-      "collateral_wei": "518138639447379",
-      "debt_wei": "44787462234916",
-      "removable_wei": "510095943821954",
-      "vault_ratio_pct": 9663
-    },
-    {
       "address": "0x0dc6794f2ec9dc2e9b23ab2b1aed26d48beb78b9",
-      "balance_wei": "493993569395923",
-      "balance_eth": 0.000493993569395923,
+      "balance_wei": "519408503864881",
+      "balance_eth": 0.000519408503864881,
       "vault_id": 275,
       "collateral_wei": "1000000000000000",
       "debt_wei": "2683623330474000",
-      "removable_wei": "518089113710403",
-      "vault_ratio_pct": 311
+      "removable_wei": "542293813204648",
+      "vault_ratio_pct": 327
     },
     {
-      "address": "0x6ce19d042ffb0390078525a6aabddeff4e9d54db",
-      "balance_wei": "459126747297899",
-      "balance_eth": 0.000459126747297899,
-      "vault_id": 461,
-      "collateral_wei": "466733760464110",
-      "debt_wei": "40344068322798",
-      "removable_wei": "459488986020099",
-      "vault_ratio_pct": 9663
-    },
-    {
-      "address": "0x3213977900a71e183818472e795c76af8cbc3a3e",
-      "balance_wei": "451861977538119",
-      "balance_eth": 0.000451861977538119,
-      "vault_id": 64,
-      "collateral_wei": "2257788854964600",
-      "debt_wei": "9577798241824800",
-      "removable_wei": "537858495510809",
-      "vault_ratio_pct": 196
-    },
-    {
-      "address": "0x5ea81d079e26f14731e0e430d6a4fa959b48ece2",
-      "balance_wei": "427040675242092",
-      "balance_eth": 0.000427040675242092,
-      "vault_id": 536,
-      "collateral_wei": "434116072304434",
-      "debt_wei": "37524623167733",
-      "removable_wei": "427377598911727",
-      "vault_ratio_pct": 9663
-    },
-    {
-      "address": "0x5eb2b16e1de28e6a8f8291ccbf9b9ae1b1384654",
-      "balance_wei": "388213379620176",
-      "balance_eth": 0.000388213379620176,
-      "vault_id": 525,
-      "collateral_wei": "390108504554193",
-      "debt_wei": "10050863347761",
-      "removable_wei": "388303623664653",
-      "vault_ratio_pct": 32421
+      "address": "0x275ce75e597a67d13f0ddb772e734a679a922cec",
+      "balance_wei": "510117963356531",
+      "balance_eth": 0.000510117963356531,
+      "vault_id": 606,
+      "collateral_wei": "518138639447379",
+      "debt_wei": "44787462234916",
+      "removable_wei": "510499900313238",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xa28fc9673715cb19ad0b2cc5559a91b5fd14efb4",
-      "balance_wei": "379689212104990",
-      "balance_eth": 0.00037968921210499,
+      "balance_wei": "461718049958585",
+      "balance_eth": 0.000461718049958585,
       "vault_id": 35,
       "collateral_wei": "2012867511250200",
       "debt_wei": "8661619934706470",
-      "removable_wei": "457459607302381",
-      "vault_ratio_pct": 194
+      "removable_wei": "535582310020090",
+      "vault_ratio_pct": 204
     },
     {
-      "address": "0x4dce05a53e15edb22729f585f2a8f0ea199408b9",
-      "balance_wei": "355803369483413",
-      "balance_eth": 0.000355803369483413,
-      "vault_id": 427,
-      "collateral_wei": "361698475643470",
-      "debt_wei": "31264907854752",
-      "removable_wei": "356084088824368",
-      "vault_ratio_pct": 9663
+      "address": "0x6ce19d042ffb0390078525a6aabddeff4e9d54db",
+      "balance_wei": "459508820982008",
+      "balance_eth": 0.000459508820982008,
+      "vault_id": 461,
+      "collateral_wei": "466733760464110",
+      "debt_wei": "40344068322798",
+      "removable_wei": "459852865719251",
+      "vault_ratio_pct": 10174
+    },
+    {
+      "address": "0x5ea81d079e26f14731e0e430d6a4fa959b48ece2",
+      "balance_wei": "427396047707352",
+      "balance_eth": 0.000427396047707352,
+      "vault_id": 536,
+      "collateral_wei": "434116072304434",
+      "debt_wei": "37524623167733",
+      "removable_wei": "427716048878641",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xd4d3eab4c0f333512491b78dc0907debf7609ca9",
-      "balance_wei": "342227589619096",
-      "balance_eth": 0.000342227589619096,
+      "balance_wei": "407542404940190",
+      "balance_eth": 0.00040754240494019,
       "vault_id": 50,
       "collateral_wei": "1642632932255700",
       "debt_wei": "6896746573766790",
-      "removable_wei": "404151653554173",
-      "vault_ratio_pct": 198
+      "removable_wei": "466356239574262",
+      "vault_ratio_pct": 209
+    },
+    {
+      "address": "0x5eb2b16e1de28e6a8f8291ccbf9b9ae1b1384654",
+      "balance_wei": "388308565121971",
+      "balance_eth": 0.000388308565121971,
+      "vault_id": 525,
+      "collateral_wei": "390108504554193",
+      "debt_wei": "10050863347761",
+      "removable_wei": "388394276523505",
+      "vault_ratio_pct": 34135
+    },
+    {
+      "address": "0x4dce05a53e15edb22729f585f2a8f0ea199408b9",
+      "balance_wei": "356099460061880",
+      "balance_eth": 0.00035609946006188,
+      "vault_id": 427,
+      "collateral_wei": "361698475643470",
+      "debt_wei": "31264907854752",
+      "removable_wei": "356366079851479",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x2da80ff7e1008a386dd3a77846500089a05add0c",
-      "balance_wei": "312000110704203",
-      "balance_eth": 0.000312000110704203,
+      "balance_wei": "346524965319188",
+      "balance_eth": 0.000346524965319188,
       "vault_id": 500,
       "collateral_wei": "999383289763422",
       "debt_wei": "3645561448886153",
-      "removable_wei": "344732643040356",
-      "vault_ratio_pct": 228
+      "removable_wei": "377613456959390",
+      "vault_ratio_pct": 241
     },
     {
       "address": "0x3b66c992860abd1ec94b917e222dca78ad55032f",
-      "balance_wei": "284169835279992",
-      "balance_eth": 0.000284169835279992,
+      "balance_wei": "338690886714992",
+      "balance_eth": 0.000338690886714992,
       "vault_id": 59,
       "collateral_wei": "1369673426214000",
       "debt_wei": "5757007393100000",
-      "removable_wei": "335860482467326",
-      "vault_ratio_pct": 198
-    },
-    {
-      "address": "0x6239b06fe8aa9694ac99fc621fc787a1b60e436a",
-      "balance_wei": "257277859177421",
-      "balance_eth": 0.000257277859177421,
-      "vault_id": 465,
-      "collateral_wei": "261540551502919",
-      "debt_wei": "22607342285512",
-      "removable_wei": "257480844526255",
-      "vault_ratio_pct": 9663
+      "removable_wei": "387785293357802",
+      "vault_ratio_pct": 209
     },
     {
       "address": "0x922bf6407b136be55e827f7aea11f5f47a90c88d",
-      "balance_wei": "242989606280713",
-      "balance_eth": 0.000242989606280713,
+      "balance_wei": "287074008263733",
+      "balance_eth": 0.000287074008263733,
       "vault_id": 28,
       "collateral_wei": "1120701524837500",
       "debt_wei": "4654976774232153",
-      "removable_wei": "284785411926274",
-      "vault_ratio_pct": 201
+      "removable_wei": "326770556672008",
+      "vault_ratio_pct": 211
     },
     {
-      "address": "0x10271d0d0e9b1f3b79ad0dfd1612190fba1a1c38",
-      "balance_wei": "217473993758687",
-      "balance_eth": 0.000217473993758687,
-      "vault_id": 295,
-      "collateral_wei": "221077198197477",
-      "debt_wei": "19109724524369",
-      "removable_wei": "217645574922439",
-      "vault_ratio_pct": 9663
+      "address": "0x6239b06fe8aa9694ac99fc621fc787a1b60e436a",
+      "balance_wei": "257491959314419",
+      "balance_eth": 0.000257491959314419,
+      "vault_id": 465,
+      "collateral_wei": "261540551502919",
+      "debt_wei": "22607342285512",
+      "removable_wei": "257684749418633",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xb75e6a898f4d7dd32efea8d27094432b0f90618d",
-      "balance_wei": "163218572427520",
-      "balance_eth": 0.00016321857242752,
+      "balance_wei": "219921138009878",
+      "balance_eth": 0.000219921138009878,
       "vault_id": 156,
       "collateral_wei": "1292155688180000",
       "debt_wei": "5987358656400000",
-      "removable_wei": "216977482701448",
-      "vault_ratio_pct": 180
+      "removable_wei": "270979926113218",
+      "vault_ratio_pct": 189
     },
     {
-      "address": "0xc1165124be8dc53a3826a1aa1b6643e9138d167c",
-      "balance_wei": "140800237942943",
-      "balance_eth": 0.000140800237942943,
-      "vault_id": 37,
-      "collateral_wei": "673953937443000",
-      "debt_wei": "2827599848877000",
-      "removable_wei": "166188509347708",
-      "vault_ratio_pct": 199
-    },
-    {
-      "address": "0xe41a1881858348b0709d73c2cfcf96f2facf5aaf",
-      "balance_wei": "121781074578643",
-      "balance_eth": 0.000121781074578643,
-      "vault_id": 540,
-      "collateral_wei": "123798796794060",
-      "debt_wei": "10701062445479",
-      "removable_wei": "121877156588901",
-      "vault_ratio_pct": 9663
+      "address": "0x10271d0d0e9b1f3b79ad0dfd1612190fba1a1c38",
+      "balance_wei": "217654970124107",
+      "balance_eth": 0.000217654970124107,
+      "vault_id": 295,
+      "collateral_wei": "221077198197477",
+      "debt_wei": "19109724524369",
+      "removable_wei": "217817933365696",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0x53819902e74a6a484097851735b412a3ebf467f7",
-      "balance_wei": "120187255701051",
-      "balance_eth": 0.000120187255701051,
+      "balance_wei": "210686797300655",
+      "balance_eth": 0.000210686797300655,
       "vault_id": 237,
       "collateral_wei": "1922015628387000",
       "debt_wei": "9556061674310000",
-      "removable_wei": "205988606781334",
-      "vault_ratio_pct": 168
+      "removable_wei": "292178646400005",
+      "vault_ratio_pct": 176
     },
     {
-      "address": "0x8540f80fab2afcae8d8fd6b1557b1cf943a0999b",
-      "balance_wei": "110562434054686",
-      "balance_eth": 0.000110562434054686,
-      "vault_id": 173,
-      "collateral_wei": "584475664700000",
-      "debt_wei": "2513415888532827",
-      "removable_wei": "133129730752082",
-      "vault_ratio_pct": 194
+      "address": "0x9d576ac210f3d07a3302d1eaf171663ad8fc8ee2",
+      "balance_wei": "172149463831958",
+      "balance_eth": 0.000172149463831958,
+      "vault_id": 77,
+      "collateral_wei": "1641829177026000",
+      "debt_wei": "8206692790800000",
+      "removable_wei": "242134212079293",
+      "vault_ratio_pct": 175
+    },
+    {
+      "address": "0xc1165124be8dc53a3826a1aa1b6643e9138d167c",
+      "balance_wei": "167578684846275",
+      "balance_eth": 0.000167578684846275,
+      "vault_id": 37,
+      "collateral_wei": "673953937443000",
+      "debt_wei": "2827599848877000",
+      "removable_wei": "191691792112786",
+      "vault_ratio_pct": 209
     },
     {
       "address": "0x127bbc2904dbb53cf601782fc12fa4fd633394e4",
-      "balance_wei": "108586028509921",
-      "balance_eth": 0.000108586028509921,
+      "balance_wei": "164627494450871",
+      "balance_eth": 0.000164627494450871,
       "vault_id": 221,
       "collateral_wei": "1224360778243670",
       "debt_wei": "5917551574126489",
-      "removable_wei": "161718159449623",
-      "vault_ratio_pct": 172
+      "removable_wei": "215090984155290",
+      "vault_ratio_pct": 181
+    },
+    {
+      "address": "0xdd23abb2227b4a3add86051810e03791f41c34e4",
+      "balance_wei": "161432958544406",
+      "balance_eth": 0.000161432958544406,
+      "vault_id": 196,
+      "collateral_wei": "1485901821653000",
+      "debt_wei": "7395835278211577",
+      "removable_wei": "224502904406720",
+      "vault_ratio_pct": 176
+    },
+    {
+      "address": "0x8540f80fab2afcae8d8fd6b1557b1cf943a0999b",
+      "balance_wei": "134365439258481",
+      "balance_eth": 0.000134365439258481,
+      "vault_id": 173,
+      "collateral_wei": "584475664700000",
+      "debt_wei": "2513415888532827",
+      "removable_wei": "155799259517601",
+      "vault_ratio_pct": 204
+    },
+    {
+      "address": "0xe41a1881858348b0709d73c2cfcf96f2facf5aaf",
+      "balance_wei": "121882417713393",
+      "balance_eth": 0.000121882417713393,
+      "vault_id": 540,
+      "collateral_wei": "123798796794060",
+      "debt_wei": "10701062445479",
+      "removable_wei": "121973673860092",
+      "vault_ratio_pct": 10174
+    },
+    {
+      "address": "0x121b7935d05638b7e61dccb597778c4398c77c52",
+      "balance_wei": "111351998706808",
+      "balance_eth": 0.000111351998706808,
+      "vault_id": 593,
+      "collateral_wei": "1106129624095955",
+      "debt_wei": "5554839121367378",
+      "removable_wei": "158722361820577",
+      "vault_ratio_pct": 175
+    },
+    {
+      "address": "0x7b4860e56231abbaca6e2f7a2a86b476b610ff39",
+      "balance_wei": "109458679761399",
+      "balance_eth": 0.000109458679761399,
+      "vault_id": 434,
+      "collateral_wei": "1087322093043971",
+      "debt_wei": "5460390146321367",
+      "removable_wei": "156023604203427",
+      "vault_ratio_pct": 175
     },
     {
       "address": "0x72866e0fb4a66bc5e15e15e763b447b77ac30d59",
-      "balance_wei": "108567456249889",
-      "balance_eth": 0.000108567456249889,
+      "balance_wei": "108657803345169",
+      "balance_eth": 0.000108657803345169,
       "vault_id": 456,
       "collateral_wei": "110366249445833",
       "debt_wei": "9539964505131",
-      "removable_wei": "108653113068744",
-      "vault_ratio_pct": 9663
+      "removable_wei": "108739157921391",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xd27e8256196d6f794c4329644c225b7b81a260f7",
-      "balance_wei": "105641446732177",
-      "balance_eth": 0.000105641446732177,
+      "balance_wei": "105684827342857",
+      "balance_eth": 0.000105684827342857,
       "vault_id": 498,
       "collateral_wei": "106505146301987",
       "debt_wei": "4580661777942",
-      "removable_wei": "105682575283120",
-      "vault_ratio_pct": 19421
+      "removable_wei": "105723890150435",
+      "vault_ratio_pct": 20448
     },
     {
       "address": "0x1a415341ea3ba72ef77f7851cdc6242d660c796b",
-      "balance_wei": "101949286572797",
-      "balance_eth": 0.000101949286572797,
+      "balance_wei": "102034126194410",
+      "balance_eth": 0.00010203412619441,
       "vault_id": 509,
       "collateral_wei": "103638427033050",
       "debt_wei": "8958417271832",
-      "removable_wei": "102029721832809",
-      "vault_ratio_pct": 9663
+      "removable_wei": "102110521472440",
+      "vault_ratio_pct": 10174
     },
     {
       "address": "0xe53eca73fc23b395d4a6a5c652202923a7d0b240",
-      "balance_wei": "101949286572797",
-      "balance_eth": 0.000101949286572797,
+      "balance_wei": "102034126194410",
+      "balance_eth": 0.00010203412619441,
       "vault_id": 529,
       "collateral_wei": "103638427033050",
       "debt_wei": "8958417271832",
-      "removable_wei": "102029721832809",
-      "vault_ratio_pct": 9663
+      "removable_wei": "102110521472440",
+      "vault_ratio_pct": 10174
     }
   ]
 }

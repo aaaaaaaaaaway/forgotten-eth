@@ -1,14 +1,14 @@
 {
   "contract": "0x02c133b9fbffb8d2e8cb7b7a94c7c880b331c720",
   "balance_source": "token",
-  "scan_date": "2026-12-08 05:37:53 UTC",
+  "scan_date": "2026-12-19 11:50:40 UTC",
   "contract_eth_balance": 0,
   "total_eth_in_balances": 0,
   "contract_token_balances": {
-    "USDC": "942430141311"
+    "USDC": "937129143907"
   },
-  "addresses_with_balance": 0,
-  "coverage_pct": 100,
+  "addresses_with_balance": 119,
+  "coverage_pct": 100.0,
   "balances": [
     {
       "address": "0x8d6845e3778a9a888b7e1ce1fc368101073290af",
@@ -468,28 +468,6 @@
       "token_balances": {
         "USDC": "5708104361"
       }
-    },
-    {
-      "address": "0xc5df68c871d5968c433aa3b6036be88f6812e2ad",
-      "balance_eth": 0,
-      "balance_wei": "0",
-      "merkle_proof": [
-        "0xb67adc3b6cc4ed7d981ab26bebea2a2a83aa6fb9463083e643c0e97cab1b4fb5",
-        "0xdaf4608372874a835b131a613eea74ada63ee450e75dd41d27dd5fd4eaebeb25",
-        "0x33224663b90a03ad86aba869106a8456ea2eb5138894ae5aa50999d511614e3e",
-        "0x0d46ce5cbf43b1aad5a9e5bd2a77aeda5db24241dec4a8fc0379c280a31f9ffe",
-        "0x4aac610c6d00491cec07f0a50401b472fed3259a92e231554a128e234712224c",
-        "0xa8fb594974046df001e3a4624660026638cd2e131c6a7dfe64b08cee59c2b087",
-        "0x2315e2f7abed19d0f2d25096e582a5f6959006bb2d1a7a9c946ec3af9868ca95",
-        "0x5609193fafc26771205ea7bd92ee6d5f402258c69373bb13cad69a2b2846734b"
-      ],
-      "alloc_amount": "5300997404000000000000",
-      "needs_initial": true,
-      "unclaimed_pwrd_raw": "5300997404000000000000",
-      "token_balances": {
-        "USDC": "5300997404"
-      },
-      "claimed": true
     },
     {
       "address": "0xa019a71f73922f5170031f99efc37f31d3020f0b",
@@ -2508,7 +2486,7 @@
     }
   ],
   "token_totals": {
-    "USDC": "942430141311"
+    "USDC": "937129143907"
   },
   "meta": {
     "vested_token": "0xf0a93d4994b3d98fb5e3a2f90dbc2d69073cb86b",
@@ -2517,11 +2495,10 @@
     "vesting_start": "2022-07-01",
     "vesting_end": "2024-05-31",
     "vesting_complete": true,
-    "contract_pwrd_balance_raw": "986979800966166970695866",
+    "contract_pwrd_balance_raw": "981678803562166970695866",
     "redeem_handler": "0xd4139e090e43ff77172d9dd8ba449d2a9683790d",
     "denomination": "USDC at 1:1 (PWRD is a USD stablecoin redeemable ~1.0 USDC via Gro's withdraw handler). USDC_raw = unclaimed_PWRD_raw / 1e12.",
-    "note": "2-step recovery: (1) claim PWRD from the vestor — initialClaim(proof, amount) for never-claimed, claim() for partial; vesting ended 2024-05-31 so the full remaining allocation pays out in one tx. (2) optionally redeem PWRD → USDC via the Gro withdraw handler (still live)."
+    "note": "2-step recovery: (1) claim PWRD from the vestor \u2014 initialClaim(proof, amount) for never-claimed, claim() for partial; vesting ended 2024-05-31 so the full remaining allocation pays out in one tx. (2) optionally redeem PWRD \u2192 USDC via the Gro withdraw handler (still live)."
   },
-  "description": "Gro Protocol UST-compensation vesting. Addresses affected by the May-2022 UST/Terra depeg were compensated in PWRD (Gro's USD stablecoin) on a 2-year merkle vesting schedule that ended 2024-05-31. Everyone can now claim their full remaining allocation. PWRD is redeemable ~1:1 to USDC, which is what the v2 hero counter tracks here.",
-  "last_event_refresh": "2026-12-14 03:23:06 UTC"
+  "description": "Gro Protocol UST-compensation vesting. Addresses affected by the May-2022 UST/Terra depeg were compensated in PWRD (Gro's USD stablecoin) on a 2-year merkle vesting schedule that ended 2024-05-31. Everyone can now claim their full remaining allocation. PWRD is redeemable ~1:1 to USDC, which is what the v2 hero counter tracks here."
 }

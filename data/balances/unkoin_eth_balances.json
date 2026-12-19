@@ -2,8 +2,8 @@
   "contract": "0x5bedf488d29407bc08e77cd9ee292c2041a61c8c",
   "balance_source": "eth",
   "contract_eth_balance": 1.923095,
-  "total_eth_in_balances": 0.261124,
-  "addresses_with_balance": 122,
+  "total_eth_in_balances": 0.26113395,
+  "addresses_with_balance": 121,
   "coverage_pct": 13.58,
   "scan_date": "2026-03-19 09:29:54 UTC",
   "description": "ETH balances in defunct UnKoin contract",
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 139,
-  "last_event_refresh": "2026-11-23 12:09:43 UTC",
+  "last_event_refresh": "2026-12-19T11:17:05Z",
   "balances": [
     {
       "rank": 1,
@@ -620,7 +620,8 @@
       "rank": 97,
       "address": "0x4a59fdaaf85e7859a1e0e2f54b18a69544f46d83",
       "balance_wei": "820382661187",
-      "balance_eth": 8.20382661187e-7
+      "balance_eth": 8.20382661187e-7,
+      "claimed": true
     },
     {
       "rank": 98,

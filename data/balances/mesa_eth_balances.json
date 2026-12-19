@@ -1,37 +1,17 @@
 {
   "contract": "0x6f400810b62df8e13fded51be75ff5393eaa841f",
   "balance_source": "token",
-  "contract_eth_balance": 113.165323,
-  "total_eth_in_balances": 113.165323,
+  "contract_eth_balance": 113.174336,
+  "total_eth_in_balances": 113.174336,
   "addresses_with_balance": 107,
   "coverage_pct": 100.0,
-  "scan_date": "2026-12-08 05:38:25 UTC",
+  "scan_date": "2026-12-19 11:52:26 UTC",
   "description": "Mesa was the precursor to CowSwap (Gnosis Protocol v1), a batch-auction DEX deployed in 2020. Users deposited tokens to trade; the contract has been dormant since early 2022 but the 2-step withdraw path (requestWithdraw \u2192 wait one batch \u2192 withdraw) is still permissionless.",
   "distribution": {
-    ">=100 ETH": {
-      "count": 0,
-      "total_eth": 0.0
-    },
-    "10-100 ETH": {
-      "count": 3,
-      "total_eth": 56.183486
-    },
-    "1-10 ETH": {
-      "count": 14,
-      "total_eth": 44.481582
-    },
-    "0.1-1 ETH": {
-      "count": 36,
-      "total_eth": 11.227956
-    },
-    "0.01-0.1 ETH": {
-      "count": 38,
-      "total_eth": 1.233421
-    },
-    "<0.01 ETH": {
-      "count": 16,
-      "total_eth": 0.038878
-    }
+    "1_plus": 17,
+    "0.1_to_1": 36,
+    "0.01_to_0.1": 39,
+    "under_0.01": 15
   },
   "meta": {
     "weth_in_contract": null,
@@ -502,8 +482,8 @@
     },
     {
       "address": "0xcf1c10a8c24a048e2126eda25d96f5b8b03001e7",
-      "balance_wei": "1974000000000000",
-      "balance_eth": 0.001974,
+      "balance_wei": "10987423085638290",
+      "balance_eth": 0.010987,
       "rank": 78
     },
     {
@@ -680,6 +660,5 @@
       "balance_eth": 0.0001,
       "rank": 107
     }
-  ],
-  "last_event_refresh": "2026-12-16 07:23:06 UTC"
+  ]
 }

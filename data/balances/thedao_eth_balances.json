@@ -1,39 +1,21 @@
 {
   "contract": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
   "balance_source": "token",
-  "contract_eth_balance": 81072.37137068,
-  "total_eth_in_balances": 81072.350639,
-  "addresses_with_balance": 4832,
+  "contract_eth_balance": 80572.37137068,
+  "total_eth_in_balances": 80572.35063912,
+  "addresses_with_balance": 4843,
   "coverage_pct": 100.0,
-  "scan_date": "2026-12-16 14:29:07 UTC",
+  "scan_date": "2026-12-19 11:56:00 UTC",
   "distribution": {
-    ">=100 ETH": {
-      "count": 131,
-      "total_eth": 58392.507451
-    },
-    "10-100 ETH": {
-      "count": 602,
-      "total_eth": 17548.837742
-    },
-    "1-10 ETH": {
-      "count": 1419,
-      "total_eth": 4679.1256
-    },
-    "0.1-1 ETH": {
-      "count": 921,
-      "total_eth": 421.801219
-    },
-    "0.01-0.1 ETH": {
-      "count": 814,
-      "total_eth": 27.10616
-    },
-    "<0.01 ETH": {
-      "count": 945,
-      "total_eth": 2.972448
-    }
+    ">0 ETH": 957,
+    ">0.01 ETH": 814,
+    ">0.1 ETH": 921,
+    ">1 ETH": 1419,
+    ">10 ETH": 602,
+    ">100 ETH": 130
   },
   "token": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
-  "last_event_refresh": "2026-12-17 01:23:06 UTC",
+  "last_event_refresh": "2026-12-19T11:17:05Z",
   "balances": [
     {
       "address": "0x1ba9228d388727f389150ea03b73c82de8eb2e09",
@@ -139,11 +121,6 @@
       "address": "0xeb6927918dd614278629f187a181b321f16fb28b",
       "balance_wei": "504545454545454545454",
       "balance_eth": 504.54545455
-    },
-    {
-      "address": "0x7484d26becc1eea8c6315ec3ee0a450117dc86a0",
-      "balance_wei": "500000000000000000000",
-      "balance_eth": 500.0
     },
     {
       "address": "0x93412af3cb85b396a2f74f52238b7a0adae7f4b0",
