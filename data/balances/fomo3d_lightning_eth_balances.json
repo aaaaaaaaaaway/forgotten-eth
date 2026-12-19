@@ -4,11 +4,11 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct FoMo3D Lightning contract",
   "scan_date": "2026-04-03 13:29:11 UTC",
-  "contract_eth_balance": 7.350344,
+  "contract_eth_balance": 7.348778,
   "total_addresses_scanned": 893,
-  "addresses_with_balance": 351,
-  "total_eth_in_balances": 4.722041,
-  "coverage_pct": 64.24,
+  "addresses_with_balance": 347,
+  "total_eth_in_balances": 4.720476,
+  "coverage_pct": 64.23,
   "distribution": {
     ">=100 ETH": {
       "count": 0,
@@ -31,8 +31,8 @@
       "total_eth": 2.021869
     },
     "<0.01 ETH": {
-      "count": 289,
-      "total_eth": 0.233777
+      "count": 285,
+      "total_eth": 0.232211
     }
   },
   "balances": [
@@ -713,8 +713,9 @@
     {
       "rank": 112,
       "address": "0xF56Ec0FF7a92ED96D78870f22aaFCa4F3Bf8952e",
-      "balance_wei": "930254988571409",
-      "balance_eth": "0.000930254988571409"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 113,
@@ -877,8 +878,9 @@
     {
       "rank": 140,
       "address": "0x0a5AA28A954c9aD79dC148D384DD6a948D0F43C3",
-      "balance_wei": "522771943943297",
-      "balance_eth": "0.000522771943943297"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 141,
@@ -1597,8 +1599,9 @@
     {
       "rank": 259,
       "address": "0xB05e534Bb57Fb075284E8ABf91483c2F7a1e1A7A",
-      "balance_wei": "76006752149285",
-      "balance_eth": "0.000076006752149285"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 260,
@@ -1982,8 +1985,9 @@
     {
       "rank": 323,
       "address": "0x52B7Cb643a5115C0f7b51b4fBA2E5fe8Ef0f7BCa",
-      "balance_wei": "36628898324050",
-      "balance_eth": "0.000036628898324050"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 324,
@@ -2226,5 +2230,5 @@
       "balance_eth": "0.000007500000000010"
     }
   ],
-  "last_event_refresh": "2026-11-28 21:23:06 UTC"
+  "last_event_refresh": "2026-12-19 10:23:07 UTC"
 }

@@ -1,11 +1,11 @@
 {
   "contract": "0x20dd9e22d22dd0a6ef74a520cb08303b5fad5de7",
   "balance_source": "token",
-  "contract_eth_balance": 125.923012,
-  "total_eth_in_balances": 125.923011,
-  "addresses_with_balance": 108,
+  "contract_eth_balance": 125.71187348,
+  "total_eth_in_balances": 125.71187348,
+  "addresses_with_balance": 107,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-20 23:33:38 UTC",
+  "scan_date": "2026-12-08 05:38:57 UTC",
   "description": "Hegic WBTC Pool writeWBTC holders with currently available WBTC withdrawable via withdraw(amount,maxBurn). Amounts use availableBalance(), not totalBalance(), because full pro-rata total pool withdrawals can revert while part of the pool remains unavailable.",
   "meta": {
     "candidate_source": "Dune query 7676670 / execution 01KTKJ2AC4CPYGZCEQ5EB6P33Z",
@@ -13,15 +13,15 @@
     "pool_symbol": "writeWBTC",
     "pool_decimals": 18,
     "holder_seed_count": 408,
-    "total_supply_raw": "12354432797929048863663",
-    "live_seed_supply_sum_raw": "12354385325533473652094",
-    "available_wbtc_raw": "334647392",
-    "available_wbtc": "3.34647392",
-    "claimable_wbtc_raw_sum_floor": "334646005",
-    "claimable_wbtc": "3.34646005",
-    "rounding_dust_wbtc_raw": "1387",
-    "total_wbtc_raw": "950647392",
-    "total_wbtc": "9.50647392",
+    "total_supply_raw": "12347140693038793650649",
+    "live_seed_supply_sum_raw": "12347093220643218439080",
+    "available_wbtc_raw": "334086280",
+    "available_wbtc": "3.3408628",
+    "claimable_wbtc_raw_sum_floor": "334084896",
+    "claimable_wbtc": "3.34084896",
+    "rounding_dust_wbtc_raw": "1384",
+    "total_wbtc_raw": "950086280",
+    "total_wbtc": "9.5008628",
     "btc_usd": "62887",
     "eth_usd": "1671.25",
     "wbtc_to_eth": "37.628721017202692595362752430815258040388930441286462228870605833956619296933433"
@@ -29,566 +29,552 @@
   "token_symbol": "WBTC",
   "token_decimals": 8,
   "contract_token_balances": {
-    "WBTC": "334647392"
+    "WBTC": "334086280"
   },
   "balances": [
     {
       "address": "0xa67ec8737021a7e91e883a3277384e6018bb5776",
-      "balance_eth": 123.11026171033059,
-      "balance_wei": "123110261710330590875",
+      "balance_eth": 122.97642538056544,
+      "balance_wei": "122976425380565445026",
       "token_balances": {
-        "WBTC": "327170997"
+        "WBTC": "326815321"
       },
       "write_wbtc_balance_raw": "12078421037845939594234",
       "dune_write_wbtc_balance_raw": "12078421037845939594234",
-      "available_wbtc_raw": "327170997",
-      "available_wbtc": "3.27170997",
+      "available_wbtc_raw": "326815321",
+      "available_wbtc": "3.26815321",
       "nominal_total_wbtc_raw": "929408872",
       "nominal_total_wbtc": "9.29408872"
     },
     {
       "address": "0x5957e7a43b48cf33d19169ea36bab26b00fa07f9",
-      "balance_eth": 1.3556153136634255,
-      "balance_wei": "1355615313663425579",
+      "balance_eth": 1.3541413966611817,
+      "balance_wei": "1354141396661181750",
       "token_balances": {
-        "WBTC": "3602608"
+        "WBTC": "3598691"
       },
       "write_wbtc_balance_raw": "133000230000047866491",
       "dune_write_wbtc_balance_raw": "133000230000047866491",
-      "available_wbtc_raw": "3602608",
-      "available_wbtc": "0.03602608",
+      "available_wbtc_raw": "3598691",
+      "available_wbtc": "0.03598691",
       "nominal_total_wbtc_raw": "10234085",
       "nominal_total_wbtc": "0.10234085"
     },
     {
       "address": "0x202ec7190f75046348de5ab3a97cc45d7b440680",
-      "balance_eth": 0.7604045809005235,
-      "balance_wei": "760404580900523560",
+      "balance_eth": 0.7595778778997756,
+      "balance_wei": "759577877899775617",
       "token_balances": {
-        "WBTC": "2020809"
+        "WBTC": "2018612"
       },
       "write_wbtc_balance_raw": "74603768010228239262",
       "dune_write_wbtc_balance_raw": "74603768010228239262",
-      "available_wbtc_raw": "2020809",
-      "available_wbtc": "0.02020809",
+      "available_wbtc_raw": "2018612",
+      "available_wbtc": "0.02018612",
       "nominal_total_wbtc_raw": "5740601",
       "nominal_total_wbtc": "0.05740601"
     },
     {
       "address": "0x588d91abf5192a0f0dc026bf05f510253bd1cf51",
-      "balance_eth": 0.19365884672550487,
-      "balance_wei": "193658846725504861",
+      "balance_eth": 0.19344812588780852,
+      "balance_wei": "193448125887808526",
       "token_balances": {
-        "WBTC": "514657"
+        "WBTC": "514097"
       },
       "write_wbtc_balance_raw": "19000000000000000000",
       "dune_write_wbtc_balance_raw": "19000000000000000000",
-      "available_wbtc_raw": "514657",
-      "available_wbtc": "0.00514657",
+      "available_wbtc_raw": "514097",
+      "available_wbtc": "0.00514097",
       "nominal_total_wbtc_raw": "1462009",
       "nominal_total_wbtc": "0.01462009"
     },
     {
       "address": "0x493134a9eabc8d2b5e08c5ab08e9d413fb4d1a55",
-      "balance_eth": 0.18071456669558714,
-      "balance_wei": "180714566695587135",
+      "balance_eth": 0.18051814477187733,
+      "balance_wei": "180518144771877337",
       "token_balances": {
-        "WBTC": "480257"
+        "WBTC": "479735"
       },
       "write_wbtc_balance_raw": "17730023805896710545",
       "dune_write_wbtc_balance_raw": "17730023805896710545",
-      "available_wbtc_raw": "480257",
-      "available_wbtc": "0.00480257",
+      "available_wbtc_raw": "479735",
+      "available_wbtc": "0.00479735",
       "nominal_total_wbtc_raw": "1364287",
       "nominal_total_wbtc": "0.01364287"
     },
     {
       "address": "0xf97791aeb8837208a5c38d50c22459707e011261",
-      "balance_eth": 0.12915117771129395,
-      "balance_wei": "129151177711293941",
+      "balance_eth": 0.12901082258189978,
+      "balance_wei": "129010822581899775",
       "token_balances": {
-        "WBTC": "343225"
+        "WBTC": "342852"
       },
       "write_wbtc_balance_raw": "12671111101667756480",
       "dune_write_wbtc_balance_raw": "12671111101667756480",
-      "available_wbtc_raw": "343225",
-      "available_wbtc": "0.00343225",
+      "available_wbtc_raw": "342852",
+      "available_wbtc": "0.00342852",
       "nominal_total_wbtc_raw": "975015",
       "nominal_total_wbtc": "0.00975015"
     },
     {
-      "address": "0xe05a29e9dadf816e3cdc6b3edb0f55132b780f5d",
-      "balance_eth": 0.074325,
-      "balance_wei": "74325000000000000",
-      "token_balances": {
-        "WBTC": "197523"
-      },
-      "write_wbtc_balance_raw": "7292117467080907237",
-      "dune_write_wbtc_balance_raw": "7292117467080907237",
-      "available_wbtc_raw": "197523",
-      "available_wbtc": "0.00197523",
-      "nominal_total_wbtc_raw": "561112",
-      "nominal_total_wbtc": "0.00561112"
-    },
-    {
       "address": "0x9c1e062720f5ef26bd7814b6f67c9dca61321fc9",
-      "balance_eth": 0.07422754394016455,
-      "balance_wei": "74227543940164547",
+      "balance_eth": 0.07414664218997756,
+      "balance_wei": "74146642189977561",
       "token_balances": {
-        "WBTC": "197263"
+        "WBTC": "197048"
       },
       "write_wbtc_balance_raw": "7282523447044317732",
       "dune_write_wbtc_balance_raw": "7282523447044317732",
-      "available_wbtc_raw": "197263",
-      "available_wbtc": "0.00197263",
+      "available_wbtc_raw": "197048",
+      "available_wbtc": "0.00197048",
       "nominal_total_wbtc_raw": "560374",
       "nominal_total_wbtc": "0.00560374"
     },
     {
       "address": "0x7ecd6d1669346952b8ad1bf37d47afb9433aa3d7",
-      "balance_eth": 0.010791917187733733,
-      "balance_wei": "10791917187733732",
+      "balance_eth": 0.010779875997008227,
+      "balance_wei": "10779875997008227",
       "token_balances": {
-        "WBTC": "28680"
+        "WBTC": "28648"
       },
       "write_wbtc_balance_raw": "1058807054208357987",
       "dune_write_wbtc_balance_raw": "1058807054208357987",
-      "available_wbtc_raw": "28680",
-      "available_wbtc": "0.0002868",
+      "available_wbtc_raw": "28648",
+      "available_wbtc": "0.00028648",
       "nominal_total_wbtc_raw": "81472",
       "nominal_total_wbtc": "0.00081472"
     },
     {
       "address": "0xdb06b20458e156e27f60b33b965a3551bbd8857c",
-      "balance_eth": 0.005466324302169035,
-      "balance_wei": "5466324302169035",
+      "balance_eth": 0.0054603037068062825,
+      "balance_wei": "5460303706806282",
       "token_balances": {
-        "WBTC": "14527"
+        "WBTC": "14511"
       },
       "write_wbtc_balance_raw": "536318066649598723",
       "dune_write_wbtc_balance_raw": "536318066649598723",
-      "available_wbtc_raw": "14527",
-      "available_wbtc": "0.00014527",
+      "available_wbtc_raw": "14511",
+      "available_wbtc": "0.00014511",
       "nominal_total_wbtc_raw": "41268",
       "nominal_total_wbtc": "0.00041268"
     },
     {
       "address": "0x5016bc97dd402edd6e571818772c2a71cafd9541",
-      "balance_eth": 0.004341225543754675,
-      "balance_wei": "4341225543754674",
+      "balance_eth": 0.004336333810022438,
+      "balance_wei": "4336333810022438",
       "token_balances": {
-        "WBTC": "11537"
+        "WBTC": "11524"
       },
       "write_wbtc_balance_raw": "425921968558211787",
       "dune_write_wbtc_balance_raw": "425921968558211787",
-      "available_wbtc_raw": "11537",
-      "available_wbtc": "0.00011537",
+      "available_wbtc_raw": "11524",
+      "available_wbtc": "0.00011524",
       "nominal_total_wbtc_raw": "32773",
       "nominal_total_wbtc": "0.00032773"
     },
     {
       "address": "0x8be5674caa5db1857b8df20b80ed9a50c06762ad",
-      "balance_eth": 0.0031092612176514584,
-      "balance_wei": "3109261217651458",
+      "balance_eth": 0.0031058746327599102,
+      "balance_wei": "3105874632759910",
       "token_balances": {
-        "WBTC": "8263"
+        "WBTC": "8254"
       },
       "write_wbtc_balance_raw": "305058392420263124",
       "dune_write_wbtc_balance_raw": "305058392420263124",
-      "available_wbtc_raw": "8263",
-      "available_wbtc": "0.00008263",
+      "available_wbtc_raw": "8254",
+      "available_wbtc": "0.00008254",
       "nominal_total_wbtc_raw": "23473",
       "nominal_total_wbtc": "0.00023473"
     },
     {
       "address": "0x549c0421c69be943a2a60e76b19b4a801682cbd3",
-      "balance_eth": 0.00125868071802543,
-      "balance_wei": "1258680718025430",
+      "balance_eth": 0.001257175569184742,
+      "balance_wei": "1257175569184741",
       "token_balances": {
-        "WBTC": "3345"
+        "WBTC": "3341"
       },
       "write_wbtc_balance_raw": "123491057279357509",
       "dune_write_wbtc_balance_raw": "123491057279357509",
-      "available_wbtc_raw": "3345",
-      "available_wbtc": "0.00003345",
+      "available_wbtc_raw": "3341",
+      "available_wbtc": "0.00003341",
       "nominal_total_wbtc_raw": "9502",
       "nominal_total_wbtc": "0.00009502"
     },
     {
       "address": "0x1b495f5d684710943913cf25f00315a461fa146b",
-      "balance_eth": 0.0009252902498130142,
-      "balance_wei": "925290249813014",
+      "balance_eth": 0.0009245376753926702,
+      "balance_wei": "924537675392670",
       "token_balances": {
-        "WBTC": "2459"
+        "WBTC": "2457"
       },
       "write_wbtc_balance_raw": "90808087338162400",
       "dune_write_wbtc_balance_raw": "90808087338162400",
-      "available_wbtc_raw": "2459",
-      "available_wbtc": "0.00002459",
+      "available_wbtc_raw": "2457",
+      "available_wbtc": "0.00002457",
       "nominal_total_wbtc_raw": "6987",
       "nominal_total_wbtc": "0.00006987"
     },
     {
       "address": "0x5250431db85b87c08845c88c8fd6364db631de48",
-      "balance_eth": 0.0008620739985041137,
-      "balance_wei": "862073998504113",
+      "balance_eth": 0.0008609451368735976,
+      "balance_wei": "860945136873597",
       "token_balances": {
-        "WBTC": "2291"
+        "WBTC": "2288"
       },
       "write_wbtc_balance_raw": "84592087877807573",
       "dune_write_wbtc_balance_raw": "84592087877807573",
-      "available_wbtc_raw": "2291",
-      "available_wbtc": "0.00002291",
+      "available_wbtc_raw": "2288",
+      "available_wbtc": "0.00002288",
       "nominal_total_wbtc_raw": "6509",
       "nominal_total_wbtc": "0.00006509"
     },
     {
       "address": "0x392f89779d7174eeadb1933da4b83cca548ef46d",
-      "balance_eth": 0.0008195535437546746,
-      "balance_wei": "819553543754674",
+      "balance_eth": 0.0008188009693343306,
+      "balance_wei": "818800969334330",
       "token_balances": {
-        "WBTC": "2178"
+        "WBTC": "2176"
       },
       "write_wbtc_balance_raw": "80428808925967745",
       "dune_write_wbtc_balance_raw": "80428808925967745",
-      "available_wbtc_raw": "2178",
-      "available_wbtc": "0.00002178",
+      "available_wbtc_raw": "2176",
+      "available_wbtc": "0.00002176",
       "nominal_total_wbtc_raw": "6188",
       "nominal_total_wbtc": "0.00006188"
     },
     {
       "address": "0xac2a3b6473a26d1548294ce841cb4ac97176cf61",
-      "balance_eth": 0.0007886979925205684,
-      "balance_wei": "788697992520568",
+      "balance_eth": 0.0007879454181002244,
+      "balance_wei": "787945418100224",
       "token_balances": {
-        "WBTC": "2096"
+        "WBTC": "2094"
       },
       "write_wbtc_balance_raw": "77409095687713692",
       "dune_write_wbtc_balance_raw": "77409095687713692",
-      "available_wbtc_raw": "2096",
-      "available_wbtc": "0.00002096",
+      "available_wbtc_raw": "2094",
+      "available_wbtc": "0.00002094",
       "nominal_total_wbtc_raw": "5956",
       "nominal_total_wbtc": "0.00005956"
     },
     {
       "address": "0x4c09d894399e3f8d6276c63fccf4d8e7e9a86268",
-      "balance_eth": 0.0007751516529543754,
-      "balance_wei": "775151652954375",
+      "balance_eth": 0.0007740227913238594,
+      "balance_wei": "774022791323859",
       "token_balances": {
-        "WBTC": "2060"
+        "WBTC": "2057"
       },
       "write_wbtc_balance_raw": "76055953210450837",
       "dune_write_wbtc_balance_raw": "76055953210450837",
-      "available_wbtc_raw": "2060",
-      "available_wbtc": "0.0000206",
+      "available_wbtc_raw": "2057",
+      "available_wbtc": "0.00002057",
       "nominal_total_wbtc_raw": "5852",
       "nominal_total_wbtc": "0.00005852"
     },
     {
       "address": "0xebc5f6bf33bdd9e3e1941ce6e384273ef869b822",
-      "balance_eth": 0.0007202137202692595,
-      "balance_wei": "720213720269259",
+      "balance_eth": 0.0007194611458489155,
+      "balance_wei": "719461145848915",
       "token_balances": {
-        "WBTC": "1914"
+        "WBTC": "1912"
       },
       "write_wbtc_balance_raw": "70683354889069996",
       "dune_write_wbtc_balance_raw": "70683354889069996",
-      "available_wbtc_raw": "1914",
-      "available_wbtc": "0.00001914",
+      "available_wbtc_raw": "1912",
+      "available_wbtc": "0.00001912",
       "nominal_total_wbtc_raw": "5438",
       "nominal_total_wbtc": "0.00005438"
     },
     {
       "address": "0x664dd5bcf28bbb3518ff532a384849830f2154ea",
-      "balance_eth": 0.0006664046492146597,
-      "balance_wei": "666404649214659",
+      "balance_eth": 0.0006660283620044876,
+      "balance_wei": "666028362004487",
       "token_balances": {
-        "WBTC": "1771"
+        "WBTC": "1770"
       },
       "write_wbtc_balance_raw": "65416182773250853",
       "dune_write_wbtc_balance_raw": "65416182773250853",
-      "available_wbtc_raw": "1771",
-      "available_wbtc": "0.00001771",
+      "available_wbtc_raw": "1770",
+      "available_wbtc": "0.0000177",
       "nominal_total_wbtc_raw": "5033",
       "nominal_total_wbtc": "0.00005033"
     },
     {
       "address": "0xa0102af94a9de3d369989c3875484291e86c02c4",
-      "balance_eth": 0.0006227553328347046,
-      "balance_wei": "622755332834704",
+      "balance_eth": 0.0006220027584143605,
+      "balance_wei": "622002758414360",
       "token_balances": {
-        "WBTC": "1655"
+        "WBTC": "1653"
       },
       "write_wbtc_balance_raw": "61112794811967822",
       "dune_write_wbtc_balance_raw": "61112794811967822",
-      "available_wbtc_raw": "1655",
-      "available_wbtc": "0.00001655",
+      "available_wbtc_raw": "1653",
+      "available_wbtc": "0.00001653",
       "nominal_total_wbtc_raw": "4702",
       "nominal_total_wbtc": "0.00004702"
     },
     {
       "address": "0xdd4e6f72a039990a6b85e0f0865cdaa3cd8649a3",
-      "balance_eth": 0.0006099615676888557,
-      "balance_wei": "609961567688855",
+      "balance_eth": 0.0006092089932685116,
+      "balance_wei": "609208993268511",
       "token_balances": {
-        "WBTC": "1621"
+        "WBTC": "1619"
       },
       "write_wbtc_balance_raw": "59857867310239555",
       "dune_write_wbtc_balance_raw": "59857867310239555",
-      "available_wbtc_raw": "1621",
-      "available_wbtc": "0.00001621",
+      "available_wbtc_raw": "1619",
+      "available_wbtc": "0.00001619",
       "nominal_total_wbtc_raw": "4605",
       "nominal_total_wbtc": "0.00004605"
     },
     {
       "address": "0x2bb9f760473cd2695301ab8cf06931d61f0bd4d3",
-      "balance_eth": 0.0005824926013462977,
-      "balance_wei": "582492601346297",
+      "balance_eth": 0.0005821163141361257,
+      "balance_wei": "582116314136125",
       "token_balances": {
-        "WBTC": "1548"
+        "WBTC": "1547"
       },
       "write_wbtc_balance_raw": "57183294765357408",
       "dune_write_wbtc_balance_raw": "57183294765357408",
-      "available_wbtc_raw": "1548",
-      "available_wbtc": "0.00001548",
+      "available_wbtc_raw": "1547",
+      "available_wbtc": "0.00001547",
       "nominal_total_wbtc_raw": "4400",
       "nominal_total_wbtc": "0.000044"
     },
     {
       "address": "0x827ea2c64d3f5093f632ab6daa94ee8d7eee0686",
-      "balance_eth": 0.0005670648257292446,
-      "balance_wei": "567064825729244",
+      "balance_eth": 0.0005663122513089005,
+      "balance_wei": "566312251308900",
       "token_balances": {
-        "WBTC": "1507"
+        "WBTC": "1505"
       },
       "write_wbtc_balance_raw": "55639800993240710",
       "dune_write_wbtc_balance_raw": "55639800993240710",
-      "available_wbtc_raw": "1507",
-      "available_wbtc": "0.00001507",
+      "available_wbtc_raw": "1505",
+      "available_wbtc": "0.00001505",
       "nominal_total_wbtc_raw": "4281",
       "nominal_total_wbtc": "0.00004281"
     },
     {
       "address": "0x11e658214247565568d6a0c0fd8e54c58f0b27d0",
-      "balance_eth": 0.0005501319012715033,
-      "balance_wei": "550131901271503",
+      "balance_eth": 0.0005497556140613314,
+      "balance_wei": "549755614061331",
       "token_balances": {
-        "WBTC": "1462"
+        "WBTC": "1461"
       },
       "write_wbtc_balance_raw": "53998466886600178",
       "dune_write_wbtc_balance_raw": "53998466886600178",
-      "available_wbtc_raw": "1462",
-      "available_wbtc": "0.00001462",
+      "available_wbtc_raw": "1461",
+      "available_wbtc": "0.00001461",
       "nominal_total_wbtc_raw": "4155",
       "nominal_total_wbtc": "0.00004155"
     },
     {
       "address": "0x55b9c56668365d11f5af18e8b7232bc6e4d20658",
-      "balance_eth": 0.0005087403081525804,
-      "balance_wei": "508740308152580",
+      "balance_eth": 0.0005079877337322363,
+      "balance_wei": "507987733732236",
       "token_balances": {
-        "WBTC": "1352"
+        "WBTC": "1350"
       },
       "write_wbtc_balance_raw": "49917615316069078",
       "dune_write_wbtc_balance_raw": "49917615316069078",
-      "available_wbtc_raw": "1352",
-      "available_wbtc": "0.00001352",
+      "available_wbtc_raw": "1350",
+      "available_wbtc": "0.0000135",
       "nominal_total_wbtc_raw": "3841",
       "nominal_total_wbtc": "0.00003841"
     },
     {
       "address": "0xd4ee113548dd66913dff6743e9b89e9fca7e4ead",
-      "balance_eth": 0.0005053537232610322,
-      "balance_wei": "505353723261032",
+      "balance_eth": 0.0005046011488406881,
+      "balance_wei": "504601148840688",
       "token_balances": {
-        "WBTC": "1343"
+        "WBTC": "1341"
       },
       "write_wbtc_balance_raw": "49593020184657664",
       "dune_write_wbtc_balance_raw": "49593020184657664",
-      "available_wbtc_raw": "1343",
-      "available_wbtc": "0.00001343",
+      "available_wbtc_raw": "1341",
+      "available_wbtc": "0.00001341",
       "nominal_total_wbtc_raw": "3816",
       "nominal_total_wbtc": "0.00003816"
     },
     {
       "address": "0xd2f2f6b0f48e7a12496d8c9f7a2c18e6b76e49e0",
-      "balance_eth": 0.0004982042662677636,
-      "balance_wei": "498204266267763",
+      "balance_eth": 0.0004978279790575917,
+      "balance_wei": "497827979057591",
       "token_balances": {
-        "WBTC": "1324"
+        "WBTC": "1323"
       },
       "write_wbtc_balance_raw": "48911757254614802",
       "dune_write_wbtc_balance_raw": "48911757254614802",
-      "available_wbtc_raw": "1324",
-      "available_wbtc": "0.00001324",
+      "available_wbtc_raw": "1323",
+      "available_wbtc": "0.00001323",
       "nominal_total_wbtc_raw": "3763",
       "nominal_total_wbtc": "0.00003763"
     },
     {
       "address": "0x61fef96e49f352fbac4645b0f5aefc0f40d80695",
-      "balance_eth": 0.0004921836709050112,
-      "balance_wei": "492183670905011",
+      "balance_eth": 0.0004918073836948392,
+      "balance_wei": "491807383694839",
       "token_balances": {
-        "WBTC": "1308"
+        "WBTC": "1307"
       },
       "write_wbtc_balance_raw": "48305980962637839",
       "dune_write_wbtc_balance_raw": "48305980962637839",
-      "available_wbtc_raw": "1308",
-      "available_wbtc": "0.00001308",
+      "available_wbtc_raw": "1307",
+      "available_wbtc": "0.00001307",
       "nominal_total_wbtc_raw": "3717",
       "nominal_total_wbtc": "0.00003717"
     },
     {
       "address": "0x31f02e88bd6110723e767af9e7186e61fc9e88f8",
-      "balance_eth": 0.0004601992580403889,
-      "balance_wei": "460199258040388",
+      "balance_eth": 0.0004598229708302169,
+      "balance_wei": "459822970830216",
       "token_balances": {
-        "WBTC": "1223"
+        "WBTC": "1222"
       },
       "write_wbtc_balance_raw": "45186184512921290",
       "dune_write_wbtc_balance_raw": "45186184512921290",
-      "available_wbtc_raw": "1223",
-      "available_wbtc": "0.00001223",
+      "available_wbtc_raw": "1222",
+      "available_wbtc": "0.00001222",
       "nominal_total_wbtc_raw": "3476",
       "nominal_total_wbtc": "0.00003476"
     },
     {
       "address": "0xe9822f18f2654e606a8dff9d75edd98367e7c0ae",
-      "balance_eth": 0.0004349880149588631,
-      "balance_wei": "434988014958863",
+      "balance_eth": 0.0004346117277486911,
+      "balance_wei": "434611727748691",
       "token_balances": {
-        "WBTC": "1156"
+        "WBTC": "1155"
       },
       "write_wbtc_balance_raw": "42707066534391001",
       "dune_write_wbtc_balance_raw": "42707066534391001",
-      "available_wbtc_raw": "1156",
-      "available_wbtc": "0.00001156",
+      "available_wbtc_raw": "1155",
+      "available_wbtc": "0.00001155",
       "nominal_total_wbtc_raw": "3286",
       "nominal_total_wbtc": "0.00003286"
     },
     {
       "address": "0x8f89620cdb2d96073f4ba1bf2e0b3bb774d2dba3",
-      "balance_eth": 0.00043423544053851907,
-      "balance_wei": "434235440538519",
+      "balance_eth": 0.00043385915332834707,
+      "balance_wei": "433859153328347",
       "token_balances": {
-        "WBTC": "1154"
+        "WBTC": "1153"
       },
       "write_wbtc_balance_raw": "42614523165465916",
       "dune_write_wbtc_balance_raw": "42614523165465916",
-      "available_wbtc_raw": "1154",
-      "available_wbtc": "0.00001154",
+      "available_wbtc_raw": "1153",
+      "available_wbtc": "0.00001153",
       "nominal_total_wbtc_raw": "3279",
       "nominal_total_wbtc": "0.00003279"
     },
     {
       "address": "0xe46eafafb60af2eea3a59768106a9342aec59ec3",
-      "balance_eth": 0.000377792359012715,
-      "balance_wei": "377792359012715",
+      "balance_eth": 0.000377416071802543,
+      "balance_wei": "377416071802543",
       "token_balances": {
-        "WBTC": "1004"
+        "WBTC": "1003"
       },
       "write_wbtc_balance_raw": "37077793136474456",
       "dune_write_wbtc_balance_raw": "37077793136474456",
-      "available_wbtc_raw": "1004",
-      "available_wbtc": "0.00001004",
+      "available_wbtc_raw": "1003",
+      "available_wbtc": "0.00001003",
       "nominal_total_wbtc_raw": "2853",
       "nominal_total_wbtc": "0.00002853"
     },
     {
       "address": "0x53f170963e5e5db4e1a9390d847d8174432012d7",
-      "balance_eth": 0.0003747820613313388,
-      "balance_wei": "374782061331338",
+      "balance_eth": 0.0003744057741211668,
+      "balance_wei": "374405774121166",
       "token_balances": {
-        "WBTC": "996"
+        "WBTC": "995"
       },
       "write_wbtc_balance_raw": "36799278554667758",
       "dune_write_wbtc_balance_raw": "36799278554667758",
-      "available_wbtc_raw": "996",
-      "available_wbtc": "0.00000996",
+      "available_wbtc_raw": "995",
+      "available_wbtc": "0.00000995",
       "nominal_total_wbtc_raw": "2831",
       "nominal_total_wbtc": "0.00002831"
     },
     {
       "address": "0x7c707ea96b204643689042ba0166108a5be84f05",
-      "balance_eth": 0.0003537099775617053,
-      "balance_wei": "353709977561705",
+      "balance_eth": 0.00035333369035153326,
+      "balance_wei": "353333690351533",
       "token_balances": {
-        "WBTC": "940"
+        "WBTC": "939"
       },
       "write_wbtc_balance_raw": "34709013610208560",
       "dune_write_wbtc_balance_raw": "34709013610208560",
-      "available_wbtc_raw": "940",
-      "available_wbtc": "0.0000094",
+      "available_wbtc_raw": "939",
+      "available_wbtc": "0.00000939",
       "nominal_total_wbtc_raw": "2670",
       "nominal_total_wbtc": "0.0000267"
     },
     {
       "address": "0xe50c4f528443b751485c4bc1959323d5c9c99f4a",
-      "balance_eth": 0.00033790591473448016,
-      "balance_wei": "337905914734480",
+      "balance_eth": 0.00033752962752430817,
+      "balance_wei": "337529627524308",
       "token_balances": {
-        "WBTC": "898"
+        "WBTC": "897"
       },
       "write_wbtc_balance_raw": "33181789800446375",
       "dune_write_wbtc_balance_raw": "33181789800446375",
-      "available_wbtc_raw": "898",
-      "available_wbtc": "0.00000898",
+      "available_wbtc_raw": "897",
+      "available_wbtc": "0.00000897",
       "nominal_total_wbtc_raw": "2553",
       "nominal_total_wbtc": "0.00002553"
     },
     {
       "address": "0xc6f8bcce8cc2f61a0323d211660120289283c9de",
-      "balance_eth": 0.0003371533403141361,
-      "balance_wei": "337153340314136",
+      "balance_eth": 0.0003367770531039641,
+      "balance_wei": "336777053103964",
       "token_balances": {
-        "WBTC": "896"
+        "WBTC": "895"
       },
       "write_wbtc_balance_raw": "33100068951744500",
       "dune_write_wbtc_balance_raw": "33100068951744500",
-      "available_wbtc_raw": "896",
-      "available_wbtc": "0.00000896",
+      "available_wbtc_raw": "895",
+      "available_wbtc": "0.00000895",
       "nominal_total_wbtc_raw": "2546",
       "nominal_total_wbtc": "0.00002546"
     },
     {
       "address": "0xe551388b683bb1e34e27e5a7b00eabe79b080bf7",
-      "balance_eth": 0.0003326378937920718,
-      "balance_wei": "332637893792071",
+      "balance_eth": 0.00033226160658189976,
+      "balance_wei": "332261606581899",
       "token_balances": {
-        "WBTC": "884"
+        "WBTC": "883"
       },
       "write_wbtc_balance_raw": "32642547294200767",
       "dune_write_wbtc_balance_raw": "32642547294200767",
-      "available_wbtc_raw": "884",
-      "available_wbtc": "0.00000884",
+      "available_wbtc_raw": "883",
+      "available_wbtc": "0.00000883",
       "nominal_total_wbtc_raw": "2511",
       "nominal_total_wbtc": "0.00002511"
     },
     {
       "address": "0xc0ef45535291d020309c7051ea26b7e36f2a41ff",
-      "balance_eth": 0.0003273698728496634,
-      "balance_wei": "327369872849663",
+      "balance_eth": 0.0003269935856394914,
+      "balance_wei": "326993585639491",
       "token_balances": {
-        "WBTC": "870"
+        "WBTC": "869"
       },
       "write_wbtc_balance_raw": "32120465988453014",
       "dune_write_wbtc_balance_raw": "32120465988453014",
-      "available_wbtc_raw": "870",
-      "available_wbtc": "0.0000087",
+      "available_wbtc_raw": "869",
+      "available_wbtc": "0.00000869",
       "nominal_total_wbtc_raw": "2471",
       "nominal_total_wbtc": "0.00002471"
     },
     {
       "address": "0x6fb737d1ebb73cda6cfa36fd16d9273065d1b084",
-      "balance_eth": 0.000293504023934181,
-      "balance_wei": "293504023934181",
+      "balance_eth": 0.00029312773672400896,
+      "balance_wei": "293127736724008",
       "token_balances": {
-        "WBTC": "780"
+        "WBTC": "779"
       },
       "write_wbtc_balance_raw": "28796702511584733",
       "dune_write_wbtc_balance_raw": "28796702511584733",
-      "available_wbtc_raw": "780",
-      "available_wbtc": "0.0000078",
+      "available_wbtc_raw": "779",
+      "available_wbtc": "0.00000779",
       "nominal_total_wbtc_raw": "2215",
       "nominal_total_wbtc": "0.00002215"
     },
@@ -608,57 +594,57 @@
     },
     {
       "address": "0x1f92fc15bcbeb4dd24eefbead8d7aee409f891dc",
-      "balance_eth": 0.0002893648646222887,
-      "balance_wei": "289364864622288",
+      "balance_eth": 0.00028898857741211666,
+      "balance_wei": "288988577412116",
       "token_balances": {
-        "WBTC": "769"
+        "WBTC": "768"
       },
       "write_wbtc_balance_raw": "28402217761034335",
       "dune_write_wbtc_balance_raw": "28402217761034335",
-      "available_wbtc_raw": "769",
-      "available_wbtc": "0.00000769",
+      "available_wbtc_raw": "768",
+      "available_wbtc": "0.00000768",
       "nominal_total_wbtc_raw": "2185",
       "nominal_total_wbtc": "0.00002185"
     },
     {
       "address": "0xd95562a170f130cd6ac88491e714b1093c2d3169",
-      "balance_eth": 0.000279581397157816,
-      "balance_wei": "279581397157816",
+      "balance_eth": 0.00027920510994764396,
+      "balance_wei": "279205109947643",
       "token_balances": {
-        "WBTC": "743"
+        "WBTC": "742"
       },
       "write_wbtc_balance_raw": "27440989109037436",
       "dune_write_wbtc_balance_raw": "27440989109037436",
-      "available_wbtc_raw": "743",
-      "available_wbtc": "0.00000743",
+      "available_wbtc_raw": "742",
+      "available_wbtc": "0.00000742",
       "nominal_total_wbtc_raw": "2111",
       "nominal_total_wbtc": "0.00002111"
     },
     {
       "address": "0x8f4115a174b5d669f8c78cdf460a0a0be3747c30",
-      "balance_eth": 0.00025098356918474196,
-      "balance_wei": "250983569184741",
+      "balance_eth": 0.0002506072819745699,
+      "balance_wei": "250607281974569",
       "token_balances": {
-        "WBTC": "667"
+        "WBTC": "666"
       },
       "write_wbtc_balance_raw": "24627573310934653",
       "dune_write_wbtc_balance_raw": "24627573310934653",
-      "available_wbtc_raw": "667",
-      "available_wbtc": "0.00000667",
+      "available_wbtc_raw": "666",
+      "available_wbtc": "0.00000666",
       "nominal_total_wbtc_raw": "1895",
       "nominal_total_wbtc": "0.00001895"
     },
     {
       "address": "0x98116cae5813810941a0404f4208a5355c595a9d",
-      "balance_eth": 0.00024646812266267766,
-      "balance_wei": "246468122662677",
+      "balance_eth": 0.0002460918354525056,
+      "balance_wei": "246091835452505",
       "token_balances": {
-        "WBTC": "655"
+        "WBTC": "654"
       },
       "write_wbtc_balance_raw": "24183228383435330",
       "dune_write_wbtc_balance_raw": "24183228383435330",
-      "available_wbtc_raw": "655",
-      "available_wbtc": "0.00000655",
+      "available_wbtc_raw": "654",
+      "available_wbtc": "0.00000654",
       "nominal_total_wbtc_raw": "1860",
       "nominal_total_wbtc": "0.0000186"
     },
@@ -678,43 +664,43 @@
     },
     {
       "address": "0xffd4dae0d7d8ddb6f408dca0a47763ae3a57f4ce",
-      "balance_eth": 0.00022426717726252806,
-      "balance_wei": "224267177262528",
+      "balance_eth": 0.000223890890052356,
+      "balance_wei": "223890890052356",
       "token_balances": {
-        "WBTC": "596"
+        "WBTC": "595"
       },
       "write_wbtc_balance_raw": "22005030097026322",
       "dune_write_wbtc_balance_raw": "22005030097026322",
-      "available_wbtc_raw": "596",
-      "available_wbtc": "0.00000596",
+      "available_wbtc_raw": "595",
+      "available_wbtc": "0.00000595",
       "nominal_total_wbtc_raw": "1693",
       "nominal_total_wbtc": "0.00001693"
     },
     {
       "address": "0x04ada96a5c5a1fdf7e315f14aeb2ce9eb61efb5e",
-      "balance_eth": 0.0002208805923709798,
-      "balance_wei": "220880592370979",
+      "balance_eth": 0.00022050430516080778,
+      "balance_wei": "220504305160807",
       "token_balances": {
-        "WBTC": "587"
+        "WBTC": "586"
       },
       "write_wbtc_balance_raw": "21690979764004268",
       "dune_write_wbtc_balance_raw": "21690979764004268",
-      "available_wbtc_raw": "587",
-      "available_wbtc": "0.00000587",
+      "available_wbtc_raw": "586",
+      "available_wbtc": "0.00000586",
       "nominal_total_wbtc_raw": "1669",
       "nominal_total_wbtc": "0.00001669"
     },
     {
       "address": "0xf6853c77a2452576eae5af424975a101ffc47308",
-      "balance_eth": 0.0002110971249065071,
-      "balance_wei": "211097124906507",
+      "balance_eth": 0.00021072083769633508,
+      "balance_wei": "210720837696335",
       "token_balances": {
-        "WBTC": "561"
+        "WBTC": "560"
       },
       "write_wbtc_balance_raw": "20724233458272980",
       "dune_write_wbtc_balance_raw": "20724233458272980",
-      "available_wbtc_raw": "561",
-      "available_wbtc": "0.00000561",
+      "available_wbtc_raw": "560",
+      "available_wbtc": "0.0000056",
       "nominal_total_wbtc_raw": "1594",
       "nominal_total_wbtc": "0.00001594"
     },
@@ -776,29 +762,29 @@
     },
     {
       "address": "0x76d2ddce6b781e66c4b184c82fbf4f94346cfb0d",
-      "balance_eth": 0.00017459726551982048,
-      "balance_wei": "174597265519820",
+      "balance_eth": 0.00017422097830964846,
+      "balance_wei": "174220978309648",
       "token_balances": {
-        "WBTC": "464"
+        "WBTC": "463"
       },
       "write_wbtc_balance_raw": "17146974293585316",
       "dune_write_wbtc_balance_raw": "17146974293585316",
-      "available_wbtc_raw": "464",
-      "available_wbtc": "0.00000464",
+      "available_wbtc_raw": "463",
+      "available_wbtc": "0.00000463",
       "nominal_total_wbtc_raw": "1319",
       "nominal_total_wbtc": "0.00001319"
     },
     {
       "address": "0x0efb605dbb1f99b65d020cd0a672ca3d0f92d4a8",
-      "balance_eth": 0.00014223656544502618,
-      "balance_wei": "142236565445026",
+      "balance_eth": 0.00014186027823485416,
+      "balance_wei": "141860278234854",
       "token_balances": {
-        "WBTC": "378"
+        "WBTC": "377"
       },
       "write_wbtc_balance_raw": "13965762111822271",
       "dune_write_wbtc_balance_raw": "13965762111822271",
-      "available_wbtc_raw": "378",
-      "available_wbtc": "0.00000378",
+      "available_wbtc_raw": "377",
+      "available_wbtc": "0.00000377",
       "nominal_total_wbtc_raw": "1074",
       "nominal_total_wbtc": "0.00001074"
     },
@@ -818,15 +804,15 @@
     },
     {
       "address": "0x2e1ff071169dcc75a25da6a7e767c6a709b1a860",
-      "balance_eth": 0.00013621597008227376,
-      "balance_wei": "136215970082273",
+      "balance_eth": 0.00013583968287210173,
+      "balance_wei": "135839682872101",
       "token_balances": {
-        "WBTC": "362"
+        "WBTC": "361"
       },
       "write_wbtc_balance_raw": "13372767279396201",
       "dune_write_wbtc_balance_raw": "13372767279396201",
-      "available_wbtc_raw": "362",
-      "available_wbtc": "0.00000362",
+      "available_wbtc_raw": "361",
+      "available_wbtc": "0.00000361",
       "nominal_total_wbtc_raw": "1029",
       "nominal_total_wbtc": "0.00001029"
     },
@@ -860,15 +846,15 @@
     },
     {
       "address": "0xb61fd6f023e4cb04882433b812b195245deb57e5",
-      "balance_eth": 0.0001174016095736724,
-      "balance_wei": "117401609573672",
+      "balance_eth": 0.00011702532236350038,
+      "balance_wei": "117025322363500",
       "token_balances": {
-        "WBTC": "312"
+        "WBTC": "311"
       },
       "write_wbtc_balance_raw": "11523676128961545",
       "dune_write_wbtc_balance_raw": "11523676128961545",
-      "available_wbtc_raw": "312",
-      "available_wbtc": "0.00000312",
+      "available_wbtc_raw": "311",
+      "available_wbtc": "0.00000311",
       "nominal_total_wbtc_raw": "886",
       "nominal_total_wbtc": "0.00000886"
     },
@@ -930,15 +916,15 @@
     },
     {
       "address": "0x2e800c331b153d2ef0b60f1b58074d39f092706d",
-      "balance_eth": 8.880378160059835e-05,
-      "balance_wei": "88803781600598",
+      "balance_eth": 8.842749439042633e-05,
+      "balance_wei": "88427494390426",
       "token_balances": {
-        "WBTC": "236"
+        "WBTC": "235"
       },
       "write_wbtc_balance_raw": "8714717972125227",
       "dune_write_wbtc_balance_raw": "8714717972125227",
-      "available_wbtc_raw": "236",
-      "available_wbtc": "0.00000236",
+      "available_wbtc_raw": "235",
+      "available_wbtc": "0.00000235",
       "nominal_total_wbtc_raw": "670",
       "nominal_total_wbtc": "0.0000067"
     },
@@ -1544,6 +1530,5 @@
       "nominal_total_wbtc_raw": "3",
       "nominal_total_wbtc": "0.00000003"
     }
-  ],
-  "last_event_refresh": "2026-11-23 20:23:06 UTC"
+  ]
 }

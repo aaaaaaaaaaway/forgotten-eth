@@ -1,9 +1,9 @@
 {
   "contract": "0xc28e860c9132d55a184f9af53fc85e90aa3a0153",
   "balance_source": "eth",
-  "contract_eth_balance": 9.59215106,
-  "total_eth_in_balances": 10.56378596,
-  "addresses_with_balance": 646,
+  "contract_eth_balance": 9.590943,
+  "total_eth_in_balances": 10.562578,
+  "addresses_with_balance": 642,
   "coverage_pct": 110.13,
   "scan_date": "2026-08-23 01:43:42 UTC",
   "description": "ETH balances in defunct POTJ contract",
@@ -29,13 +29,13 @@
       "total_eth": 2.464151
     },
     "<0.01 ETH": {
-      "count": 549,
-      "total_eth": 0.291681
+      "count": 545,
+      "total_eth": 0.290473
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 687,
-  "last_event_refresh": "2026-11-06T17:27:25Z",
+  "last_event_refresh": "2026-12-07 13:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -1265,14 +1265,16 @@
     {
       "rank": 205,
       "address": "0x251e45b6aa0f31b78b96252015f83cabe88bcfe4",
-      "balance_wei": "369985255540237",
-      "balance_eth": 0.000369985255540237
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 206,
       "address": "0xc9a6e5c3fc92512092401f58fc00749582b91a0f",
-      "balance_wei": "366855933788066",
-      "balance_eth": 0.000366855933788066
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 207,
@@ -1307,8 +1309,9 @@
     {
       "rank": 212,
       "address": "0x09993d361ac02aaa727b0dd5197dac8a1689dbda",
-      "balance_wei": "319979569110631",
-      "balance_eth": 0.000319979569110631
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 213,
@@ -1608,8 +1611,9 @@
     {
       "rank": 262,
       "address": "0xae49d6696cc926d58f9d7db4831afb6ed07fe137",
-      "balance_wei": "150792505902447",
-      "balance_eth": 0.000150792505902447
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 263,

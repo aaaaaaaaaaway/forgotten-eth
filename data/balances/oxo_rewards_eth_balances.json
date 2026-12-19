@@ -1,17 +1,17 @@
 {
   "contract": "0x02b15c47b4b516a22fd2d8b1fc662afb808a2169",
   "balance_source": "eth",
-  "contract_eth_balance": 735.10720296,
-  "total_eth_in_balances": 734.701103,
-  "addresses_with_balance": 70631,
-  "coverage_pct": 99.94,
-  "scan_date": "2026-11-20 23:32:29 UTC",
+  "contract_eth_balance": 734.65029072,
+  "total_eth_in_balances": 734.259642,
+  "addresses_with_balance": 70626,
+  "coverage_pct": 99.95,
+  "scan_date": "2026-12-08 05:37:49 UTC",
   "merkle_root": "0x6e51b2ba4112ae32212e472680230c1d7318995132944cfa673046160865e9dd",
   "verified_block": 25926504,
-  "scan_block": 26459612,
-  "pool_balance_wei": "735107202964273440969",
+  "scan_block": 26583455,
+  "pool_balance_wei": "734650290718382288700",
   "excluded_recipients": 132,
-  "total_wei": "734701103138178003191",
+  "total_wei": "734259641506421363276",
   "balances": [
     {
       "address": "0x24bbf0da71ae2596a3f40377a9190d245643fc1b",
@@ -2892,10 +2892,10 @@
     },
     {
       "address": "0xf56cf4c83ec0384d29e7aa2562c6be1aa1d5cb92",
-      "balance_wei": "207670218745140930",
+      "balance_wei": "0",
       "oxo_allocation_wei": "207670218745140930",
-      "claimed": false,
-      "balance_eth": 0.20767021874514094
+      "claimed": true,
+      "balance_eth": 0.0
     },
     {
       "address": "0x9a1d9f6bf2954558ef9a9604add74ede0f0db73a",
@@ -4712,10 +4712,10 @@
     },
     {
       "address": "0x1098c4ae9a143f539f829d320eaa8189a15ce4d2",
-      "balance_wei": "143805062493261170",
+      "balance_wei": "2493261150",
       "oxo_allocation_wei": "225614768651809600",
       "claimed": false,
-      "balance_eth": 0.14380506249326117
+      "balance_eth": 2.49326115e-09
     },
     {
       "address": "0xb1ac76c7ce431a19f12112fe76feb0f8f35ca972",
@@ -13553,10 +13553,10 @@
     },
     {
       "address": "0xc67b432367284fb08084479a8056a46106e3ff40",
-      "balance_wei": "60648847705020340",
+      "balance_wei": "0",
       "oxo_allocation_wei": "60648847705020340",
-      "claimed": false,
-      "balance_eth": 0.06064884770502033
+      "claimed": true,
+      "balance_eth": 0.0
     },
     {
       "address": "0x0764e5ed28b6288aa487ce19e6f20ffa7a184405",
@@ -46488,10 +46488,10 @@
     },
     {
       "address": "0x29a1273836b2026163ece2cf308176bebbcbbacd",
-      "balance_wei": "19458431110012640",
+      "balance_wei": "0",
       "oxo_allocation_wei": "19458431110012640",
-      "claimed": false,
-      "balance_eth": 0.01945843111001264
+      "claimed": true,
+      "balance_eth": 0.0
     },
     {
       "address": "0x599bc005bf73099c96936c5eb93b699d4deba9bc",
@@ -107136,10 +107136,10 @@
     },
     {
       "address": "0x70adc55fe2af2f1c74b9f6a64d07cc1a1e85e4b4",
-      "balance_wei": "7006287308737937",
+      "balance_wei": "0",
       "oxo_allocation_wei": "7006287308737937",
-      "claimed": false,
-      "balance_eth": 0.007006287308737937
+      "claimed": true,
+      "balance_eth": 0.0
     },
     {
       "address": "0xe2a0296a218e201001ce6f4828958e28102c4e5c",
@@ -184605,10 +184605,10 @@
     },
     {
       "address": "0x10fa5b3af3fc9d8c0f564929e487e640848e4154",
-      "balance_wei": "2872786887728048",
+      "balance_wei": "0",
       "oxo_allocation_wei": "2872786887728048",
-      "claimed": false,
-      "balance_eth": 0.002872786887728048
+      "claimed": true,
+      "balance_eth": 0.0
     },
     {
       "address": "0xabedb37845230c801073aa2b9636bd7bfa7ba4d1",
@@ -494893,5 +494893,5 @@
       "balance_eth": 1e-18
     }
   ],
-  "last_event_refresh": "2026-11-22 10:23:07 UTC"
+  "last_event_refresh": "2026-12-18 00:23:39 UTC"
 }

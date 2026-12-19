@@ -1,17 +1,17 @@
 {
   "contract": "0xA2F987A546D4CD1c607Ee8141276876C26b72Bdf",
   "balance_source": "eth",
-  "contract_eth_balance": 739.99363027,
-  "total_eth_in_balances": 152.89852689,
-  "addresses_with_balance": 288,
-  "coverage_pct": 20.66,
-  "scan_date": "2026-11-20 23:46:20 UTC",
+  "contract_eth_balance": 740.94126685,
+  "total_eth_in_balances": 152.89783189,
+  "addresses_with_balance": 287,
+  "coverage_pct": 20.64,
+  "scan_date": "2026-12-08 06:09:51 UTC",
   "description": "bETH (bonded ETH) holders on Ethereum for the Lido AnchorVault, redeemable 1:1 for stETH via withdraw(beth, version, recipient) \u2014 no approval needed (vault holds the bETH burner role). Amounts are stETH-denominated (~1:1 with ETH). Non-claimable holders (Wormhole bridge, exchanges, other contracts) are excluded.",
   "meta": {
     "token_checked": "0x707F9118e33A9B8998beA41dd0d46f38bb963FC8",
     "payout_token": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
-    "vault_steth_balance": 739.99363,
-    "beth_total_supply": 1005.3873300396951,
+    "vault_steth_balance": 740.941267,
+    "beth_total_supply": 1005.3866350396952,
     "claim_function": "withdraw(uint256,uint256,address)"
   },
   "balances": [
@@ -1319,11 +1319,6 @@
       "address": "0x360c18938305a47d3617ffea5a7757c5834bc611",
       "balance_wei": "702000000000000",
       "balance_eth": 0.000702
-    },
-    {
-      "address": "0x3b7dd781eaecbba00ac3e6fe73d914f899a71547",
-      "balance_wei": "695000000000000",
-      "balance_eth": 0.000695
     },
     {
       "address": "0x704d312f696d7237b50d1f3534a24004d99f18f1",

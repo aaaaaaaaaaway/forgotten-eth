@@ -1,10 +1,10 @@
 {
   "contract": "0x058a144951e062fc14f310057d2fd9ef0cf5095b",
   "balance_source": "eth",
-  "contract_eth_balance": 3.678838,
-  "total_eth_in_balances": 4.592438,
-  "addresses_with_balance": 159,
-  "coverage_pct": 124.83,
+  "contract_eth_balance": 3.62907,
+  "total_eth_in_balances": 4.542673,
+  "addresses_with_balance": 158,
+  "coverage_pct": 125.17,
   "scan_date": "2026-03-19 21:23:48 UTC",
   "description": "ETH balances in defunct HourglassX contract",
   "distribution": {
@@ -25,8 +25,8 @@
       "total_eth": 1.607588
     },
     "0.01-0.1 ETH": {
-      "count": 26,
-      "total_eth": 1.035416
+      "count": 25,
+      "total_eth": 0.985652
     },
     "<0.01 ETH": {
       "count": 124,
@@ -35,7 +35,7 @@
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 370,
-  "last_event_refresh": "2026-11-20 23:47:11 UTC",
+  "last_event_refresh": "2026-12-11 21:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -149,8 +149,9 @@
     {
       "rank": 19,
       "address": "0x28a8af9d57327c528faf90aca6342d7ed2c9f4af",
-      "balance_wei": "49764351732839760",
-      "balance_eth": 0.04976435173283976
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 20,

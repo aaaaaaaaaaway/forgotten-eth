@@ -1,9 +1,9 @@
 {
   "contract": "0x50cb61afa3f023d17276dcfb35abf85c710d1cff",
   "balance_source": "eth",
-  "contract_eth_balance": 71.896463,
-  "total_eth_in_balances": 71.740829,
-  "addresses_with_balance": 158,
+  "contract_eth_balance": 71.874063,
+  "total_eth_in_balances": 71.718429,
+  "addresses_with_balance": 157,
   "coverage_pct": 99.78,
   "scan_date": "2026-08-30 01:44:02 UTC",
   "description": "ETH balances in defunct Ethfinex Trustless v2 contract",
@@ -25,8 +25,8 @@
       "total_eth": 11.493018
     },
     "0.01-0.1 ETH": {
-      "count": 37,
-      "total_eth": 1.381987
+      "count": 36,
+      "total_eth": 1.359587
     },
     "<0.01 ETH": {
       "count": 79,
@@ -576,10 +576,11 @@
     {
       "rank": 68,
       "address": "0xb424704c8b5048c3b8a81f930d98da63e4eaace0",
-      "balance_wei": "22400000000000000",
-      "balance_eth": 0.0224,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "last_tx_date": "2019-12",
-      "last_tx_hash": "0x527dd9b02eddf03b09069d2659ec63c9ed47ab5857eda8ed3c64d7395f621bce"
+      "last_tx_hash": "0x527dd9b02eddf03b09069d2659ec63c9ed47ab5857eda8ed3c64d7395f621bce",
+      "claimed": true
     },
     {
       "rank": 69,
@@ -1319,5 +1320,5 @@
       "last_tx_hash": "0xfc68fe21aa33dace4bf303c625a43d60526b59cf2df8bb619c7f92f0a5223787"
     }
   ],
-  "last_event_refresh": "2026-09-30 17:23:07 UTC"
+  "last_event_refresh": "2026-12-06 09:23:05 UTC"
 }

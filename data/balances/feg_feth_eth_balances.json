@@ -1,10 +1,10 @@
 {
   "contract": "0xf786c34106762ab4eeb45a51b42a62470e9d5332",
   "balance_source": "token",
-  "contract_eth_balance": 386.692247,
-  "total_eth_in_balances": 34.405328,
-  "addresses_with_balance": 3956,
-  "coverage_pct": 8.9,
+  "contract_eth_balance": 386.613054,
+  "total_eth_in_balances": 34.326135,
+  "addresses_with_balance": 3955,
+  "coverage_pct": 8.88,
   "scan_date": "2026-09-09 16:12:38 UTC",
   "description": "FEG Wrapped ETH. Holders call withdraw(amt) for 99% of their balance as ETH (1% reflection fee). Contract eth_getBalance over-states user-claimable by ~7× because feesAccrued (0.9% of every deposit + 7/8 of every withdraw fee + voluntary burns) is permanently stranded by design — no function exists to redeem it.",
   "meta": {
@@ -584,10 +584,11 @@
     },
     {
       "address": "0xf29a323a0704a8f436631f29cbffd2a3aa314a05",
-      "balance_wei": "79192473273076787",
-      "balance_eth": 0.07919247327307678,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "fETH_balance_wei": "79992397245532109",
-      "rank": 82
+      "rank": 82,
+      "claimed": true
     },
     {
       "address": "0x4c0cc4c4e7a2419bfb30ec750c2a341df9b4f7f8",
@@ -27945,5 +27946,5 @@
       "rank": 3989
     }
   ],
-  "last_event_refresh": "2026-11-13 06:23:06 UTC"
+  "last_event_refresh": "2026-12-13 15:23:07 UTC"
 }

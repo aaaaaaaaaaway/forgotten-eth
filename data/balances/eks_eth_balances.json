@@ -1,9 +1,9 @@
 {
   "contract": "0xe01e2a3ceafa8233021fc759e5a69863558326b6",
   "balance_source": "eth",
-  "contract_eth_balance": 82.850437,
-  "total_eth_in_balances": 74.671238,
-  "addresses_with_balance": 344,
+  "contract_eth_balance": 82.850403,
+  "total_eth_in_balances": 74.671204,
+  "addresses_with_balance": 343,
   "coverage_pct": 90.13,
   "scan_date": "2026-09-09 16:11:49 UTC",
   "description": "EKS holders can call exit() to sell remaining tokens and withdraw accrued dividends.",
@@ -2925,12 +2925,13 @@
     },
     {
       "address": "0x45af11bc741dac67b3e03a3db498e122ad4e0235",
-      "balance_wei": "33546295745198",
-      "balance_eth": 0.000033546295745198,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "token_balance_wei": "29290987455312",
       "dividend_wei": "7184407035417",
       "sale_wei": "26361888709781",
-      "rank": 325
+      "rank": 325,
+      "claimed": true
     },
     {
       "address": "0x7d86e38f51951396045ad3d7b1c726c1f3b8c487",
@@ -3185,5 +3186,5 @@
       "rank": 353
     }
   ],
-  "last_event_refresh": "2026-11-04 23:45:51 UTC"
+  "last_event_refresh": "2026-12-19 03:23:07 UTC"
 }

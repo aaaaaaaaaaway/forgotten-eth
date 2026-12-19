@@ -1,49 +1,29 @@
 {
   "contract": "0x1a26ef6575b7bbb864d984d9255c069f6c361a14",
   "balance_source": "token",
-  "contract_eth_balance": 14.398824,
-  "total_eth_in_balances": 14.394735,
+  "contract_eth_balance": 14.39636585,
+  "total_eth_in_balances": 14.39473512,
   "addresses_with_balance": 143,
-  "coverage_pct": 99.97,
-  "scan_date": "2026-11-20 23:33:26 UTC",
+  "coverage_pct": 99.99,
+  "scan_date": "2026-12-08 05:38:45 UTC",
   "description": "Boba Network L1 liquidity pool (retired fast bridge), ETH pool. Each row is an LP's principal (withdrawLiquidity) plus accrued fee reward (withdrawReward), two separate calls. The pool holds less ETH than it owes in total; the operator's own position is not listed and absorbs that shortfall first, so the listed amounts can all be paid together. Positions under 0.0001 ETH are not listed.",
   "distribution": {
-    ">=100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "10-100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "1-10 ETH": {
-      "count": 4,
-      "total_eth": 6.141636
-    },
-    "0.1-1 ETH": {
-      "count": 26,
-      "total_eth": 7.358365
-    },
-    "0.01-0.1 ETH": {
-      "count": 21,
-      "total_eth": 0.702108
-    },
-    "<0.01 ETH": {
-      "count": 92,
-      "total_eth": 0.192623
-    }
+    ">0.001 ETH": 99,
+    ">0.01 ETH": 51,
+    ">0.1 ETH": 30,
+    ">1 ETH": 4
   },
   "meta": {
-    "block": 26459616,
+    "block": 26583459,
     "implementation": "0xd24484926f1d130778b9ebd7ec594548b2d53cb1",
     "owner": "0x1f2414d0af8741bc822dbc2f88069c2b2907a840",
     "proxy_owner": "0x1f2414d0af8741bc822dbc2f88069c2b2907a840",
     "safe_gas_stipend": 2300,
     "lp_addresses_scanned": 313,
-    "pool_eth_wei": "111916669565961269920",
+    "pool_eth_wei": "111911925368641719920",
     "total_lp_principal_wei": "112529601813005800000",
-    "total_pending_reward_wei": "3589330799853677980",
-    "total_liabilities_wei": "116118932612859477980",
+    "total_pending_reward_wei": "3584586602534127980",
+    "total_liabilities_wei": "116114188415539927980",
     "pool_shortfall_wei": "4202263046898208060",
     "acc_user_reward_per_share": "95375889622",
     "operator_addresses": [
@@ -54,17 +34,15 @@
     "operator_reward_wei": "1717822565300000000",
     "operator_payable_after_users_wei": "97515559518401791940",
     "operator_unfunded_wei": "4202263046898208060",
-    "users_owed_wei": "14401110047559477980",
+    "users_owed_wei": "14396365850239927980",
     "users_unfunded_wei": "0",
-    "excluded_unpayable_count": 3,
-    "excluded_unpayable_wei": "2539403938230000",
+    "excluded_unpayable_count": 2,
+    "excluded_unpayable_wei": "81412083300000",
     "excluded_unpayable_addresses": [
-      "0x08a4a33464650dbba1fbbfe01ee917695cd3d9fe",
       "0x1faf1711214836181ffa74b0c810344adb5aeaea",
       "0x4ba67f6a888943997c6c8cd2e6942e880bf4f86a"
     ],
     "excluded_unpayable_reasons": {
-      "0x08a4a33464650dbba1fbbfe01ee917695cd3d9fe": "withdrawReward: execution reverted Failed to send Ether",
       "0x1faf1711214836181ffa74b0c810344adb5aeaea": "withdrawReward: execution reverted Failed to send Ether",
       "0x4ba67f6a888943997c6c8cd2e6942e880bf4f86a": "withdrawReward: execution reverted Failed to send Ether"
     },
@@ -676,14 +654,6 @@
       "reward_wei": "1870431147000000"
     },
     {
-      "address": "0x112369b5b5429899469b895e16237ae473c40d68",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "lp_amount_wei": "0",
-      "reward_wei": "1827972298620000",
-      "claimed": true
-    },
-    {
       "address": "0x839377bb58f4512767afc63b05e12c927712fe49",
       "balance_wei": "1800682420000000",
       "balance_eth": 0.00180068242,
@@ -901,14 +871,6 @@
       "reward_wei": "458565068500000"
     },
     {
-      "address": "0xe262ae584d91f7473c4a9a67d37626005f800d2f",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "lp_amount_wei": "0",
-      "reward_wei": "458233166000000",
-      "claimed": true
-    },
-    {
       "address": "0xe84eaa1529b2776341085561b11dc06d7551bd29",
       "balance_wei": "446363034000000",
       "balance_eth": 0.000446363034,
@@ -1090,6 +1052,5 @@
       "lp_amount_wei": "0",
       "reward_wei": "111118884000000"
     }
-  ],
-  "last_event_refresh": "2026-11-26 16:23:06 UTC"
+  ]
 }

@@ -1,14 +1,14 @@
 {
   "contract": "0x02c133b9fbffb8d2e8cb7b7a94c7c880b331c720",
   "balance_source": "token",
-  "scan_date": "2026-11-20 23:32:34 UTC",
+  "scan_date": "2026-12-08 05:37:53 UTC",
   "contract_eth_balance": 0,
   "total_eth_in_balances": 0,
   "contract_token_balances": {
     "USDC": "942430141311"
   },
-  "addresses_with_balance": 120,
-  "coverage_pct": 100.0,
+  "addresses_with_balance": 0,
+  "coverage_pct": 100,
   "balances": [
     {
       "address": "0x8d6845e3778a9a888b7e1ce1fc368101073290af",
@@ -488,7 +488,8 @@
       "unclaimed_pwrd_raw": "5300997404000000000000",
       "token_balances": {
         "USDC": "5300997404"
-      }
+      },
+      "claimed": true
     },
     {
       "address": "0xa019a71f73922f5170031f99efc37f31d3020f0b",
@@ -2519,7 +2520,8 @@
     "contract_pwrd_balance_raw": "986979800966166970695866",
     "redeem_handler": "0xd4139e090e43ff77172d9dd8ba449d2a9683790d",
     "denomination": "USDC at 1:1 (PWRD is a USD stablecoin redeemable ~1.0 USDC via Gro's withdraw handler). USDC_raw = unclaimed_PWRD_raw / 1e12.",
-    "note": "2-step recovery: (1) claim PWRD from the vestor \u2014 initialClaim(proof, amount) for never-claimed, claim() for partial; vesting ended 2024-05-31 so the full remaining allocation pays out in one tx. (2) optionally redeem PWRD \u2192 USDC via the Gro withdraw handler (still live)."
+    "note": "2-step recovery: (1) claim PWRD from the vestor — initialClaim(proof, amount) for never-claimed, claim() for partial; vesting ended 2024-05-31 so the full remaining allocation pays out in one tx. (2) optionally redeem PWRD → USDC via the Gro withdraw handler (still live)."
   },
-  "description": "Gro Protocol UST-compensation vesting. Addresses affected by the May-2022 UST/Terra depeg were compensated in PWRD (Gro's USD stablecoin) on a 2-year merkle vesting schedule that ended 2024-05-31. Everyone can now claim their full remaining allocation. PWRD is redeemable ~1:1 to USDC, which is what the v2 hero counter tracks here."
+  "description": "Gro Protocol UST-compensation vesting. Addresses affected by the May-2022 UST/Terra depeg were compensated in PWRD (Gro's USD stablecoin) on a 2-year merkle vesting schedule that ended 2024-05-31. Everyone can now claim their full remaining allocation. PWRD is redeemable ~1:1 to USDC, which is what the v2 hero counter tracks here.",
+  "last_event_refresh": "2026-12-14 03:23:06 UTC"
 }

@@ -1,16 +1,16 @@
 {
   "contract": "0xbb7be7cc5abb65d3a29d7982236481ddf4f10b09",
   "balance_source": "token",
-  "contract_eth_balance": 20.60377554,
-  "total_eth_in_balances": 5.53476273,
-  "addresses_with_balance": 17,
-  "coverage_pct": 26.86,
+  "contract_eth_balance": 20.553776,
+  "total_eth_in_balances": 5.484763,
+  "addresses_with_balance": 16,
+  "coverage_pct": 26.68,
   "scan_date": "2026-09-09 16:12:39 UTC",
-  "description": "MicroETH (\u03bcETH) wrapper at 1:1e-6 ratio. Holders call withdraw(uint256 ueth) to burn \u03bcETH for ETH. Note: contract holders without payable receive() will revert because withdraw uses transfer (2300 gas).",
+  "description": "MicroETH (μETH) wrapper at 1:1e-6 ratio. Holders call withdraw(uint256 ueth) to burn μETH for ETH. Note: contract holders without payable receive() will revert because withdraw uses transfer (2300 gas).",
   "meta": {
     "candidate_source": "Transfer event participants",
     "skipped_contract_holders": 23,
-    "ratio_note": "balance_eth = balanceOf / 1e6 (\u03bcETH\u2192ETH conversion)"
+    "ratio_note": "balance_eth = balanceOf / 1e6 (μETH→ETH conversion)"
   },
   "balances": [
     {
@@ -50,10 +50,11 @@
     },
     {
       "address": "0xf7463e7335033586683ac1f3df3080a0b38babe9",
-      "balance_wei": "50000000000000000",
-      "balance_eth": 0.05,
+      "balance_wei": "0",
+      "balance_eth": 0,
       "ueth_balance_wei": "50000000000000000000000",
-      "rank": 6
+      "rank": 6,
+      "claimed": true
     },
     {
       "address": "0xb4e1f7f8003bfe8c9ea39a8637106f50dbb80add",
@@ -132,5 +133,6 @@
       "ueth_balance_wei": "585747896738",
       "rank": 17
     }
-  ]
+  ],
+  "last_event_refresh": "2026-12-15 06:23:06 UTC"
 }

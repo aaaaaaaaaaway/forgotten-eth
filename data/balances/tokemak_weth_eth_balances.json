@@ -5,7 +5,7 @@
   "total_eth_in_balances": 274.13620155,
   "addresses_with_balance": 369,
   "coverage_pct": 99.99,
-  "scan_date": "2026-11-20 23:32:34 UTC",
+  "scan_date": "2026-12-08 05:37:53 UTC",
   "distribution": {
     ">=10 ETH": 4,
     "1-10 ETH": 41,
@@ -15,10 +15,10 @@
   },
   "meta": {
     "manager": "0xa86e412109f77c45a3bc1c5870b880492fb86a14",
-    "current_cycle": 448,
+    "current_cycle": 450,
     "weth_address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-    "ready_to_withdraw_count": 92,
-    "ready_to_withdraw_eth": 92.130278,
+    "ready_to_withdraw_count": 94,
+    "ready_to_withdraw_eth": 92.186818,
     "note": "Tokemak v1 EthPool (tWETH reactor). 2-step withdraw: requestWithdrawal(amount) then withdraw(amount, false) after manager rolls cycles (~weekly). Holders with `ready: true` have a pending request that has matured and can call step 2 immediately. Manager: 0xa86e412109f77c45a3bc1c5870b880492fb86a14."
   },
   "balances": [
@@ -1282,6 +1282,10 @@
       "address": "0xa195b6f054ebfab32279fb6a78a80eeeb26eef3e",
       "balance_wei": "51539344500000000",
       "balance_eth": 0.05153934,
+      "pending_min_cycle": 450,
+      "pending_amount_wei": "51539344500000000",
+      "pending_amount_eth": 0.05153934,
+      "ready": true,
       "rank": 175
     },
     {
@@ -2136,6 +2140,10 @@
       "address": "0x6c7e7fbfa69f4b5a5ade1c27bc74fa4290a3b8a3",
       "balance_wei": "5000000000000000",
       "balance_eth": 0.005,
+      "pending_min_cycle": 449,
+      "pending_amount_wei": "5000000000000000",
+      "pending_amount_eth": 0.005,
+      "ready": true,
       "rank": 300
     },
     {

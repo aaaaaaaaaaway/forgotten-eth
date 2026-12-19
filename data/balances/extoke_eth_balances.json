@@ -1,9 +1,9 @@
 {
   "contract": "0x97c9e0eccc27efef7330e89a8c9414623ba2ee0f",
   "balance_source": "eth",
-  "contract_eth_balance": 0.905276,
-  "total_eth_in_balances": 0.904276,
-  "addresses_with_balance": 82,
+  "contract_eth_balance": 0.90447,
+  "total_eth_in_balances": 0.90347,
+  "addresses_with_balance": 81,
   "coverage_pct": 99.89,
   "scan_date": "2026-08-30 01:43:11 UTC",
   "description": "ETH balances in defunct ExToke contract",
@@ -29,8 +29,8 @@
       "total_eth": 0.302355
     },
     "<0.01 ETH": {
-      "count": 67,
-      "total_eth": 0.093543
+      "count": 66,
+      "total_eth": 0.092737
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
@@ -315,8 +315,9 @@
     {
       "rank": 47,
       "address": "0xcaf30aef51f28fdab9e0c6dd77299b67dfca823b",
-      "balance_wei": "805600008000000",
-      "balance_eth": 0.000805600008
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 48,
@@ -536,5 +537,5 @@
       "balance_eth": 1e-17
     }
   ],
-  "last_event_refresh": "2026-11-25 06:10:19 UTC"
+  "last_event_refresh": "2026-12-17 04:23:07 UTC"
 }

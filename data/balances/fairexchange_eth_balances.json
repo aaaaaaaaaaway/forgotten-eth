@@ -4,31 +4,44 @@
   "token_checked": "0x0000000000000000000000000000000000000000",
   "description": "ETH balances in defunct FairExchange contract",
   "scan_date": "2026-03-19 21:23:55 UTC",
-  "contract_eth_balance": "4.06152573893944488",
+  "contract_eth_balance": 3.552718,
   "total_addresses_scanned": 556,
-  "addresses_with_balance": 129,
-  "total_eth_in_balances": 1.4808067649225567,
-  "coverage_pct": 36.46,
+  "addresses_with_balance": 128,
+  "total_eth_in_balances": 1.072734,
+  "coverage_pct": 30.19,
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "1-10 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "0.1-1 ETH": {
-      "count": 3,
-      "total_eth": 1.1370589527344246
+      "count": 2,
+      "total_eth": 0.728986
     },
     "0.01-0.1 ETH": {
       "count": 9,
-      "total_eth": 0.3128187047288991
+      "total_eth": 0.312818
     },
     "<0.01 ETH": {
       "count": 117,
-      "total_eth": 0.030929107459233253
+      "total_eth": 0.030925
     }
   },
   "balances": [
     {
       "rank": 1,
       "address": "0x861daea6d72e3fd3a0defa9707858c995a30d199",
-      "balance_wei": "408072733818252412",
-      "balance_eth": "0.408072733818252431"
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 2,
@@ -798,5 +811,6 @@
       "balance_wei": "1781771064",
       "balance_eth": "0.000000001781771064"
     }
-  ]
+  ],
+  "last_event_refresh": "2026-12-15 04:23:05 UTC"
 }

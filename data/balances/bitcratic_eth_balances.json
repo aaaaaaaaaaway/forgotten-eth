@@ -1,9 +1,9 @@
 {
   "contract": "0x3c020e014069df790d4f4e63fd297ba4e1c8e51f",
   "balance_source": "eth",
-  "contract_eth_balance": 29.849024,
-  "total_eth_in_balances": 29.848097,
-  "addresses_with_balance": 1149,
+  "contract_eth_balance": 29.848984,
+  "total_eth_in_balances": 29.848058,
+  "addresses_with_balance": 1148,
   "coverage_pct": 100,
   "scan_date": "2026-09-20 01:43:05 UTC",
   "description": "ETH balances in defunct Bitcratic contract",
@@ -29,13 +29,13 @@
       "total_eth": 7.334707
     },
     "<0.01 ETH": {
-      "count": 881,
-      "total_eth": 1.111212
+      "count": 880,
+      "total_eth": 1.111171
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 4037,
-  "last_event_refresh": "2026-11-27 12:17:40 UTC",
+  "last_event_refresh": "2026-12-19 01:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -5473,8 +5473,9 @@
     {
       "rank": 903,
       "address": "0x34e941e82d0f281e80a72125dbf7070843c4fb19",
-      "balance_wei": "39876383212043",
-      "balance_eth": 0.000039876383212043
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 904,

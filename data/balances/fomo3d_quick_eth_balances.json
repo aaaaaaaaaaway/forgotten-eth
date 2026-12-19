@@ -1,9 +1,9 @@
 {
   "contract": "0x4e8ecf79ade5e2c49b9e30d795517a81e0bf00b8",
   "balance_source": "eth",
-  "contract_eth_balance": 83.65307,
-  "total_eth_in_balances": 75.539086,
-  "addresses_with_balance": 1789,
+  "contract_eth_balance": 83.65301,
+  "total_eth_in_balances": 75.539026,
+  "addresses_with_balance": 1788,
   "coverage_pct": 90.3,
   "scan_date": "2026-09-20 01:43:10 UTC",
   "description": "ETH balances in defunct Fomo3D Quick contract",
@@ -29,13 +29,13 @@
       "total_eth": 18.069602
     },
     "<0.01 ETH": {
-      "count": 1194,
-      "total_eth": 2.795404
+      "count": 1193,
+      "total_eth": 2.795344
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 5329,
-  "last_event_refresh": "2026-12-01 10:23:06 UTC",
+  "last_event_refresh": "2026-12-17 01:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -10418,8 +10418,9 @@
     {
       "rank": 1725,
       "address": "0x25d8670ba575b9122670a902fab52aa14aebf8be",
-      "balance_wei": "60000000000011",
-      "balance_eth": 0.000060000000000011
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 1726,

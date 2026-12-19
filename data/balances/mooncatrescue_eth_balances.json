@@ -1,11 +1,11 @@
 {
   "contract": "0x60cd862c9c687a9de49aecdc3a99b74a4fc54ab6",
   "balance_source": "token",
-  "contract_eth_balance": 232.88147909,
-  "total_eth_in_balances": 232.881479,
-  "addresses_with_balance": 573,
+  "contract_eth_balance": 232.77147909,
+  "total_eth_in_balances": 232.77147908,
+  "addresses_with_balance": 589,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-20 23:32:31 UTC",
+  "scan_date": "2026-12-08 05:37:51 UTC",
   "description": "ETH balances in defunct MoonCatRescue contract",
   "distribution": {
     ">=100 ETH": {
@@ -22,20 +22,20 @@
     },
     "0.1-1 ETH": {
       "count": 87,
-      "total_eth": 22.67801
+      "total_eth": 22.568010000000026
     },
     "0.01-0.1 ETH": {
       "count": 176,
-      "total_eth": 3.888375
+      "total_eth": 3.8883752499999873
     },
     "<0.01 ETH": {
-      "count": 271,
-      "total_eth": 0.499773
+      "count": 287,
+      "total_eth": 0.4997738299999997
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 6521,
-  "last_event_refresh": "2026-11-26 10:23:06 UTC",
+  "last_event_refresh": "2026-12-04 06:23:32 UTC",
   "balances": [
     {
       "rank": 1,
@@ -968,24 +968,6 @@
       "rank": 75
     },
     {
-      "address": "0x603de400427109449691363c45acb89f02ebbb21",
-      "balance_wei": "240000000000000000",
-      "balance_eth": 0.24,
-      "adoption_requests": [
-        {
-          "catId": "0xff1f000ca7",
-          "price_wei": "20000000000000000",
-          "price_eth": 0.02
-        },
-        {
-          "catId": "0x00cd6a5c05",
-          "price_wei": "110000000000000000",
-          "price_eth": 0.11
-        }
-      ],
-      "rank": 76
-    },
-    {
       "address": "0xbe0bfa8da7f0602bcfe24c72e5e265ae204f5983",
       "balance_wei": "202000000000000000",
       "balance_eth": 0.202,
@@ -1056,37 +1038,37 @@
           "price_eth": 0.02
         }
       ],
-      "rank": 77
+      "rank": 76
     },
     {
       "address": "0x041d8fb41141d0a4caca8b32e483f6e96c0c0bc6",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2,
-      "rank": 78
+      "rank": 77
     },
     {
       "address": "0x8e802c0a046ffa1b81100d46b303d1a0e7e9108d",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2,
-      "rank": 79
+      "rank": 78
     },
     {
       "address": "0x8cd3bec93d81f900f4faef7f40259d392b616a7e",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2,
-      "rank": 80
+      "rank": 79
     },
     {
       "address": "0xb152da0a5c8f0467bd286f9dec7a80eb5b72338b",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2,
-      "rank": 81
+      "rank": 80
     },
     {
       "address": "0xd6cb43260cbf2a4eeb78bf14937c45e295ead583",
       "balance_wei": "200000000000000000",
       "balance_eth": 0.2,
-      "rank": 82
+      "rank": 81
     },
     {
       "address": "0x31400d4673f4176df400424fef2b37ff4d9058d0",
@@ -1099,7 +1081,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 83
+      "rank": 82
     },
     {
       "address": "0xd2498b4dc8402789736f7c94caf969ea65badfa2",
@@ -1112,7 +1094,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 84
+      "rank": 83
     },
     {
       "address": "0x935dcbcb209311a7f09489804a6fc6158517c8ab",
@@ -1125,7 +1107,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 85
+      "rank": 84
     },
     {
       "address": "0x1393e04c698a8ee0bc5bfbf3c8b79669744c545e",
@@ -1138,7 +1120,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 86
+      "rank": 85
     },
     {
       "address": "0x1fdc57d80403ad9587666763d168affdfbc60279",
@@ -1151,7 +1133,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 87
+      "rank": 86
     },
     {
       "address": "0x298275fc2fc6fdfd364bb7519618a02c605fddff",
@@ -1164,7 +1146,7 @@
           "price_eth": 0.2
         }
       ],
-      "rank": 88
+      "rank": 87
     },
     {
       "address": "0x8fa05c885c88ac966c32511983f40d7364032ac7",
@@ -1187,18 +1169,36 @@
           "price_eth": 0.15
         }
       ],
-      "rank": 89
+      "rank": 88
     },
     {
       "address": "0xf48178ebdfbab8400bb22156f1171c39745d138c",
       "balance_wei": "150000000000000000",
       "balance_eth": 0.15,
-      "rank": 90
+      "rank": 89
     },
     {
       "address": "0x3e415cbd89d9c5f0e7476e0f3e7dfe984d0f9fef",
       "balance_wei": "149000000000000000",
       "balance_eth": 0.149,
+      "rank": 90
+    },
+    {
+      "address": "0x603de400427109449691363c45acb89f02ebbb21",
+      "balance_wei": "130000000000000000",
+      "balance_eth": 0.13,
+      "adoption_requests": [
+        {
+          "catId": "0xff1f000ca7",
+          "price_wei": "20000000000000000",
+          "price_eth": 0.02
+        },
+        {
+          "catId": "0x00cd6a5c05",
+          "price_wei": "110000000000000000",
+          "price_eth": 0.11
+        }
+      ],
       "rank": 91
     },
     {

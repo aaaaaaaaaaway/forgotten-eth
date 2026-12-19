@@ -1,9 +1,9 @@
 {
   "contract": "0x373c55c277b866a69dc047cad488154ab9759466",
   "balance_source": "eth",
-  "contract_eth_balance": 97.273415,
-  "total_eth_in_balances": 97.273221,
-  "addresses_with_balance": 262,
+  "contract_eth_balance": 97.268415,
+  "total_eth_in_balances": 97.268221,
+  "addresses_with_balance": 261,
   "coverage_pct": 100,
   "scan_date": "2026-03-17 06:05:51 UTC",
   "description": "ETH balances in defunct EtherDelta (Dec 2016) contract",
@@ -29,13 +29,13 @@
       "total_eth": 2.608538
     },
     "<0.01 ETH": {
-      "count": 141,
-      "total_eth": 0.107846
+      "count": 140,
+      "total_eth": 0.102847
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 571,
-  "last_event_refresh": "2026-10-28 20:23:06 UTC",
+  "last_event_refresh": "2026-12-07 22:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -818,8 +818,9 @@
     {
       "rank": 131,
       "address": "0xe5ca118adc7a1e700e6695bafcdf85cb8fa48947",
-      "balance_wei": "5000000000000000",
-      "balance_eth": 0.005
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 132,

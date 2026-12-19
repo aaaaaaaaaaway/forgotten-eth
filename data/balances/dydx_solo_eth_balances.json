@@ -2,9 +2,9 @@
   "contract": "0x1E0447b19BB6EcFdAe1e4AE1694b0C3659614e4e",
   "balance_source": "token",
   "contract_eth_balance": 1692.68707138,
-  "total_eth_in_balances": 1601.228786,
-  "addresses_with_balance": 16187,
-  "coverage_pct": 94.6,
+  "total_eth_in_balances": 1600.958729,
+  "addresses_with_balance": 16182,
+  "coverage_pct": 94.58,
   "scan_date": "2026-08-06 11:26:53 UTC",
   "description": "dYdX's original Solo Margin lending and margin-trading contract. The v1/v2 web app was retired when dYdX moved to StarkEx and then to its own chain, but Solo itself was never wound down: it still holds the WETH, USDC and DAI its suppliers deposited, and every balance remains withdrawable by its owner. Positions are held in numbered sub-accounts rather than against a plain address, so a single wallet may have several separate balances to claim.",
   "meta": {
@@ -30448,8 +30448,8 @@
     },
     {
       "address": "0x31406306ae919c1ad28946b1095f75defed0df98",
-      "balance_eth": 0.10002232534791981,
-      "balance_wei": "100022325347919812",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -30458,7 +30458,8 @@
           "amount": 0.10002232534791981,
           "amount_raw": "100022325347919812"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x48a8cfd29982a6f39df7c792b40ac8968f334c20",
@@ -31668,8 +31669,8 @@
     },
     {
       "address": "0xb27223cc5739c69c91dad37e7552332f94f572c8",
-      "balance_eth": 0.10001841537848669,
-      "balance_wei": "100018415378486687",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -31678,7 +31679,8 @@
           "amount": 0.10001841537848669,
           "amount_raw": "100018415378486687"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x5aea26fcbb87917603cdf4620341cc9c07ce984d",
@@ -46781,8 +46783,8 @@
     },
     {
       "address": "0x3da7402ec78e72923f2e0346f421deec60418779",
-      "balance_eth": 0.05001120870356353,
-      "balance_wei": "50011208703563529",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "78249916358380492593314239409032173911741268194868200833150293576330928686520",
@@ -46791,7 +46793,8 @@
           "amount": 0.05001120870356353,
           "amount_raw": "50011208703563529"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x0583db80238eba6a17439c54dc8b2bcd399e8cf9",
@@ -92665,8 +92668,8 @@
     },
     {
       "address": "0x627cb90a46270b5cc9ffd1bc332a448b59c94a39",
-      "balance_eth": 0.010002390850803896,
-      "balance_wei": "10002390850803897",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -92675,7 +92678,8 @@
           "amount": 0.010002390850803898,
           "amount_raw": "10002390850803897"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xfcb7acc58df9931d948fbabd0e4421ac56fb7cf2",
@@ -93197,8 +93201,8 @@
     },
     {
       "address": "0x42854315d0665383904f8a2d92a772ddfadcb5bb",
-      "balance_eth": 0.010002387012850717,
-      "balance_wei": "10002387012850716",
+      "balance_eth": 0,
+      "balance_wei": "0",
       "dydx_accounts": [
         {
           "account_number": "0",
@@ -93207,7 +93211,8 @@
           "amount": 0.010002387012850717,
           "amount_raw": "10002387012850716"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x2f00a000c6c83429bf8f725e9c8c3e3f400a359c",
@@ -261767,7 +261772,8 @@
           "amount": 0.196151,
           "amount_raw": "196151"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x14b369e83cf6f3992b5f02b9fe1a1998820f2dc2",
@@ -318525,7 +318531,8 @@
           "amount": 111.198469,
           "amount_raw": "111198469"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0xabb53ba4e5b7207ed9cba559d0046091bec560fc",
@@ -375878,7 +375885,8 @@
           "amount": 534.1723487412584,
           "amount_raw": "534172348741258392729"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x432319a27219af85a99ea67c0622bc7b51ad9bc2",
@@ -379392,7 +379400,8 @@
           "amount": 4.646418731236015,
           "amount_raw": "4646418731236014768"
         }
-      ]
+      ],
+      "claimed": true
     },
     {
       "address": "0x4cce3e6fa21b7045531418b374a39dcda053d054",
@@ -448550,5 +448559,5 @@
       ]
     }
   ],
-  "last_event_refresh": "2026-12-02 07:23:07 UTC"
+  "last_event_refresh": "2026-12-18 04:23:06 UTC"
 }

@@ -1,37 +1,18 @@
 {
   "contract": "0x0b8d56c26d8cf16fe1bddf4967753503d974de06",
   "balance_source": "eth",
-  "contract_eth_balance": 40.818461,
-  "total_eth_in_balances": 18.385455,
+  "contract_eth_balance": 40.85593001,
+  "total_eth_in_balances": 18.3854551,
   "addresses_with_balance": 111,
-  "coverage_pct": 45.04,
-  "scan_date": "2026-11-20 23:33:33 UTC",
+  "coverage_pct": 45.0,
+  "scan_date": "2026-12-08 05:38:51 UTC",
   "description": "GavCoin 2015 bonding curve. refund(price, units) requires BOTH balance >= units AND receipt[price].units >= units. Each user may have multiple receipts at different prices from incremental buyins; this scan greedy-refunds price-descending against live balanceOf to compute the max claimable per address. Tokens that moved via transfer() leave receipts orphaned at the sender (receipt > balance, partly unrefundable) and unrefundable on the recipient (balance > 0, no receipt). Reconstructed via Buyin/Refund event replay from block 350000.",
   "distribution": {
-    ">=100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "10-100 ETH": {
-      "count": 0,
-      "total_eth": 0
-    },
-    "1-10 ETH": {
-      "count": 4,
-      "total_eth": 7.432594
-    },
-    "0.1-1 ETH": {
-      "count": 18,
-      "total_eth": 9.272184
-    },
-    "0.01-0.1 ETH": {
-      "count": 45,
-      "total_eth": 1.554114
-    },
-    "<0.01 ETH": {
-      "count": 44,
-      "total_eth": 0.126563
-    }
+    ">=10 ETH": 0,
+    "1-10 ETH": 4,
+    "0.1-1 ETH": 18,
+    "0.01-0.1 ETH": 45,
+    "<0.01 ETH": 44
   },
   "balances": [
     {
@@ -1126,26 +1107,6 @@
       "rank": 74
     },
     {
-      "address": "0x8f942338c828c42c56053a5fc3da6bc014ec69d2",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "token_balance": "300009",
-      "refund_breakdown": [
-        {
-          "price": "26000000000000000",
-          "units": "30769",
-          "wei": "799994000000000"
-        },
-        {
-          "price": "25000000000000000",
-          "units": "269240",
-          "wei": "6731000000000000"
-        }
-      ],
-      "rank": 75,
-      "claimed": true
-    },
-    {
       "address": "0x0079418d9dc201b95717806441698a949adb8fee",
       "balance_wei": "7000000000000000",
       "balance_eth": 0.007,
@@ -1157,7 +1118,7 @@
           "wei": "7000000000000000"
         }
       ],
-      "rank": 76
+      "rank": 75
     },
     {
       "address": "0x4bfcc4ed47f8dc1bc5c0390ac8eb5e01da831320",
@@ -1171,7 +1132,7 @@
           "wei": "7000000000000000"
         }
       ],
-      "rank": 77
+      "rank": 76
     },
     {
       "address": "0x00f0c5cf9281dd2e981cc49a99c7068e399faeae",
@@ -1185,7 +1146,7 @@
           "wei": "5000000000000000"
         }
       ],
-      "rank": 78
+      "rank": 77
     },
     {
       "address": "0x023a5ae9d2dbfc534c362da5327847a6efa2d6b4",
@@ -1199,7 +1160,7 @@
           "wei": "5000000000000000"
         }
       ],
-      "rank": 79
+      "rank": 78
     },
     {
       "address": "0xacbb6e2b07cdaba10dbd9a484865de69caf5e064",
@@ -1213,7 +1174,7 @@
           "wei": "5000000000000000"
         }
       ],
-      "rank": 80
+      "rank": 79
     },
     {
       "address": "0x937b9de95764968a1533506841f02f16d956b422",
@@ -1227,7 +1188,7 @@
           "wei": "4999995000000000"
         }
       ],
-      "rank": 81
+      "rank": 80
     },
     {
       "address": "0x00a31b1da1ebf276dedf10aedbb2b553db3a1e3b",
@@ -1241,7 +1202,7 @@
           "wei": "4000000000000000"
         }
       ],
-      "rank": 82
+      "rank": 81
     },
     {
       "address": "0x3ff047e5e803e20f5ef55ea1029adb89618047db",
@@ -1255,7 +1216,7 @@
           "wei": "2666666000000000"
         }
       ],
-      "rank": 83
+      "rank": 82
     },
     {
       "address": "0xc2ec2bee757959919a98f426c20205e744a7c41e",
@@ -1269,7 +1230,7 @@
           "wei": "2100000000000000"
         }
       ],
-      "rank": 84
+      "rank": 83
     },
     {
       "address": "0x002776d3900e33eb568e3f3d560150f3663c1a03",
@@ -1283,7 +1244,7 @@
           "wei": "2099979000000000"
         }
       ],
-      "rank": 85
+      "rank": 84
     },
     {
       "address": "0x00b851eda9a38498f477fc4c4c41ff92bbd4ec77",
@@ -1297,22 +1258,7 @@
           "wei": "2000000000000000"
         }
       ],
-      "rank": 86
-    },
-    {
-      "address": "0x000e66639f17982ce2d1d71aafcf443154ed1e08",
-      "balance_wei": "0",
-      "balance_eth": 0,
-      "token_balance": "47619",
-      "refund_breakdown": [
-        {
-          "price": "21000000000000000",
-          "units": "47619",
-          "wei": "999999000000000"
-        }
-      ],
-      "rank": 87,
-      "claimed": true
+      "rank": 85
     },
     {
       "address": "0x00261f3ac8f2bdc2624dc51fd134765e1f8e79da",
@@ -1326,7 +1272,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 88
+      "rank": 86
     },
     {
       "address": "0x003927043a70561ae447ca0a0b7905aee2c0eb11",
@@ -1340,7 +1286,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 89
+      "rank": 87
     },
     {
       "address": "0x009befe5643f9892c8ff4f6240e66f3e816b7a10",
@@ -1354,7 +1300,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 90
+      "rank": 88
     },
     {
       "address": "0x00a7592c85db3fcfd886763cea043bda86c7bfc5",
@@ -1368,7 +1314,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 91
+      "rank": 89
     },
     {
       "address": "0x00a9aebad6a9de41773c25eb27e94c012e5794a4",
@@ -1382,7 +1328,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 92
+      "rank": 90
     },
     {
       "address": "0x00acf767f7622e9f762db1a9fb61b437f6d941ee",
@@ -1396,7 +1342,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 93
+      "rank": 91
     },
     {
       "address": "0x00bea3abea24e93c685270a06de63a073a205784",
@@ -1410,7 +1356,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 94
+      "rank": 92
     },
     {
       "address": "0x162e478022fe7cbc64a66009428d74a940197a32",
@@ -1424,7 +1370,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 95
+      "rank": 93
     },
     {
       "address": "0x4238498bea0c72e56c617ed8d61e723d1f568214",
@@ -1438,7 +1384,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 96
+      "rank": 94
     },
     {
       "address": "0x8b104344f397afc33ee55c743a0fbd7d956201cd",
@@ -1452,7 +1398,7 @@
           "wei": "999999000000000"
         }
       ],
-      "rank": 97
+      "rank": 95
     },
     {
       "address": "0x007f5535abc02df8101b7b063d0277bec9bd9a97",
@@ -1466,7 +1412,7 @@
           "wei": "999988000000000"
         }
       ],
-      "rank": 98
+      "rank": 96
     },
     {
       "address": "0x6d604742bf758c334aea15121807357ef6b6bdbd",
@@ -1480,7 +1426,7 @@
           "wei": "999986000000000"
         }
       ],
-      "rank": 99
+      "rank": 97
     },
     {
       "address": "0xeb5ab487124ca50cc354ce17556e0e861aa78c62",
@@ -1494,7 +1440,7 @@
           "wei": "999810000000000"
         }
       ],
-      "rank": 100
+      "rank": 98
     },
     {
       "address": "0x003bc3a66b0ccd172d67d51c9100ec3f83d8de8b",
@@ -1508,12 +1454,40 @@
           "wei": "500000000000000"
         }
       ],
-      "rank": 101
+      "rank": 99
     },
     {
       "address": "0x00130fa56c1260c30d03cd167b2dd65ea3e7e70d",
       "balance_wei": "99981000000000",
-      "balance_eth": 0.000099981,
+      "balance_eth": 9.9981e-05,
+      "token_balance": "4761",
+      "refund_breakdown": [
+        {
+          "price": "21000000000000000",
+          "units": "4761",
+          "wei": "99981000000000"
+        }
+      ],
+      "rank": 100
+    },
+    {
+      "address": "0x004d7f0dc9c5cf9e68171ed800dda8e0e8c65776",
+      "balance_wei": "99981000000000",
+      "balance_eth": 9.9981e-05,
+      "token_balance": "4761",
+      "refund_breakdown": [
+        {
+          "price": "21000000000000000",
+          "units": "4761",
+          "wei": "99981000000000"
+        }
+      ],
+      "rank": 101
+    },
+    {
+      "address": "0xeed67a55986ffe1ac3f7a05f1d13c2ba3b9e7000",
+      "balance_wei": "99981000000000",
+      "balance_eth": 9.9981e-05,
       "token_balance": "4761",
       "refund_breakdown": [
         {
@@ -1525,37 +1499,9 @@
       "rank": 102
     },
     {
-      "address": "0x004d7f0dc9c5cf9e68171ed800dda8e0e8c65776",
-      "balance_wei": "99981000000000",
-      "balance_eth": 0.000099981,
-      "token_balance": "4761",
-      "refund_breakdown": [
-        {
-          "price": "21000000000000000",
-          "units": "4761",
-          "wei": "99981000000000"
-        }
-      ],
-      "rank": 103
-    },
-    {
-      "address": "0xeed67a55986ffe1ac3f7a05f1d13c2ba3b9e7000",
-      "balance_wei": "99981000000000",
-      "balance_eth": 0.000099981,
-      "token_balance": "4761",
-      "refund_breakdown": [
-        {
-          "price": "21000000000000000",
-          "units": "4761",
-          "wei": "99981000000000"
-        }
-      ],
-      "rank": 104
-    },
-    {
       "address": "0x8cbe38659606603c811315aed9a77ed42bd41f4d",
       "balance_wei": "89481000000000",
-      "balance_eth": 0.000089481,
+      "balance_eth": 8.9481e-05,
       "token_balance": "4261",
       "refund_breakdown": [
         {
@@ -1564,12 +1510,12 @@
           "wei": "89481000000000"
         }
       ],
-      "rank": 105
+      "rank": 103
     },
     {
       "address": "0x551e06af1c492655bb9f15c9b12459386b5ce015",
       "balance_wei": "10000000000000",
-      "balance_eth": 0.00001,
+      "balance_eth": 1e-05,
       "token_balance": "500",
       "refund_breakdown": [
         {
@@ -1578,12 +1524,12 @@
           "wei": "10000000000000"
         }
       ],
-      "rank": 106
+      "rank": 104
     },
     {
       "address": "0x00c4fd7096091f97a4e891180b56a9f670d14ddd",
       "balance_wei": "9996000000000",
-      "balance_eth": 0.000009996,
+      "balance_eth": 9.996e-06,
       "token_balance": "476",
       "refund_breakdown": [
         {
@@ -1592,12 +1538,12 @@
           "wei": "9996000000000"
         }
       ],
-      "rank": 107
+      "rank": 105
     },
     {
       "address": "0x5da9e94410a1241a76dfd182777e5983ae4f7a15",
       "balance_wei": "1000000000000",
-      "balance_eth": 0.000001,
+      "balance_eth": 1e-06,
       "token_balance": "500",
       "refund_breakdown": [
         {
@@ -1606,12 +1552,12 @@
           "wei": "1000000000000"
         }
       ],
-      "rank": 108
+      "rank": 106
     },
     {
       "address": "0x00fa5b65c2d7b7c181d9bfe2ee754f3037e6583c",
       "balance_wei": "987000000000",
-      "balance_eth": 9.87e-7,
+      "balance_eth": 9.87e-07,
       "token_balance": "47",
       "refund_breakdown": [
         {
@@ -1620,12 +1566,12 @@
           "wei": "987000000000"
         }
       ],
-      "rank": 109
+      "rank": 107
     },
     {
       "address": "0xe5b39eaf749bd4e156e385a4c133d40446c4a055",
       "balance_wei": "138000000000",
-      "balance_eth": 1.38e-7,
+      "balance_eth": 1.38e-07,
       "token_balance": "6",
       "refund_breakdown": [
         {
@@ -1634,12 +1580,12 @@
           "wei": "138000000000"
         }
       ],
-      "rank": 110
+      "rank": 108
     },
     {
       "address": "0x00ebc108c2d8fc65dff1ece619442016c616c836",
       "balance_wei": "84000000000",
-      "balance_eth": 8.4e-8,
+      "balance_eth": 8.4e-08,
       "token_balance": "4",
       "refund_breakdown": [
         {
@@ -1648,12 +1594,12 @@
           "wei": "84000000000"
         }
       ],
-      "rank": 111
+      "rank": 109
     },
     {
       "address": "0xd20ce27f650598c2d790714b4f6a7222b8ddce22",
       "balance_wei": "24000000000",
-      "balance_eth": 2.4e-8,
+      "balance_eth": 2.4e-08,
       "token_balance": "1",
       "refund_breakdown": [
         {
@@ -1662,12 +1608,12 @@
           "wei": "24000000000"
         }
       ],
-      "rank": 112
+      "rank": 110
     },
     {
       "address": "0xf228e528bdc9665d19497dd8541ecf4b20e13809",
       "balance_wei": "11000000000",
-      "balance_eth": 1.1e-8,
+      "balance_eth": 1.1e-08,
       "token_balance": "1",
       "refund_breakdown": [
         {
@@ -1676,8 +1622,7 @@
           "wei": "11000000000"
         }
       ],
-      "rank": 113
+      "rank": 111
     }
-  ],
-  "last_event_refresh": "2026-11-28 07:23:06 UTC"
+  ]
 }

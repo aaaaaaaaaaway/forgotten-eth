@@ -1,21 +1,39 @@
 {
   "contract": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
   "balance_source": "token",
-  "contract_eth_balance": 81084.37137068,
-  "total_eth_in_balances": 81084.35063912,
-  "addresses_with_balance": 4840,
+  "contract_eth_balance": 81072.37137068,
+  "total_eth_in_balances": 81072.350639,
+  "addresses_with_balance": 4832,
   "coverage_pct": 100.0,
-  "scan_date": "2026-11-28 13:29:08 UTC",
+  "scan_date": "2026-12-16 14:29:07 UTC",
   "distribution": {
-    ">0 ETH": 952,
-    ">0.01 ETH": 814,
-    ">0.1 ETH": 921,
-    ">1 ETH": 1419,
-    ">10 ETH": 603,
-    ">100 ETH": 131
+    ">=100 ETH": {
+      "count": 131,
+      "total_eth": 58392.507451
+    },
+    "10-100 ETH": {
+      "count": 602,
+      "total_eth": 17548.837742
+    },
+    "1-10 ETH": {
+      "count": 1419,
+      "total_eth": 4679.1256
+    },
+    "0.1-1 ETH": {
+      "count": 921,
+      "total_eth": 421.801219
+    },
+    "0.01-0.1 ETH": {
+      "count": 814,
+      "total_eth": 27.10616
+    },
+    "<0.01 ETH": {
+      "count": 945,
+      "total_eth": 2.972448
+    }
   },
   "token": "0xbb9bc244d798123fde783fcc1c72d3bb8c189413",
-  "last_event_refresh": "2026-11-27 21:23:06 UTC",
+  "last_event_refresh": "2026-12-17 01:23:06 UTC",
   "balances": [
     {
       "address": "0x1ba9228d388727f389150ea03b73c82de8eb2e09",
@@ -28,7 +46,7 @@
       "balance_eth": 4000.0
     },
     {
-      "address": "0x5256d6d94ed14667fa1661a99f5b142b1e051b8e",
+      "address": "0xa0526349a100618ee4f981b016a51c53ff0dec07",
       "balance_wei": "3906449784195676216677",
       "balance_eth": 3906.4497842
     },
@@ -559,7 +577,7 @@
     },
     {
       "address": "0xe1ecadb5fec254c2c893c230b935db30b8fff0db",
-      "balance_wei": "101798611631085294138",
+      "balance_wei": "101798611631081314318",
       "balance_eth": 101.79861163
     },
     {
@@ -3004,11 +3022,6 @@
     },
     {
       "address": "0x17c7d93a56f96a2e97ecbc848fa5c28c722153ef",
-      "balance_wei": "12000000000000000000",
-      "balance_eth": 12.0
-    },
-    {
-      "address": "0x259e1cfbd4b978fe3f7d8973c87233c17e37ec3d",
       "balance_wei": "12000000000000000000",
       "balance_eth": 12.0
     },
@@ -24188,6 +24201,16 @@
       "balance_eth": 0.0
     },
     {
+      "address": "0x095ff01dd30f7b753262f45abfb8b1ab9da1452b",
+      "balance_wei": "994955",
+      "balance_eth": 0.0
+    },
+    {
+      "address": "0x113644591147da465beea53f71f8a7baa2e156a6",
+      "balance_wei": "994955",
+      "balance_eth": 0.0
+    },
+    {
       "address": "0x4b1dbf6b4394450555d3292259a9f6b096862a57",
       "balance_wei": "989433",
       "balance_eth": 0.0
@@ -24203,8 +24226,23 @@
       "balance_eth": 0.0
     },
     {
+      "address": "0x9a9aee67a607276783a04a880b3b4d30af463efd",
+      "balance_wei": "1",
+      "balance_eth": 0.0
+    },
+    {
       "address": "0xb85b8b5f425d7d1bfd957137f4056f07f10ebd06",
       "balance_wei": "3333330",
+      "balance_eth": 0.0
+    },
+    {
+      "address": "0xb927044b95a41cba2161fe03715534bdacee4733",
+      "balance_wei": "994955",
+      "balance_eth": 0.0
+    },
+    {
+      "address": "0xbec18b39deee0ec85a9b7c6935f80f544867a8c6",
+      "balance_wei": "994955",
       "balance_eth": 0.0
     },
     {

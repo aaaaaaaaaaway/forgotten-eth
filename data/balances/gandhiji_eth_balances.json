@@ -1,9 +1,9 @@
 {
   "contract": "0x167cB3F2446F829eb327344b66E271D1a7eFeC9A",
   "balance_source": "eth",
-  "contract_eth_balance": 658.224983,
-  "total_eth_in_balances": 760.584095,
-  "addresses_with_balance": 11133,
+  "contract_eth_balance": 658.186915,
+  "total_eth_in_balances": 760.545705,
+  "addresses_with_balance": 11130,
   "coverage_pct": 115.55,
   "scan_date": "2026-09-20 01:43:17 UTC",
   "description": "ETH balances in defunct GandhiJi contract",
@@ -22,20 +22,20 @@
     },
     "0.1-1 ETH": {
       "count": 689,
-      "total_eth": 204.559248
+      "total_eth": 204.53207
     },
     "0.01-0.1 ETH": {
       "count": 1884,
       "total_eth": 63.358338
     },
     "<0.01 ETH": {
-      "count": 8421,
-      "total_eth": 12.039131
+      "count": 8418,
+      "total_eth": 12.027918
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 11761,
-  "last_event_refresh": "2026-12-01 06:17:55 UTC",
+  "last_event_refresh": "2026-12-17 15:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -2042,8 +2042,8 @@
     {
       "rank": 334,
       "address": "0x10edd77a49647c2f8fd05b6328a49d430f6743a7",
-      "balance_wei": "349457976303633336",
-      "balance_eth": 0.34945797630363334
+      "balance_wei": "322280000000000000",
+      "balance_eth": 0.32228
     },
     {
       "rank": 335,
@@ -8945,7 +8945,8 @@
       "rank": 1482,
       "address": "0xdc08e9b7cdf158944a4f640d0f0b7dc3943d9ed5",
       "balance_wei": "7192000000000000",
-      "balance_eth": 0.007192
+      "balance_eth": 0.007192,
+      "claimed": true
     },
     {
       "rank": 1483,
@@ -23876,8 +23877,9 @@
     {
       "rank": 3967,
       "address": "0x07243b2b9e2d60a59a3f11167640965d36035bda",
-      "balance_wei": "3766624084040981",
-      "balance_eth": 0.003766624084040981
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 3968,
@@ -40041,8 +40043,9 @@
     {
       "rank": 6659,
       "address": "0x7f4020871a6f78958eb281f424654f3f66b49e0f",
-      "balance_wei": "253560693596446",
-      "balance_eth": 0.000253560693596446
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 6660,

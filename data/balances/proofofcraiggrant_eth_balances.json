@@ -1,33 +1,41 @@
 {
   "contract": "0xea61319f55b6543962fe1d7bd990ef74849fc54f",
   "balance_source": "eth",
-  "contract_eth_balance": 6.1756283,
-  "total_eth_in_balances": 5.38813136,
-  "addresses_with_balance": 348,
+  "contract_eth_balance": 6.173625,
+  "total_eth_in_balances": 5.386231,
+  "addresses_with_balance": 346,
   "coverage_pct": 87.25,
   "scan_date": "2026-03-19 00:36:13 UTC",
   "description": "ETH balances in defunct ProofOfCraigGrant contract",
   "distribution": {
+    ">=100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
+    "10-100 ETH": {
+      "count": 0,
+      "total_eth": 0
+    },
     "1-10 ETH": {
       "count": 1,
-      "total_eth": 4.228187517166702
+      "total_eth": 4.228188
     },
     "0.1-1 ETH": {
       "count": 2,
-      "total_eth": 0.7943441509467963
+      "total_eth": 0.794344
     },
     "0.01-0.1 ETH": {
       "count": 9,
-      "total_eth": 0.23587297763181886
+      "total_eth": 0.235874
     },
     "<0.01 ETH": {
-      "count": 337,
-      "total_eth": 0.1297267096706602
+      "count": 334,
+      "total_eth": 0.127822
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 375,
-  "last_event_refresh": "2026-08-12T22:24:19Z",
+  "last_event_refresh": "2026-12-07 13:23:06 UTC",
   "balances": [
     {
       "rank": 1,
@@ -242,8 +250,9 @@
     {
       "rank": 36,
       "address": "0x345e3ddfbe30320df6eab8870736a3c39f8b175b",
-      "balance_wei": "1341300551382396",
-      "balance_eth": 0.001341300551382396
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 37,
@@ -410,8 +419,9 @@
     {
       "rank": 64,
       "address": "0xd2b2ed734e5fdace397242d42f6bbb4a5835224e",
-      "balance_wei": "494677084673892",
-      "balance_eth": 0.000494677084673892
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 65,

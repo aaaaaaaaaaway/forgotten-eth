@@ -1,11 +1,11 @@
 {
   "contract": "0x5b67871c3a857de81a1ca0f9f7945e5670d986dc",
   "balance_source": "token",
-  "contract_eth_balance": 380.47188821,
-  "total_eth_in_balances": 376.624505,
+  "contract_eth_balance": 380.24562107,
+  "total_eth_in_balances": 376.62337499,
   "addresses_with_balance": 1070,
-  "coverage_pct": 98.99,
-  "scan_date": "2026-11-20 23:33:31 UTC",
+  "coverage_pct": 99.05,
+  "scan_date": "2026-12-08 05:38:50 UTC",
   "description": "Set Protocol powered TokenSets, an automated portfolio product from 2019-2021 where each strategy was an ERC-20 token backed by real collateral held in a shared vault. The TokenSets front end is gone, but the vault still holds the collateral and redemption is still open: burning a Set token returns its underlying share, unwrapped straight back to ETH.",
   "meta": {
     "issuance_module": "0xceda8318522d348f1d1aca48b24629b8fbf09020",
@@ -81,7 +81,7 @@
       "0xf43b2f981efc5a611a97951ce4fd7d3bd87f4902",
       "0xffee21b4bb7084a9416205544101ae9f472c7159"
     ],
-    "scanned_to_block": 26459617,
+    "scanned_to_block": 26583460,
     "min_weth": 0.001,
     "note": "Three-level structure: user -> RebalancingSetToken -> collateral Set -> WETH in the Vault. Redeem with redeemRebalancingSetUnwrappingEther(rebalancingSet, quantity, false) on the RebalancingSetIssuanceModule; quantity must be a multiple of the RST's naturalUnit. Coverage is below 100% because some collateral Sets are held directly rather than through a RebalancingSetToken, and because holders below min_weth are dropped."
   },
@@ -100,13 +100,13 @@
     },
     {
       "address": "0x34e9e52ab9997a477e4cc43775766bfff41a2de1",
-      "balance_eth": 11.463870852763952,
-      "balance_wei": "11463870852763950571",
+      "balance_eth": 11.463870852995216,
+      "balance_wei": "11463870852995216107",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "7000000000000000000",
-          "weth_share": 6.0835238641878435
+          "weth_share": 6.083523864419109
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -163,13 +163,13 @@
     },
     {
       "address": "0x4e42b034586de6d3c09d4cd1b521746c5420aadc",
-      "balance_eth": 6.846094935858457,
-      "balance_wei": "6846094935858457095",
+      "balance_eth": 6.846094923701543,
+      "balance_wei": "6846094923701542523",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "3500000000000000000",
-          "weth_share": 3.464477849283444
+          "weth_share": 3.4644778371100107
         },
         {
           "rebalancing_set": "0x09e4bdfb273245063ef5e800d891eff7d04f9b83",
@@ -179,7 +179,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "500000000000000000",
-          "weth_share": 0.4345374188705602
+          "weth_share": 0.43453741888707914
         },
         {
           "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
@@ -212,25 +212,25 @@
     },
     {
       "address": "0xbc5e4804880b2fe32e25a75d66952657032e327e",
-      "balance_eth": 4.924507800052896,
-      "balance_wei": "4924507800052895892",
+      "balance_eth": 4.92450778274923,
+      "balance_wei": "4924507782749229647",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "4975000000000000000",
-          "weth_share": 4.924507800052896
+          "weth_share": 4.92450778274923
         }
       ]
     },
     {
       "address": "0xbb802467ea379d92e4b95376e99d734eb1d193d4",
-      "balance_eth": 4.878651665645152,
-      "balance_wei": "4878651665645151906",
+      "balance_eth": 4.878651665830614,
+      "balance_wei": "4878651665830614151",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5613615138514000000",
-          "weth_share": 4.878651665645152
+          "weth_share": 4.878651665830614
         }
       ]
     },
@@ -294,13 +294,13 @@
     },
     {
       "address": "0xe2f35b376461e7fdd2f2e45248e4c3cd9626a933",
-      "balance_eth": 3.6622098012247375,
-      "balance_wei": "3662209801224737299",
+      "balance_eth": 3.662209801352533,
+      "balance_wei": "3662209801352533068",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3868152588212000000",
-          "weth_share": 3.361714082958239
+          "weth_share": 3.361714083086035
         },
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
@@ -333,8 +333,8 @@
     },
     {
       "address": "0x230aef6528ac4a89dce940d1959996eaa43f40c4",
-      "balance_eth": 3.5299991972105356,
-      "balance_wei": "3529999197210535455",
+      "balance_eth": 3.5299991972105387,
+      "balance_wei": "3529999197210538604",
       "set_positions": [
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -344,7 +344,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "95307824000000",
-          "weth_share": 0.000082829631678259
+          "weth_share": 8.2829631681408e-05
         },
         {
           "rebalancing_set": "0x73104e9d3da91e410a6c211068f7bffabbbd3e26",
@@ -360,8 +360,8 @@
     },
     {
       "address": "0xf46fab2b687184b6941a2340ed29687d733fa96d",
-      "balance_eth": 3.1889229501421044,
-      "balance_wei": "3188922950142104396",
+      "balance_eth": 3.188922950196672,
+      "balance_wei": "3188922950196671947",
       "set_positions": [
         {
           "rebalancing_set": "0xb8243b4eeca27a4191e879760b88fe2270561796",
@@ -371,7 +371,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1651663545849000000",
-          "weth_share": 1.4354192281116434
+          "weth_share": 1.4354192281662108
         }
       ]
     },
@@ -418,25 +418,25 @@
     },
     {
       "address": "0x54d3c9e250d86965e0b0f8d9ce428f6e9bbc02d2",
-      "balance_eth": 2.9437353357395972,
-      "balance_wei": "2943735335739597104",
+      "balance_eth": 2.9437353253959415,
+      "balance_wei": "2943735325395941285",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "2973918184300000000",
-          "weth_share": 2.9437353357395972
+          "weth_share": 2.9437353253959415
         }
       ]
     },
     {
       "address": "0x2ab410632c481c1c746389b920133d0ffc4c9410",
-      "balance_eth": 2.842237977220629,
-      "balance_wei": "2842237977220628918",
+      "balance_eth": 2.842237970281772,
+      "balance_wei": "2842237970281771801",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1995000000000000000",
-          "weth_share": 1.9747523740915633
+          "weth_share": 1.974752367152706
         },
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -452,8 +452,8 @@
     },
     {
       "address": "0xc4b7fdffa0d7d9b0f2609339844729ab2a55e2eb",
-      "balance_eth": 2.816433672899748,
-      "balance_wei": "2816433672899747865",
+      "balance_eth": 2.816433672912505,
+      "balance_wei": "2816433672912504925",
       "set_positions": [
         {
           "rebalancing_set": "0x316b13b951efe25aad1cb565385b23869a7d4c48",
@@ -463,7 +463,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "386133723938000000",
-          "weth_share": 0.33557910347779196
+          "weth_share": 0.335579103490549
         },
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
@@ -474,13 +474,13 @@
     },
     {
       "address": "0x933c5b56fc52122092c81581cb58d4a2933dd824",
-      "balance_eth": 2.7436106582291533,
-      "balance_wei": "2743610658229153319",
+      "balance_eth": 2.7436106541738083,
+      "balance_wei": "2743610654173808131",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1165957666200000000",
-          "weth_share": 1.1541241450720343
+          "weth_share": 1.1541241410166891
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -532,25 +532,25 @@
     },
     {
       "address": "0x336068b3f82008a37f63f1a3c89e9dbd2cf6d850",
-      "balance_eth": 2.602205859167358,
-      "balance_wei": "2602205859167358046",
+      "balance_eth": 2.602205859266281,
+      "balance_wei": "2602205859266281062",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2994225291266000000",
-          "weth_share": 2.602205859167358
+          "weth_share": 2.602205859266281
         }
       ]
     },
     {
       "address": "0xe2bbc8c2ef9636f0b1343c7568bd2cc8a417e707",
-      "balance_eth": 2.5878897419869573,
-      "balance_wei": "2587889741986957124",
+      "balance_eth": 2.587889742085336,
+      "balance_wei": "2587889742085335912",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2977752466880000000",
-          "weth_share": 2.5878897419869573
+          "weth_share": 2.587889742085336
         }
       ]
     },
@@ -597,17 +597,17 @@
         {
           "rebalancing_set": "0x78481fb80caabb252909218164266ac83f815000",
           "balance_raw": "46473300000000",
-          "weth_share": 0.000013487779203549
+          "weth_share": 1.3487779203549e-05
         },
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "638732754200000000",
-          "weth_share": 0.000006323836359483
+          "weth_share": 6.323836359483e-06
         },
         {
           "rebalancing_set": "0x2bf417fda6e73b8ea605df0f33ad029f8d4b795a",
           "balance_raw": "708618201100000000",
-          "weth_share": 5.77633314e-9
+          "weth_share": 5.77633314e-09
         },
         {
           "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
@@ -683,8 +683,8 @@
     },
     {
       "address": "0xc7164c2c85dd2ec60945e3d062d0e87a74040e80",
-      "balance_eth": 2.389184311296743,
-      "balance_wei": "2389184311296742841",
+      "balance_eth": 2.38918431130174,
+      "balance_wei": "2389184311301739891",
       "set_positions": [
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -694,7 +694,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "151251866234000000",
-          "weth_share": 0.1314491911053552
+          "weth_share": 0.13144919111035225
         }
       ]
     },
@@ -712,25 +712,25 @@
     },
     {
       "address": "0xea22dcccce595c4c0bb70c1b9b0c08c8670d37d0",
-      "balance_eth": 2.253369342605338,
-      "balance_wei": "2253369342605337854",
+      "balance_eth": 2.25336933468748,
+      "balance_wei": "2253369334687480352",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "2276473697400000000",
-          "weth_share": 2.253369342605338
+          "weth_share": 2.25336933468748
         }
       ]
     },
     {
       "address": "0x0235a450c1e56006217506ce78c5cbc8627b9097",
-      "balance_eth": 2.224075408764586,
-      "balance_wei": "2224075408764586360",
+      "balance_eth": 2.224075408816882,
+      "balance_wei": "2224075408816882187",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1582902456560000000",
-          "weth_share": 1.3756606955949031
+          "weth_share": 1.3756606956471986
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -741,13 +741,13 @@
     },
     {
       "address": "0xc5a682c5b19f071f2fba7f1cec04f17a08abcd65",
-      "balance_eth": 2.1810109806660676,
-      "balance_wei": "2181010980666067458",
+      "balance_eth": 2.1810109807489786,
+      "balance_wei": "2181010980748978725",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2509577870572000000",
-          "weth_share": 2.1810109806660676
+          "weth_share": 2.1810109807489786
         }
       ]
     },
@@ -777,13 +777,13 @@
     },
     {
       "address": "0xd52c583dc6ef87efb1b56460dbef74c14ca1f519",
-      "balance_eth": 1.8633305267451938,
-      "balance_wei": "1863330526745193726",
+      "balance_eth": 1.8633305223627576,
+      "balance_wei": "1863330522362757652",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1260000000000000000",
-          "weth_share": 1.24721202574204
+          "weth_share": 1.247212021359604
         },
         {
           "rebalancing_set": "0xb8243b4eeca27a4191e879760b88fe2270561796",
@@ -803,19 +803,19 @@
         {
           "rebalancing_set": "0x07509c281b55a1675d3f71f1c4ab67829eb731d3",
           "balance_raw": "1000000000000000000",
-          "weth_share": 2.533969082e-9
+          "weth_share": 2.533969082e-09
         }
       ]
     },
     {
       "address": "0x53b6cb6b85c8a5acbf2c83d8ecc621f3a3e37e63",
-      "balance_eth": 1.8520714484606187,
-      "balance_wei": "1852071448460618734",
+      "balance_eth": 1.8520714485104068,
+      "balance_wei": "1852071448510406900",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1507000000000000000",
-          "weth_share": 1.3096957804758684
+          "weth_share": 1.3096957805256566
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -838,32 +838,32 @@
     },
     {
       "address": "0xcc73ed1cdeebdefff67decc993b8ee76086f7936",
-      "balance_eth": 1.7822097845550051,
-      "balance_wei": "1782209784555005159",
+      "balance_eth": 1.782209784622756,
+      "balance_wei": "1782209784622755974",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2050697715731000000",
-          "weth_share": 1.7822097845550051
+          "weth_share": 1.782209784622756
         }
       ]
     },
     {
       "address": "0xd772f8871c693523a65fb9747564f3fee6fc1f1c",
-      "balance_eth": 1.7381496754822408,
-      "balance_wei": "1738149675482240884",
+      "balance_eth": 1.7381496755483166,
+      "balance_wei": "1738149675548316752",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2000000000000000000",
-          "weth_share": 1.7381496754822408
+          "weth_share": 1.7381496755483166
         }
       ]
     },
     {
       "address": "0x9977278f82c469c8cf4c955f9444ccc8458b0728",
-      "balance_eth": 1.718088858076319,
-      "balance_wei": "1718088858076318934",
+      "balance_eth": 1.71808885809873,
+      "balance_wei": "1718088858098729872",
       "set_positions": [
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -873,7 +873,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "678339580965000000",
-          "weth_share": 0.5895278612605369
+          "weth_share": 0.589527861282948
         },
         {
           "rebalancing_set": "0xf43b2f981efc5a611a97951ce4fd7d3bd87f4902",
@@ -884,8 +884,8 @@
     },
     {
       "address": "0x3a193f6fef5782457f0f3c56aed0b733cc931406",
-      "balance_eth": 1.7116892712268166,
-      "balance_wei": "1711689271226816632",
+      "balance_eth": 1.7116892712539011,
+      "balance_wei": "1711689271253901072",
       "set_positions": [
         {
           "rebalancing_set": "0x5958107be1ecc8d0d1593b3d7cc75f5e48304682",
@@ -895,7 +895,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "819798261306000000",
-          "weth_share": 0.7124660409249646
+          "weth_share": 0.712466040952049
         }
       ]
     },
@@ -1034,13 +1034,13 @@
     },
     {
       "address": "0xd7b4f76be7e0212bf52020e2e86ad989b81d16e5",
-      "balance_eth": 1.4119939379536601,
-      "balance_wei": "1411993937953660096",
+      "balance_eth": 1.4119939380073372,
+      "balance_wei": "1411993938007337133",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1624709261660000000",
-          "weth_share": 1.4119939379536601
+          "weth_share": 1.4119939380073372
         }
       ]
     },
@@ -1058,25 +1058,25 @@
     },
     {
       "address": "0xa83af35df1936b348c3047366056b9633934fdb3",
-      "balance_eth": 1.3848764012000692,
-      "balance_wei": "1384876401200069039",
+      "balance_eth": 1.3848764012527153,
+      "balance_wei": "1384876401252715201",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1593506498013000000",
-          "weth_share": 1.3848764012000692
+          "weth_share": 1.3848764012527153
         }
       ]
     },
     {
       "address": "0xd2357fffbcdc3780835ceff1447c357c413ddd65",
-      "balance_eth": 1.3717613314886072,
-      "balance_wei": "1371761331488607223",
+      "balance_eth": 1.3717613315234274,
+      "balance_wei": "1371761331523427299",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1053942282163000000",
-          "weth_share": 0.9159547178593155
+          "weth_share": 0.9159547178941354
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -1172,13 +1172,13 @@
     },
     {
       "address": "0xbd46134d6060a1386a66793f46d5069eb6be5e9b",
-      "balance_eth": 1.2932821943259623,
-      "balance_wei": "1293282194325962271",
+      "balance_eth": 1.2932821943590003,
+      "balance_wei": "1293282194359000205",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1000000000000000000",
-          "weth_share": 0.8690748377411204
+          "weth_share": 0.8690748377741583
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -1194,49 +1194,49 @@
     },
     {
       "address": "0xe905fcb57e0d974fe6e4124c9c91189764348169",
-      "balance_eth": 1.2491852365313822,
-      "balance_wei": "1249185236531382335",
+      "balance_eth": 1.249185232142013,
+      "balance_wei": "1249185232142012821",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1261993442609000000",
-          "weth_share": 1.2491852365313822
+          "weth_share": 1.249185232142013
         }
       ]
     },
     {
       "address": "0x6562b4805ca1e5431de7d970801c96542dd0915c",
-      "balance_eth": 1.2445487664522137,
-      "balance_wei": "1244548766452213725",
+      "balance_eth": 1.2445487664995254,
+      "balance_wei": "1244548766499525323",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1432038660430000000",
-          "weth_share": 1.2445487664522137
+          "weth_share": 1.2445487664995254
         }
       ]
     },
     {
       "address": "0x910ef22da3d59014723eac766f0fc3d52831caa9",
-      "balance_eth": 1.1921438592257894,
-      "balance_wei": "1192143859225789451",
+      "balance_eth": 1.1921438592711089,
+      "balance_wei": "1192143859271108874",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1371739011941000000",
-          "weth_share": 1.1921438592257894
+          "weth_share": 1.1921438592711089
         }
       ]
     },
     {
       "address": "0xe7bc05989a9f86734abef91a26c46de665d96c1c",
-      "balance_eth": 1.1435794268831334,
-      "balance_wei": "1143579426883133266",
+      "balance_eth": 1.14357942286484,
+      "balance_wei": "1143579422864839960",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1155304830400000000",
-          "weth_share": 1.1435794268831334
+          "weth_share": 1.14357942286484
         }
       ]
     },
@@ -1307,8 +1307,8 @@
     },
     {
       "address": "0xa5a31519df2ef6571538d06ebd6aee19369dd6cc",
-      "balance_eth": 1.0157014973917935,
-      "balance_wei": "1015701497391793357",
+      "balance_eth": 1.0157014974083123,
+      "balance_wei": "1015701497408312324",
       "set_positions": [
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -1318,19 +1318,19 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "500000000000000000",
-          "weth_share": 0.4345374188705602
+          "weth_share": 0.43453741888707914
         }
       ]
     },
     {
       "address": "0xb77380ff2b825d11f549206148758423ca2abf67",
-      "balance_eth": 1.0040578147150834,
-      "balance_wei": "1004057814715083299",
+      "balance_eth": 1.004057811187039,
+      "balance_wei": "1004057811187039072",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1014352668535500000",
-          "weth_share": 1.0040578147150834
+          "weth_share": 1.004057811187039
         }
       ]
     },
@@ -1348,8 +1348,8 @@
     },
     {
       "address": "0x6b0e6639399aa75a2dfb64f258c2a7e723334b69",
-      "balance_eth": 0.9152404966592006,
-      "balance_wei": "915240496659200585",
+      "balance_eth": 0.915240496671744,
+      "balance_wei": "915240496671744041",
       "set_positions": [
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -1359,7 +1359,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "379668292948000000",
-          "weth_share": 0.3299601600892313
+          "weth_share": 0.3299601601017747
         },
         {
           "rebalancing_set": "0x9f49ed43c90a540d1cf12f6170ace8d0b88a14e6",
@@ -1423,25 +1423,25 @@
     },
     {
       "address": "0xefe333427c7c060304fdd4ec8176245422cfbcd1",
-      "balance_eth": 0.8690748377411204,
-      "balance_wei": "869074837741120442",
+      "balance_eth": 0.8690748377741583,
+      "balance_wei": "869074837774158376",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1000000000000000000",
-          "weth_share": 0.8690748377411204
+          "weth_share": 0.8690748377741583
         }
       ]
     },
     {
       "address": "0xa44a31581871f4eec50cb9b5a9051f27f7931681",
-      "balance_eth": 0.8558102251946339,
-      "balance_wei": "855810225194633878",
+      "balance_eth": 0.8558102252149797,
+      "balance_wei": "855810225214979678",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "615831480827000000",
-          "weth_share": 0.535203644275599
+          "weth_share": 0.5352036442959448
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
@@ -1491,13 +1491,13 @@
     },
     {
       "address": "0xb9c52abee412fe2f0e4968d10d9fdd6e6ec23c8e",
-      "balance_eth": 0.8434756906923259,
-      "balance_wei": "843475690692325947",
+      "balance_eth": 0.8434756907243908,
+      "balance_wei": "843475690724390728",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "970544369786000000",
-          "weth_share": 0.8434756906923259
+          "weth_share": 0.8434756907243908
         }
       ]
     },
@@ -1527,13 +1527,13 @@
     },
     {
       "address": "0x1492004547ff0efd778cc2c14e794b26b4701105",
-      "balance_eth": 0.8264443855636753,
-      "balance_wei": "826444385563675236",
+      "balance_eth": 0.8264443855950926,
+      "balance_wei": "826444385595092570",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "950947317393000000",
-          "weth_share": 0.8264443855636753
+          "weth_share": 0.8264443855950926
         }
       ]
     },
@@ -1592,13 +1592,13 @@
     },
     {
       "address": "0x82bd3878102507db70c8c23eb6de35b7807ff21b",
-      "balance_eth": 0.7821527263689251,
-      "balance_wei": "782152726368925019",
+      "balance_eth": 0.7821527263904038,
+      "balance_wei": "782152726390403829",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "650125679381000000",
-          "weth_share": 0.5650078693193782
+          "weth_share": 0.5650078693408571
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
@@ -1701,13 +1701,13 @@
     },
     {
       "address": "0x029c0e8cf2007e6d3323079d7cfdf142387c34f9",
-      "balance_eth": 0.7234742290089373,
-      "balance_wei": "723474229008937340",
+      "balance_eth": 0.7234742290364403,
+      "balance_wei": "723474229036440258",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "832464820739000000",
-          "weth_share": 0.7234742290089373
+          "weth_share": 0.7234742290364403
         }
       ]
     },
@@ -1749,13 +1749,13 @@
     },
     {
       "address": "0x99d896081ce1ba69040ab7fa7a83b7c7bf548cb2",
-      "balance_eth": 0.7031991794968911,
-      "balance_wei": "703199179496891137",
+      "balance_eth": 0.7031991795236233,
+      "balance_wei": "703199179523623298",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "809135357462000000",
-          "weth_share": 0.7031991794968911
+          "weth_share": 0.7031991795236233
         }
       ]
     },
@@ -1814,8 +1814,8 @@
     },
     {
       "address": "0xf667d5acf5d3ed42284aec901bace3d618581358",
-      "balance_eth": 0.6891390609165206,
-      "balance_wei": "689139060916520579",
+      "balance_eth": 0.6891390609181725,
+      "balance_wei": "689139060918172475",
       "set_positions": [
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -1825,7 +1825,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50000000000000000",
-          "weth_share": 0.04345374188705602
+          "weth_share": 0.04345374188870792
         }
       ]
     },
@@ -1995,13 +1995,13 @@
     },
     {
       "address": "0xb609547d9a2d0fea521bb46893996c0739f3b6e9",
-      "balance_eth": 0.6461949738884023,
-      "balance_wei": "646194973888402270",
+      "balance_eth": 0.6461949739129674,
+      "balance_wei": "646194973912967412",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "743543531381000000",
-          "weth_share": 0.6461949738884023
+          "weth_share": 0.6461949739129674
         }
       ]
     },
@@ -2031,13 +2031,13 @@
     },
     {
       "address": "0x80f9b47380c4e196f2b66989e2c02f90fc541fa0",
-      "balance_eth": 0.6377346970384989,
-      "balance_wei": "637734697038498940",
+      "balance_eth": 0.6377346970627426,
+      "balance_wei": "637734697062742464",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "733808723189000000",
-          "weth_share": 0.6377346970384989
+          "weth_share": 0.6377346970627426
         }
       ]
     },
@@ -2055,13 +2055,13 @@
     },
     {
       "address": "0xf060ff61171055d45d2c9778ac108db30a85f20c",
-      "balance_eth": 0.6274823428297607,
-      "balance_wei": "627482342829760690",
+      "balance_eth": 0.6274823415900131,
+      "balance_wei": "627482341590013209",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "356441440100000000",
-          "weth_share": 0.3528238496551834
+          "weth_share": 0.35282384841543585
         },
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -2099,8 +2099,8 @@
     },
     {
       "address": "0x7c0feacbf2b85aa21cb342c98cb3bbd5b7f595e4",
-      "balance_eth": 0.6261349186795385,
-      "balance_wei": "626134918679538573",
+      "balance_eth": 0.6261349186901728,
+      "balance_wei": "626134918690172852",
       "set_positions": [
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -2110,7 +2110,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "321880868875000000",
-          "weth_share": 0.2797385638895115
+          "weth_share": 0.2797385639001458
         }
       ]
     },
@@ -2148,13 +2148,13 @@
     },
     {
       "address": "0xd2dcbcb3bde595f8882188353e949fbbc23cdc86",
-      "balance_eth": 0.6171547032011167,
-      "balance_wei": "617154703201116686",
+      "balance_eth": 0.6171547032136881,
+      "balance_wei": "617154703213688240",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "380518767522000000",
-          "weth_share": 0.3306992861416333
+          "weth_share": 0.33069928615420485
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
@@ -2165,13 +2165,13 @@
     },
     {
       "address": "0x9a980505d6ea7a732d64a7b1b31503ebcdda37ba",
-      "balance_eth": 0.6031832268010495,
-      "balance_wei": "603183226801049518",
+      "balance_eth": 0.6031832268239795,
+      "balance_wei": "603183226823979566",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "694052112208000000",
-          "weth_share": 0.6031832268010495
+          "weth_share": 0.6031832268239795
         }
       ]
     },
@@ -2242,25 +2242,25 @@
     },
     {
       "address": "0xe336b888c0c9d24bd918839d33b351ab79110519",
-      "balance_eth": 0.59114478551428,
-      "balance_wei": "591144785514279916",
+      "balance_eth": 0.5911447834371237,
+      "balance_wei": "591144783437123683",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "597205939627500000",
-          "weth_share": 0.59114478551428
+          "weth_share": 0.5911447834371237
         }
       ]
     },
     {
       "address": "0xb874f6a1ac8861eb53aec15aa8420e1199c0c726",
-      "balance_eth": 0.5892416098940276,
-      "balance_wei": "589241609894027646",
+      "balance_eth": 0.5892416099164276,
+      "balance_wei": "589241609916427703",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "678010206147000000",
-          "weth_share": 0.5892416098940276
+          "weth_share": 0.5892416099164276
         }
       ]
     },
@@ -2290,20 +2290,20 @@
     },
     {
       "address": "0x6e799760d5434c001fe8397c2f3db3f50286ec4e",
-      "balance_eth": 0.5815157425313681,
-      "balance_wei": "581515742531368105",
+      "balance_eth": 0.5815157404880462,
+      "balance_wei": "581515740488046268",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "587478167678500000",
-          "weth_share": 0.5815157425313681
+          "weth_share": 0.5815157404880462
         }
       ]
     },
     {
       "address": "0xcf2e7de055eca47160b92177787dbc9b6710b4c6",
-      "balance_eth": 0.5518280399801236,
-      "balance_wei": "551828039980123642",
+      "balance_eth": 0.5518280399894337,
+      "balance_wei": "551828039989433759",
       "set_positions": [
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
@@ -2313,19 +2313,19 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "281800836112000000",
-          "weth_share": 0.2449060159193485
+          "weth_share": 0.2449060159286586
         }
       ]
     },
     {
       "address": "0xb40181aff451d5b0b4b630db5b2ae50851138940",
-      "balance_eth": 0.5466413856220808,
-      "balance_wei": "546641385622080750",
+      "balance_eth": 0.5466413856428614,
+      "balance_wei": "546641385642861356",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "628992305246000000",
-          "weth_share": 0.5466413856220808
+          "weth_share": 0.5466413856428614
         }
       ]
     },
@@ -2343,13 +2343,13 @@
     },
     {
       "address": "0x7cd44c7ad381671303ee9e12b290566cbb829098",
-      "balance_eth": 0.5374890854972948,
-      "balance_wei": "537489085497294797",
+      "balance_eth": 0.5374890836086732,
+      "balance_wei": "537489083608673208",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "543000094409500000",
-          "weth_share": 0.5374890854972948
+          "weth_share": 0.5374890836086732
         }
       ]
     },
@@ -2367,13 +2367,13 @@
     },
     {
       "address": "0x4c0aeb88a7bf3aad6f2523093b87551b394e90f1",
-      "balance_eth": 0.5279719089479517,
-      "balance_wei": "527971908947951691",
+      "balance_eth": 0.5279719089678643,
+      "balance_wei": "527971908967864309",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "602719839437000000",
-          "weth_share": 0.523808646662065
+          "weth_share": 0.5238086466819776
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
@@ -2384,13 +2384,13 @@
     },
     {
       "address": "0x7f64194f2a48d21e98361480354040e4cb2503ed",
-      "balance_eth": 0.5214467035693614,
-      "balance_wei": "521446703569361430",
+      "balance_eth": 0.5214467035891842,
+      "balance_wei": "521446703589184259",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "600002072232000000",
-          "weth_share": 0.5214467035693614
+          "weth_share": 0.5214467035891842
         },
         {
           "rebalancing_set": "0x9f49ed43c90a540d1cf12f6170ace8d0b88a14e6",
@@ -2512,13 +2512,13 @@
     },
     {
       "address": "0x46da118c0fbfdd23a9e686352932d239292300df",
-      "balance_eth": 0.4974792450811575,
-      "balance_wei": "497479245081157483",
+      "balance_eth": 0.4974792451000692,
+      "balance_wei": "497479245100069187",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "572423942654000000",
-          "weth_share": 0.4974792450811575
+          "weth_share": 0.4974792451000692
         }
       ]
     },
@@ -2535,7 +2535,7 @@
         {
           "rebalancing_set": "0xa360f2af3f957906468c0fd7526391aed08ae3db",
           "balance_raw": "69977994000000",
-          "weth_share": 0.000048056346083439
+          "weth_share": 4.8056346083439e-05
         }
       ]
     },
@@ -2565,13 +2565,13 @@
     },
     {
       "address": "0x8b9efce5f62fb4b82e5ca918d91773150c816920",
-      "balance_eth": 0.4831597687144544,
-      "balance_wei": "483159768714454431",
+      "balance_eth": 0.48315976873282174,
+      "balance_wei": "483159768732821779",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "555947253024000000",
-          "weth_share": 0.4831597687144544
+          "weth_share": 0.48315976873282174
         }
       ]
     },
@@ -2601,18 +2601,18 @@
     },
     {
       "address": "0x62f3df44a7f913b2c0761b4236b663abb3618c43",
-      "balance_eth": 0.4692854356200747,
-      "balance_wei": "469285435620074700",
+      "balance_eth": 0.46928543458846234,
+      "balance_wei": "469285434588462312",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "298500000000000000",
-          "weth_share": 0.2954704680031738
+          "weth_share": 0.29547046696495377
         },
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "200000000000000000",
-          "weth_share": 0.1738149675482241
+          "weth_share": 0.17381496755483167
         },
         {
           "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
@@ -2652,13 +2652,13 @@
     },
     {
       "address": "0x05105f152245ace6352d7bcac1a5e4d35f522be7",
-      "balance_eth": 0.4627008301210321,
-      "balance_wei": "462700830121032070",
+      "balance_eth": 0.4627008284952004,
+      "balance_wei": "462700828495200401",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "467445016500000000",
-          "weth_share": 0.4627008301206241
+          "weth_share": 0.4627008284947924
         },
         {
           "rebalancing_set": "0x73104e9d3da91e410a6c211068f7bffabbbd3e26",
@@ -2681,13 +2681,13 @@
     },
     {
       "address": "0x602e49dd4a5692310159dc56219cf352c42517fa",
-      "balance_eth": 0.45674821812044564,
-      "balance_wei": "456748218120445635",
+      "balance_eth": 0.45674821651553016,
+      "balance_wei": "456748216515530170",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "461431370892500000",
-          "weth_share": 0.45674821812044564
+          "weth_share": 0.45674821651553016
         }
       ]
     },
@@ -2787,13 +2787,13 @@
     },
     {
       "address": "0x7b75dd1e9117531c00e553baf597e52549fb64af",
-      "balance_eth": 0.43001822971430637,
-      "balance_wei": "430018229714306394",
+      "balance_eth": 0.43001822973065357,
+      "balance_wei": "430018229730653564",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "494800000000000000",
-          "weth_share": 0.43001822971430637
+          "weth_share": 0.43001822973065357
         }
       ]
     },
@@ -2871,13 +2871,13 @@
     },
     {
       "address": "0xe941f05c88a13fc4f98d1b8d191cc7412255a46f",
-      "balance_eth": 0.42406257805587333,
-      "balance_wei": "424062578055873327",
+      "balance_eth": 0.4240625780719941,
+      "balance_wei": "424062578071994092",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "487947136012000000",
-          "weth_share": 0.42406257805587333
+          "weth_share": 0.4240625780719941
         }
       ]
     },
@@ -2912,20 +2912,20 @@
     },
     {
       "address": "0x492dae1c405382b43b1d63a2217320134cb24079",
-      "balance_eth": 0.4162956401174644,
-      "balance_wei": "416295640117464367",
+      "balance_eth": 0.41629564013328985,
+      "balance_wei": "416295640133289871",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "479010117471000000",
-          "weth_share": 0.4162956401174644
+          "weth_share": 0.41629564013328985
         }
       ]
     },
     {
       "address": "0x508c72b7951aec52e26fdf1cedb3637800e634a5",
       "balance_eth": 0.41591996201177744,
-      "balance_wei": "415919962011777473",
+      "balance_wei": "415919962011777475",
       "set_positions": [
         {
           "rebalancing_set": "0xb9ffe0b8ee2d1af94202ffed366520300748a4d8",
@@ -2945,12 +2945,12 @@
         {
           "rebalancing_set": "0x5cd487ce4db7091292f2e914f7b31445bd4a5e1b",
           "balance_raw": "48813457000000",
-          "weth_share": 0.000013986241769306
+          "weth_share": 1.3986241769306e-05
         },
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "49171000000",
-          "weth_share": 4.2733278846e-8
+          "weth_share": 4.2733278848e-08
         }
       ]
     },
@@ -3033,13 +3033,13 @@
     },
     {
       "address": "0xded5ea653cf4116caf204accdfe1eedecbf66055",
-      "balance_eth": 0.3902950445944882,
-      "balance_wei": "390295044594488176",
+      "balance_eth": 0.3902950434077081,
+      "balance_wei": "390295043407708115",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "341212707100000000",
-          "weth_share": 0.3377496758977114
+          "weth_share": 0.3377496747109313
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -3108,13 +3108,13 @@
     },
     {
       "address": "0x9c1f1323199919a677e4361619a782a3698b28b1",
-      "balance_eth": 0.3771784795796463,
-      "balance_wei": "377178479579646271",
+      "balance_eth": 0.3771784795939847,
+      "balance_wei": "377178479593984735",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "434000000000000000",
-          "weth_share": 0.3771784795796463
+          "weth_share": 0.3771784795939847
         }
       ]
     },
@@ -3132,13 +3132,13 @@
     },
     {
       "address": "0xe59dac9ad4733d0d042f4e5220e462886e979e9c",
-      "balance_eth": 0.3619099360808035,
-      "balance_wei": "361909936080803526",
+      "balance_eth": 0.3619099360945615,
+      "balance_wei": "361909936094561554",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "416431267325000000",
-          "weth_share": 0.3619099360808035
+          "weth_share": 0.3619099360945615
         }
       ]
     },
@@ -3172,7 +3172,7 @@
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "149439361300000000",
-          "weth_share": 0.00000147953907219
+          "weth_share": 1.47953907219e-06
         }
       ]
     },
@@ -3190,13 +3190,13 @@
     },
     {
       "address": "0xd1047b7f82812b8ac27509c5e38c86e96b8adcf7",
-      "balance_eth": 0.34639510311632216,
-      "balance_wei": "346395103116322187",
+      "balance_eth": 0.34639510312949046,
+      "balance_wei": "346395103129490418",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "398579141949000000",
-          "weth_share": 0.34639510311632216
+          "weth_share": 0.34639510312949046
         }
       ]
     },
@@ -3214,13 +3214,13 @@
     },
     {
       "address": "0xf9e7a0db9b0d87b34e0662bc890992a686a6e725",
-      "balance_eth": 0.33267917596451135,
-      "balance_wei": "332679175964511386",
+      "balance_eth": 0.3326791759771582,
+      "balance_wei": "332679175977158205",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "382796925555000000",
-          "weth_share": 0.33267917596451135
+          "weth_share": 0.3326791759771582
         }
       ]
     },
@@ -3243,37 +3243,37 @@
     },
     {
       "address": "0xa2dcf851de9cbfb02f3a33890eb58d77e54667f9",
-      "balance_eth": 0.32819142569827814,
-      "balance_wei": "328191425698278124",
+      "balance_eth": 0.3281914257107544,
+      "balance_wei": "328191425710754342",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "377633100679000000",
-          "weth_share": 0.32819142569827814
+          "weth_share": 0.3281914257107544
         }
       ]
     },
     {
       "address": "0xd7812f6332aa71a5194d552ed8ad8aef136a7516",
-      "balance_eth": 0.32177553235342654,
-      "balance_wei": "321775532353426536",
+      "balance_eth": 0.32177553236565887,
+      "balance_wei": "321775532365658852",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "370250660104000000",
-          "weth_share": 0.32177553235342654
+          "weth_share": 0.32177553236565887
         }
       ]
     },
     {
       "address": "0x09f3c4e3cc9abd59414ceb494fb2b14729087d27",
-      "balance_eth": 0.3203323465298715,
-      "balance_wei": "320332346529871537",
+      "balance_eth": 0.32033234543410377,
+      "balance_wei": "320332345434103721",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "315045656300000000",
-          "weth_share": 0.31184819936123287
+          "weth_share": 0.3118481982654651
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -3426,8 +3426,8 @@
     },
     {
       "address": "0x802df9932e347fcbe56bfa2721d70e16d8efc190",
-      "balance_eth": 0.2988037543587032,
-      "balance_wei": "298803754358703226",
+      "balance_eth": 0.2988037543596451,
+      "balance_wei": "298803754359645139",
       "set_positions": [
         {
           "rebalancing_set": "0xb9ffe0b8ee2d1af94202ffed366520300748a4d8",
@@ -3452,7 +3452,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "28510032836000000",
-          "weth_share": 0.024777352160940715
+          "weth_share": 0.024777352161882628
         },
         {
           "rebalancing_set": "0xa360f2af3f957906468c0fd7526391aed08ae3db",
@@ -3529,13 +3529,13 @@
     },
     {
       "address": "0x5d50fc614a35cbf1457b6bdda17bebc741aa0876",
-      "balance_eth": 0.28952794886464284,
-      "balance_wei": "289527948864642820",
+      "balance_eth": 0.2895279488756492,
+      "balance_wei": "289527948875649243",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "333145013860000000",
-          "weth_share": 0.28952794886464284
+          "weth_share": 0.2895279488756492
         }
       ]
     },
@@ -3553,25 +3553,25 @@
     },
     {
       "address": "0xfe917d923d027cc6d4c4a4623b8ecbd4ac9175bc",
-      "balance_eth": 0.28533585496940433,
-      "balance_wei": "285335854969404327",
+      "balance_eth": 0.2853358549802514,
+      "balance_wei": "285335854980251388",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "328321385660000000",
-          "weth_share": 0.28533585496940433
+          "weth_share": 0.2853358549802514
         }
       ]
     },
     {
       "address": "0x8ac747b56f8459a88b3bd72e3b7c0093a1880832",
-      "balance_eth": 0.28190351598142005,
-      "balance_wei": "281903515981420039",
+      "balance_eth": 0.2819035159921366,
+      "balance_wei": "281903515992136619",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "324371968603000000",
-          "weth_share": 0.28190351598142005
+          "weth_share": 0.2819035159921366
         }
       ]
     },
@@ -3589,13 +3589,13 @@
     },
     {
       "address": "0xb5603c8f49e19c7928abd580b79796a7d9b0bce3",
-      "balance_eth": 0.2740155045375339,
-      "balance_wei": "274015504537533925",
+      "balance_eth": 0.27401550418972154,
+      "balance_wei": "274015504189721539",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.09898508140809842
+          "weth_share": 0.09898508106028601
         },
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -3681,13 +3681,13 @@
     },
     {
       "address": "0x188e7c7acc272e85e245dd5771df5abf1498ec97",
-      "balance_eth": 0.25692087264966124,
-      "balance_wei": "256920872649661226",
+      "balance_eth": 0.25692087174689626,
+      "balance_wei": "256920871746896277",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "259555146083500000",
-          "weth_share": 0.25692087264966124
+          "weth_share": 0.25692087174689626
         }
       ]
     },
@@ -3705,13 +3705,13 @@
     },
     {
       "address": "0xcfccd9cf276b1d1ececb1be33ac45f9a62d01422",
-      "balance_eth": 0.25321989834656167,
-      "balance_wei": "253219898346561649",
+      "balance_eth": 0.2532198983511723,
+      "balance_wei": "253219898351172306",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "139556447282000000",
-          "weth_share": 0.12128499677733137
+          "weth_share": 0.12128499678194203
         },
         {
           "rebalancing_set": "0x316b13b951efe25aad1cb565385b23869a7d4c48",
@@ -3727,13 +3727,13 @@
     },
     {
       "address": "0x91c0bc143e94a7330f409be79505214bf5005f4c",
-      "balance_eth": 0.250992261039359,
-      "balance_wei": "250992261039359000",
+      "balance_eth": 0.2509922610489005,
+      "balance_wei": "250992261048900486",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "288803967322000000",
-          "weth_share": 0.250992261039359
+          "weth_share": 0.2509922610489005
         }
       ]
     },
@@ -3811,13 +3811,13 @@
     },
     {
       "address": "0xce1b020fa23706005d99a9639fdafa08d78981fb",
-      "balance_eth": 0.23030483200139693,
-      "balance_wei": "230304832001396917",
+      "balance_eth": 0.23030483201015198,
+      "balance_wei": "230304832010151969",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "265000000000000000",
-          "weth_share": 0.23030483200139693
+          "weth_share": 0.23030483201015198
         }
       ]
     },
@@ -3859,13 +3859,13 @@
     },
     {
       "address": "0x5b45275ed2947a78a4f03f2c720ac280ff35aaa9",
-      "balance_eth": 0.22378068719447433,
-      "balance_wei": "223780687194474326",
+      "balance_eth": 0.2237806872029814,
+      "balance_wei": "223780687202981362",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "257493000000000000",
-          "weth_share": 0.22378068719447433
+          "weth_share": 0.2237806872029814
         }
       ]
     },
@@ -3897,24 +3897,6 @@
           "weth_share": 0.22274398855895766
         }
       ]
-    },
-    {
-      "address": "0x3f7799952bc8d383fd9a4867d1cb99cf9315611c",
-      "balance_eth": 0,
-      "balance_wei": "0",
-      "set_positions": [
-        {
-          "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
-          "balance_raw": "222862808191000000",
-          "weth_share": 0.22060093211623555
-        },
-        {
-          "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
-          "balance_raw": "260149003100000000",
-          "weth_share": 3.5732433e-11
-        }
-      ],
-      "claimed": true
     },
     {
       "address": "0xbf9cd2a1df5088d3c64ca23b05a4dd1cb3e44629",
@@ -4139,13 +4121,13 @@
     },
     {
       "address": "0xf538164b80c68ae131b91f5bf3cbaa776fba1778",
-      "balance_eth": 0.18573321987625124,
-      "balance_wei": "185733219876251222",
+      "balance_eth": 0.18573321988331187,
+      "balance_wei": "185733219883311882",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "213713723848000000",
-          "weth_share": 0.18573321987625124
+          "weth_share": 0.18573321988331187
         }
       ]
     },
@@ -4271,13 +4253,13 @@
     },
     {
       "address": "0xad275522aa64ad34ff45f461ce1d2fd857600fd3",
-      "balance_eth": 0.1738149675482241,
-      "balance_wei": "173814967548224088",
+      "balance_eth": 0.17381496755483167,
+      "balance_wei": "173814967554831675",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "200000000000000000",
-          "weth_share": 0.1738149675482241
+          "weth_share": 0.17381496755483167
         }
       ]
     },
@@ -4483,13 +4465,13 @@
     },
     {
       "address": "0xe60f9cf1eff391fb5de92747de489fd079b66f2a",
-      "balance_eth": 0.15541772570707268,
-      "balance_wei": "155417725707072660",
+      "balance_eth": 0.15541772571019197,
+      "balance_wei": "155417725710191965",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "94415869030000000",
-          "weth_share": 0.08205445605743412
+          "weth_share": 0.08205445606055344
         },
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
@@ -4500,13 +4482,13 @@
     },
     {
       "address": "0xff40ad1151211fea1835fa65a23a129b7e151256",
-      "balance_eth": 0.1547072720636796,
-      "balance_wei": "154707272063679569",
+      "balance_eth": 0.1547072716552155,
+      "balance_wei": "154707271655215495",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "117438046700000000",
-          "weth_share": 0.11624614613007563
+          "weth_share": 0.11624614572161156
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -4538,17 +4520,17 @@
         {
           "rebalancing_set": "0xc5defd9d432c705e6defaef403d300081bc40901",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.000067027616141215
+          "weth_share": 6.7027616141215e-05
         },
         {
           "rebalancing_set": "0x8e4dbf540bf814c044785218b58c930b20a56be1",
           "balance_raw": "10000000000000000",
-          "weth_share": 3.06879390627e-7
+          "weth_share": 3.06879390627e-07
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
           "balance_raw": "12874000000",
-          "weth_share": 3.012991164e-9
+          "weth_share": 3.012991164e-09
         },
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
@@ -4655,25 +4637,25 @@
     },
     {
       "address": "0xb1bf41ed58dd36134f08a1bef12ca448bd9a85ff",
-      "balance_eth": 0.14327352657772344,
-      "balance_wei": "143273526577723446",
+      "balance_eth": 0.14327352658317,
+      "balance_wei": "143273526583169998",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "164857524756000000",
-          "weth_share": 0.14327352657772344
+          "weth_share": 0.14327352658317
         }
       ]
     },
     {
       "address": "0x5ac5277794934201644b46ac6bd4c77cd59a39f6",
-      "balance_eth": 0.14239252539730451,
-      "balance_wei": "142392525397304534",
+      "balance_eth": 0.1423925254027176,
+      "balance_wei": "142392525402717595",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "163843801723000000",
-          "weth_share": 0.14239252539730451
+          "weth_share": 0.1423925254027176
         }
       ]
     },
@@ -4742,20 +4724,20 @@
     },
     {
       "address": "0x6c635fb8e325af5fd91ab9fea8761447f6483ed4",
-      "balance_eth": 0.13762724472284388,
-      "balance_wei": "137627244722843891",
+      "balance_eth": 0.1376272442392512,
+      "balance_wei": "137627244239251214",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "139038371000000000",
-          "weth_share": 0.13762724472284388
+          "weth_share": 0.1376272442392512
         }
       ]
     },
     {
       "address": "0xc69a5f971025e46a90e7c65f7b30f3ffa5071168",
-      "balance_eth": 0.13489569526343945,
-      "balance_wei": "134895695263439447",
+      "balance_eth": 0.1348956952655604,
+      "balance_wei": "134895695265560389",
       "set_positions": [
         {
           "rebalancing_set": "0x5958107be1ecc8d0d1593b3d7cc75f5e48304682",
@@ -4765,7 +4747,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "64197177263000000",
-          "weth_share": 0.05579215141327967
+          "weth_share": 0.055792151415400615
         },
         {
           "rebalancing_set": "0x5cd487ce4db7091292f2e914f7b31445bd4a5e1b",
@@ -4840,7 +4822,7 @@
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
           "balance_raw": "100000000000000",
-          "weth_share": 0.000064568531902946
+          "weth_share": 6.4568531902946e-05
         }
       ]
     },
@@ -4870,8 +4852,8 @@
     },
     {
       "address": "0xf0581a414bfecb0f8f9233a3ab45e6fb56d6f07e",
-      "balance_eth": 0.1291691874259615,
-      "balance_wei": "129169187425961516",
+      "balance_eth": 0.1291691874281915,
+      "balance_wei": "129169187428191492",
       "set_positions": [
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -4881,7 +4863,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "67497438165000000",
-          "weth_share": 0.05866032512118869
+          "weth_share": 0.05866032512341866
         }
       ]
     },
@@ -4916,13 +4898,13 @@
     },
     {
       "address": "0xb98c62e6bb85f31666d8a0ac1f1f5fee27a008de",
-      "balance_eth": 0.12595944683209512,
-      "balance_wei": "125959446832095104",
+      "balance_eth": 0.12595944683688345,
+      "balance_wei": "125959446836883460",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "144935098063000000",
-          "weth_share": 0.12595944683209512
+          "weth_share": 0.12595944683688345
         }
       ]
     },
@@ -4940,13 +4922,13 @@
     },
     {
       "address": "0x6b9a14ea7635a5e3a4503b14f1f438388e5424d3",
-      "balance_eth": 0.12496794862573485,
-      "balance_wei": "124967948625734847",
+      "balance_eth": 0.12496794818662423,
+      "balance_wei": "124967948186624227",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "126249276000000000",
-          "weth_share": 0.12496794862573485
+          "weth_share": 0.12496794818662423
         }
       ]
     },
@@ -5003,25 +4985,25 @@
     },
     {
       "address": "0x0c1751089408a60c47980306cee6af9891741b58",
-      "balance_eth": 0.12063664535968846,
-      "balance_wei": "120636645359688458",
+      "balance_eth": 0.12063664536427446,
+      "balance_wei": "120636645364274468",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "138810422441000000",
-          "weth_share": 0.12063664535968846
+          "weth_share": 0.12063664536427446
         }
       ]
     },
     {
       "address": "0x4fc7b43e79d6afc0eb982c96dd9c025fdaa1504a",
-      "balance_eth": 0.12037193891132926,
-      "balance_wei": "120371938911329261",
+      "balance_eth": 0.12037193848836804,
+      "balance_wei": "120371938488368035",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "121606142258000000",
-          "weth_share": 0.12037193891132926
+          "weth_share": 0.12037193848836804
         }
       ]
     },
@@ -5039,13 +5021,13 @@
     },
     {
       "address": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
-      "balance_eth": 0.11749891806259949,
-      "balance_wei": "117498918062599483",
+      "balance_eth": 0.11749891806706621,
+      "balance_wei": "117498918067066212",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "135200000000000000",
-          "weth_share": 0.11749891806259949
+          "weth_share": 0.11749891806706621
         }
       ]
     },
@@ -5111,8 +5093,8 @@
     },
     {
       "address": "0xab7010ff79fcfe9be0100c987b279f9d762af356",
-      "balance_eth": 0.11232725435617948,
-      "balance_wei": "112327254356179476",
+      "balance_eth": 0.11232725419155351,
+      "balance_wei": "112327254191553507",
       "set_positions": [
         {
           "rebalancing_set": "0x09e4bdfb273245063ef5e800d891eff7d04f9b83",
@@ -5122,7 +5104,7 @@
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "47331830207000000",
-          "weth_share": 0.046851450662341865
+          "weth_share": 0.0468514504977159
         },
         {
           "rebalancing_set": "0x9f49ed43c90a540d1cf12f6170ace8d0b88a14e6",
@@ -5133,8 +5115,8 @@
     },
     {
       "address": "0x207b71ed1878585c179662988f1bc7fe5c2abad1",
-      "balance_eth": 0.11184805862006209,
-      "balance_wei": "111848058620062072",
+      "balance_eth": 0.11184805862097089,
+      "balance_wei": "111848058620970872",
       "set_positions": [
         {
           "rebalancing_set": "0xb9ffe0b8ee2d1af94202ffed366520300748a4d8",
@@ -5149,14 +5131,14 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "27507773862000000",
-          "weth_share": 0.023906314105737084
+          "weth_share": 0.023906314106645885
         }
       ]
     },
     {
       "address": "0x460cee44370d28749d2092065d8c241d5c22da3e",
-      "balance_eth": 0.11119658612346141,
-      "balance_wei": "111196586123461408",
+      "balance_eth": 0.11119658612492453,
+      "balance_wei": "111196586124924530",
       "set_positions": [
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -5166,7 +5148,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "44286122148000000",
-          "weth_share": 0.03848795441995655
+          "weth_share": 0.03848795442141966
         }
       ]
     },
@@ -5201,13 +5183,13 @@
     },
     {
       "address": "0x26bb009ba4a1ac2a653c0c7774662ce356fb7706",
-      "balance_eth": 0.10950007450761343,
-      "balance_wei": "109500074507613423",
+      "balance_eth": 0.10950007451177608,
+      "balance_wei": "109500074511776075",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "125996139518000000",
-          "weth_share": 0.10950007450761343
+          "weth_share": 0.10950007451177608
         }
       ]
     },
@@ -5237,13 +5219,13 @@
     },
     {
       "address": "0x30b322348bda831ef99a9e50804fa4690a9f3a41",
-      "balance_eth": 0.1055393109857097,
-      "balance_wei": "105539310985709705",
+      "balance_eth": 0.10553931098972179,
+      "balance_wei": "105539310989721789",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "121438691356000000",
-          "weth_share": 0.1055393109857097
+          "weth_share": 0.10553931098972179
         }
       ]
     },
@@ -5285,13 +5267,13 @@
     },
     {
       "address": "0x8f77989113daefaf5a266c358a52693156eaf186",
-      "balance_eth": 0.10392515010808336,
-      "balance_wei": "103925150108083359",
+      "balance_eth": 0.10392515011203408,
+      "balance_wei": "103925150112034080",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "119581358929000000",
-          "weth_share": 0.10392515010808336
+          "weth_share": 0.10392515011203408
         }
       ]
     },
@@ -5333,13 +5315,13 @@
     },
     {
       "address": "0xb912549a2b525cc35f8ba14813112c81cf79f624",
-      "balance_eth": 0.10237273544811808,
-      "balance_wei": "102372735448118083",
+      "balance_eth": 0.1023727354520098,
+      "balance_wei": "102372735452009789",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "117795074719000000",
-          "weth_share": 0.10237273544811808
+          "weth_share": 0.1023727354520098
         }
       ]
     },
@@ -5357,13 +5339,13 @@
     },
     {
       "address": "0x6e7bebfb3237b7fdb20b7969e42349b00e325d89",
-      "balance_eth": 0.10096478303626039,
-      "balance_wei": "100964783036260378",
+      "balance_eth": 0.10096478268149174,
+      "balance_wei": "100964782681491743",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "102000000000000000",
-          "weth_share": 0.10096478303626039
+          "weth_share": 0.10096478268149174
         }
       ]
     },
@@ -5393,25 +5375,25 @@
     },
     {
       "address": "0x7869ea23651da0c7f915645c90e2d102964c8b93",
-      "balance_eth": 0.0992765013080802,
-      "balance_wei": "99276501308080208",
+      "balance_eth": 0.09927650095924384,
+      "balance_wei": "99276500959243834",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "100294407900500000",
-          "weth_share": 0.0992765013080802
+          "weth_share": 0.09927650095924384
         }
       ]
     },
     {
       "address": "0x9d11593aafa155e63e30ff5b2c82947a65aebb1d",
-      "balance_eth": 0.09898508140809842,
-      "balance_wei": "98985081408098409",
+      "balance_eth": 0.09898508106028601,
+      "balance_wei": "98985081060286023",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.09898508140809842
+          "weth_share": 0.09898508106028601
         }
       ]
     },
@@ -5497,13 +5479,13 @@
     },
     {
       "address": "0xf59498c80e491be2b56dc306971e39906e4c63da",
-      "balance_eth": 0.09563547148943057,
-      "balance_wei": "95635471489430563",
+      "balance_eth": 0.09563547115338798,
+      "balance_wei": "95635471153387988",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "96616045700000000",
-          "weth_share": 0.09563547148943057
+          "weth_share": 0.09563547115338798
         }
       ]
     },
@@ -5531,13 +5513,13 @@
     },
     {
       "address": "0x03d2c91e06cb7c4a6e50c983c9e81f594a180d25",
-      "balance_eth": 0.09495996554608531,
-      "balance_wei": "94959965546085313",
+      "balance_eth": 0.09495996554969521,
+      "balance_wei": "94959965549695222",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "109265579237000000",
-          "weth_share": 0.09495996554608531
+          "weth_share": 0.09495996554969521
         }
       ]
     },
@@ -5603,13 +5585,13 @@
     },
     {
       "address": "0x25bb6e990b5c52db86b06581b9961fda64a63bbf",
-      "balance_eth": 0.09328674071123261,
-      "balance_wei": "93286740711232610",
+      "balance_eth": 0.09328674071477891,
+      "balance_wei": "93286740714778911",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "107340284933000000",
-          "weth_share": 0.09328674071123261
+          "weth_share": 0.09328674071477891
         }
       ]
     },
@@ -5656,13 +5638,13 @@
     },
     {
       "address": "0xd5679891c8620e315f6d6ec10ab9a5820ac1a4f4",
-      "balance_eth": 0.09063325778753534,
-      "balance_wei": "90633257787535339",
+      "balance_eth": 0.09063325778996445,
+      "balance_wei": "90633257789964447",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "73524806991000000",
-          "weth_share": 0.06389855970565052
+          "weth_share": 0.06389855970807963
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -5714,8 +5696,8 @@
     },
     {
       "address": "0x65ab233b784543aceb12d79b09d49bbfbefe4c3c",
-      "balance_eth": 0.08912209572074677,
-      "balance_wei": "89122095720746769",
+      "balance_eth": 0.08912209572239867,
+      "balance_wei": "89122095722398665",
       "set_positions": [
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -5725,7 +5707,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50000000000000000",
-          "weth_share": 0.04345374188705602
+          "weth_share": 0.04345374188870792
         }
       ]
     },
@@ -5794,73 +5776,73 @@
     },
     {
       "address": "0x079835276cc630a89431c76d0605a38facf1f7be",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
     {
       "address": "0x6768ad0af9c974426feb0a5c19836644ee888c8e",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
     {
       "address": "0x734e4acf938dd628dc5e7481acb7f87ee4d54525",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
     {
       "address": "0x7bd3429450f4d887bd268c757c26ec90dd3ca9e5",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
     {
       "address": "0xd71da3bdf3442b65243cbf29aa026a5221fbae4f",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
     {
       "address": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
-      "balance_eth": 0.08690748377411205,
-      "balance_wei": "86907483774112044",
+      "balance_eth": 0.08690748377741583,
+      "balance_wei": "86907483777415837",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "100000000000000000",
-          "weth_share": 0.08690748377411205
+          "weth_share": 0.08690748377741583
         }
       ]
     },
@@ -5889,18 +5871,6 @@
       ]
     },
     {
-      "address": "0xff04bf6e6de885b8d5d7fc0450a463c14021f2fd",
-      "balance_eth": 0.08597008965359225,
-      "balance_wei": "85970089653592261",
-      "set_positions": [
-        {
-          "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
-          "balance_raw": "98921388492898683",
-          "weth_share": 0.08597008965359225
-        }
-      ]
-    },
-    {
       "address": "0xf07d4856d62ee3c139c92c301d4191181988fe97",
       "balance_eth": 0.08551189443180779,
       "balance_wei": "85511894431807794",
@@ -5914,13 +5884,13 @@
     },
     {
       "address": "0x52ecfc3cf25e10a654b102250f1ac3ebcbd91f69",
-      "balance_eth": 0.0852826017171942,
-      "balance_wei": "85282601717194205",
+      "balance_eth": 0.08528260171909938,
+      "balance_wei": "85282601719099373",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "57666086158000000",
-          "weth_share": 0.05011614447092932
+          "weth_share": 0.05011614447283449
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
@@ -5931,13 +5901,13 @@
     },
     {
       "address": "0xd3aaf302714dd9fd63a1ef358709b13651f3dc8c",
-      "balance_eth": 0.0851722247736395,
-      "balance_wei": "85172224773639505",
+      "balance_eth": 0.08517222477687733,
+      "balance_wei": "85172224776877333",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "98003326152000000",
-          "weth_share": 0.0851722247736395
+          "weth_share": 0.08517222477687733
         }
       ]
     },
@@ -5962,6 +5932,18 @@
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
           "balance_raw": "200000000000000000",
           "weth_share": 0.08484147131696834
+        }
+      ]
+    },
+    {
+      "address": "0xff04bf6e6de885b8d5d7fc0450a463c14021f2fd",
+      "balance_eth": 0.08484029236775402,
+      "balance_wei": "84840292367754014",
+      "set_positions": [
+        {
+          "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
+          "balance_raw": "97621388492898683",
+          "weth_share": 0.08484029236775402
         }
       ]
     },
@@ -6037,25 +6019,25 @@
     },
     {
       "address": "0x29285ef817e8fb648458b2434de8c99f83a6a7b5",
-      "balance_eth": 0.08182515603585493,
-      "balance_wei": "81825156035854930",
+      "balance_eth": 0.08182515603896552,
+      "balance_wei": "81825156038965519",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "94152025214000000",
-          "weth_share": 0.08182515603585493
+          "weth_share": 0.08182515603896552
         }
       ]
     },
     {
       "address": "0xf62ff63768819731092a4ad392519c7e3f14666c",
-      "balance_eth": 0.08164383429101911,
-      "balance_wei": "81643834291019106",
+      "balance_eth": 0.0816438342922809,
+      "balance_wei": "81643834292280906",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "38192477136000000",
-          "weth_share": 0.03319212086990065
+          "weth_share": 0.03319212087116245
         },
         {
           "rebalancing_set": "0x316b13b951efe25aad1cb565385b23869a7d4c48",
@@ -6154,42 +6136,42 @@
     },
     {
       "address": "0xf96ae26f355b7dc08be22acee79e4bfee4c28d72",
-      "balance_eth": 0.07992728089319101,
-      "balance_wei": "79927280893191013",
+      "balance_eth": 0.07992728089622946,
+      "balance_wei": "79927280896229454",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "91968237282000000",
-          "weth_share": 0.07992728089319101
+          "weth_share": 0.07992728089622946
         }
       ]
     },
     {
       "address": "0xc65cd5fe85f3fe2c37f94d767ae3f0d7d0ee1c69",
-      "balance_eth": 0.07942252588536695,
-      "balance_wei": "79422525885366963",
+      "balance_eth": 0.0794225258883862,
+      "balance_wei": "79422525888386215",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "91387441491000000",
-          "weth_share": 0.07942252588536695
+          "weth_share": 0.0794225258883862
         }
       ]
     },
     {
       "address": "0x5863032384427fbea643dacda3679c51a2b13b9f",
-      "balance_eth": 0.07918820830767853,
-      "balance_wei": "79188208307678527",
+      "balance_eth": 0.07918820802942862,
+      "balance_wei": "79188208029428618",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "80000000000000000",
-          "weth_share": 0.07918806512647872
+          "weth_share": 0.07918806484822881
         },
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "14461873600000000",
-          "weth_share": 1.431811998e-7
+          "weth_share": 1.431811998e-07
         }
       ]
     },
@@ -6294,13 +6276,13 @@
     },
     {
       "address": "0x4d37f28d2db99e8d35a6c725a5f1749a085850a3",
-      "balance_eth": 0.07613419455954386,
-      "balance_wei": "76134194559543857",
+      "balance_eth": 0.07613419456190566,
+      "balance_wei": "76134194561905660",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "71487623398000000",
-          "weth_share": 0.062128094705115176
+          "weth_share": 0.062128094707476975
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -6386,8 +6368,8 @@
     },
     {
       "address": "0x7dd0cb21e7c74776bd57f939c4f608246d32f6c4",
-      "balance_eth": 0.07476363184486019,
-      "balance_wei": "74763631844860193",
+      "balance_eth": 0.07476363184576262,
+      "balance_wei": "74763631845762629",
       "set_positions": [
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -6397,7 +6379,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "27315132536000000",
-          "weth_share": 0.0237388943766014
+          "weth_share": 0.023738894377503837
         },
         {
           "rebalancing_set": "0x316b13b951efe25aad1cb565385b23869a7d4c48",
@@ -6562,8 +6544,8 @@
     },
     {
       "address": "0x119c26cd0091e3094d7d539e1ed5fe805d474706",
-      "balance_eth": 0.06993574378084179,
-      "balance_wei": "69935743780841781",
+      "balance_eth": 0.06993574371127931,
+      "balance_wei": "69935743711279304",
       "set_positions": [
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -6573,19 +6555,19 @@
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "20000000000000000",
-          "weth_share": 0.01979701628161968
+          "weth_share": 0.019797016212057202
         }
       ]
     },
     {
       "address": "0xb3109e92127d5a66b56f83c8b981b7ba3d5cf0d6",
-      "balance_eth": 0.06952598701928964,
-      "balance_wei": "69525987019289635",
+      "balance_eth": 0.06952598702193268,
+      "balance_wei": "69525987021932670",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "80000000000000000",
-          "weth_share": 0.06952598701928964
+          "weth_share": 0.06952598702193268
         }
       ]
     },
@@ -6627,8 +6609,8 @@
     },
     {
       "address": "0x7bd36cccaf0823b12d25ae7bdae6e95f9fe0ae09",
-      "balance_eth": 0.06855451996197409,
-      "balance_wei": "68554519961974089",
+      "balance_eth": 0.0685545199628231,
+      "balance_wei": "68554519962823097",
       "set_positions": [
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -6638,19 +6620,19 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "25697960527000000",
-          "weth_share": 0.02233345087528024
+          "weth_share": 0.022333450876129247
         }
       ]
     },
     {
       "address": "0x0c713d257e6126b5af10f1663b4a78046532f117",
-      "balance_eth": 0.06852594652302844,
-      "balance_wei": "68525946523028446",
+      "balance_eth": 0.06852594652563346,
+      "balance_wei": "68525946525633464",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "78849304510000000",
-          "weth_share": 0.06852594652302844
+          "weth_share": 0.06852594652563346
         }
       ]
     },
@@ -6668,13 +6650,13 @@
     },
     {
       "address": "0xecfb74f1f9a51d22d21b387997b603b4cd85b71f",
-      "balance_eth": 0.06725090894128014,
-      "balance_wei": "67250908941280138",
+      "balance_eth": 0.06725090894383669,
+      "balance_wei": "67250908943836685",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "77382183928000000",
-          "weth_share": 0.06725090894128014
+          "weth_share": 0.06725090894383669
         }
       ]
     },
@@ -6716,13 +6698,13 @@
     },
     {
       "address": "0xddf1eec586d8f8f0eb8c5a3bf51fb99379a55684",
-      "balance_eth": 0.06538952488486732,
-      "balance_wei": "65389524884867325",
+      "balance_eth": 0.06538952488735311,
+      "balance_wei": "65389524887353112",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "75240384424000000",
-          "weth_share": 0.06538952488486732
+          "weth_share": 0.06538952488735311
         }
       ]
     },
@@ -6740,13 +6722,13 @@
     },
     {
       "address": "0x2be9667c0903df0b906bdb7a51f78d2041f36685",
-      "balance_eth": 0.06472528705729445,
-      "balance_wei": "64725287057294446",
+      "balance_eth": 0.06472528705975499,
+      "balance_wei": "64725287059754981",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "74476079903000000",
-          "weth_share": 0.06472528705729445
+          "weth_share": 0.06472528705975499
         }
       ]
     },
@@ -6776,13 +6758,13 @@
     },
     {
       "address": "0xe12fe53d1e38576a4d661a4e87358ed9bcc54283",
-      "balance_eth": 0.06431153799284291,
-      "balance_wei": "64311537992842912",
+      "balance_eth": 0.06431153799528772,
+      "balance_wei": "64311537995287719",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "74000000000000000",
-          "weth_share": 0.06431153799284291
+          "weth_share": 0.06431153799528772
         }
       ]
     },
@@ -6800,13 +6782,13 @@
     },
     {
       "address": "0x453f9d2886e2a826431af67054f67431c8a30a6b",
-      "balance_eth": 0.06338692038233454,
-      "balance_wei": "63386920382334544",
+      "balance_eth": 0.0633869203847442,
+      "balance_wei": "63386920384744202",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "72936089770000000",
-          "weth_share": 0.06338692038233454
+          "weth_share": 0.0633869203847442
         }
       ]
     },
@@ -6836,13 +6818,13 @@
     },
     {
       "address": "0xe91d8c1b9dc75ae282b7936ba9ab62b242d07c35",
-      "balance_eth": 0.06092032254070606,
-      "balance_wei": "60920322540706061",
+      "balance_eth": 0.06092032254302195,
+      "balance_wei": "60920322543021951",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "70097901694000000",
-          "weth_share": 0.06092032254070606
+          "weth_share": 0.06092032254302195
         }
       ]
     },
@@ -7000,13 +6982,13 @@
     },
     {
       "address": "0xec3281124d4c2fca8a88e3076c1e7749cfecb7f2",
-      "balance_eth": 0.05731379842606152,
-      "balance_wei": "57313798426061518",
+      "balance_eth": 0.0573137984282403,
+      "balance_wei": "57313798428240306",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "65948058713827500",
-          "weth_share": 0.05731379842606152
+          "weth_share": 0.0573137984282403
         }
       ]
     },
@@ -7105,7 +7087,7 @@
         {
           "rebalancing_set": "0x15822a64c8cb27d7828c45e0aafc3e6c5decd172",
           "balance_raw": "69852185500000000",
-          "weth_share": 9.86379081862e-7
+          "weth_share": 9.86379081862e-07
         }
       ]
     },
@@ -7169,13 +7151,13 @@
     },
     {
       "address": "0xc04abbc9ff0e6630c22a349915ae37e2b8a3753d",
-      "balance_eth": 0.0535788714766765,
-      "balance_wei": "53578871476676500",
+      "balance_eth": 0.053578871478713305,
+      "balance_wei": "53578871478713304",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "61650469154000000",
-          "weth_share": 0.0535788714766765
+          "weth_share": 0.053578871478713305
         }
       ]
     },
@@ -7222,13 +7204,13 @@
     },
     {
       "address": "0xe1742987747b532535b10b24a2d7a540f3b4c768",
-      "balance_eth": 0.051912228447564546,
-      "balance_wei": "51912228447564543",
+      "balance_eth": 0.05191222835656405,
+      "balance_wei": "51912228356564048",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "26163672800000000",
-          "weth_share": 0.0258981328204285
+          "weth_share": 0.025898132729428005
         },
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -7249,13 +7231,13 @@
     },
     {
       "address": "0x118547b5b45cdb4459410fb41e25472a482bbd20",
-      "balance_eth": 0.051417181308559615,
-      "balance_wei": "51417181308559615",
+      "balance_eth": 0.05141718131051424,
+      "balance_wei": "51417181310514242",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "59163122755000000",
-          "weth_share": 0.051417181308559615
+          "weth_share": 0.05141718131051424
         }
       ]
     },
@@ -7273,13 +7255,13 @@
     },
     {
       "address": "0xb7904d07121bde0de63cd9f15d9b4293e9d04b76",
-      "balance_eth": 0.050902028992200934,
-      "balance_wei": "50902028992200933",
+      "balance_eth": 0.050902028993351216,
+      "balance_wei": "50902028993351215",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "34817004846000000",
-          "weth_share": 0.030258582837169257
+          "weth_share": 0.030258582838319534
         },
         {
           "rebalancing_set": "0xa6c040045d962e4b8efa00954c7d23ccd0a2b8ad",
@@ -7326,8 +7308,8 @@
     },
     {
       "address": "0x11ededebf63bef0ea2d2d071bdf88f71543ec6fb",
-      "balance_eth": 0.05008623104266376,
-      "balance_wei": "50086231042663763",
+      "balance_eth": 0.05008623104275363,
+      "balance_wei": "50086231042753634",
       "set_positions": [
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -7337,19 +7319,19 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2720236110452895",
-          "weth_share": 0.002364088756309386
+          "weth_share": 0.002364088756399257
         }
       ]
     },
     {
       "address": "0x1d15395f781e9e13bf77fc34f1663d6d3543c7fe",
-      "balance_eth": 0.04942293860088741,
-      "balance_wei": "49422938600887412",
+      "balance_eth": 0.049422938602766225,
+      "balance_wei": "49422938602766228",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "56868449591000000",
-          "weth_share": 0.04942293860088741
+          "weth_share": 0.049422938602766225
         }
       ]
     },
@@ -7420,13 +7402,13 @@
     },
     {
       "address": "0x733971e341b39a34d9c4c20bc98c102d38bcf770",
-      "balance_eth": 0.04792284890413648,
-      "balance_wei": "47922848904136484",
+      "balance_eth": 0.04792284890595827,
+      "balance_wei": "47922848905958274",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "55142373042000000",
-          "weth_share": 0.04792284890413648
+          "weth_share": 0.04792284890595827
         }
       ]
     },
@@ -7444,13 +7426,13 @@
     },
     {
       "address": "0xae97b64bac7da99317bd3c4a8287541e05d1fbf6",
-      "balance_eth": 0.047681471568544055,
-      "balance_wei": "47681471568544056",
+      "balance_eth": 0.047681471570356675,
+      "balance_wei": "47681471570356670",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "54864632478000000",
-          "weth_share": 0.047681471568544055
+          "weth_share": 0.047681471570356675
         }
       ]
     },
@@ -7557,13 +7539,13 @@
     },
     {
       "address": "0x950c6642b37e74a8d1feb21cabcc0843552da9c6",
-      "balance_eth": 0.045980937299692354,
-      "balance_wei": "45980937299692356",
+      "balance_eth": 0.04598093730144032,
+      "balance_wei": "45980937301440324",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "52907914604000000",
-          "weth_share": 0.045980937299692354
+          "weth_share": 0.04598093730144032
         }
       ]
     },
@@ -7653,13 +7635,13 @@
     },
     {
       "address": "0xcc506b3c2967022094c3b00276617883167bf32b",
-      "balance_eth": 0.04429896961835814,
-      "balance_wei": "44298969618358144",
+      "balance_eth": 0.0442989695329918,
+      "balance_wei": "44298969532991802",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "24543790097296785",
-          "weth_share": 0.024294690608442016
+          "weth_share": 0.024294690523075677
         },
         {
           "rebalancing_set": "0x09e4bdfb273245063ef5e800d891eff7d04f9b83",
@@ -7674,7 +7656,7 @@
         {
           "rebalancing_set": "0x2bf417fda6e73b8ea605df0f33ad029f8d4b795a",
           "balance_raw": "148427355761006520",
-          "weth_share": 1.209912266e-9
+          "weth_share": 1.209912266e-09
         }
       ]
     },
@@ -7697,25 +7679,25 @@
     },
     {
       "address": "0x4952753449e0de837d9321da6e0f4ee17682493b",
-      "balance_eth": 0.04363481625497447,
-      "balance_wei": "43634816254974469",
+      "balance_eth": 0.04363481625663325,
+      "balance_wei": "43634816256633249",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50208353021000000",
-          "weth_share": 0.04363481625497447
+          "weth_share": 0.04363481625663325
         }
       ]
     },
     {
       "address": "0x6b43f68e1ea9801fd01da5e30472316b124ed4fc",
-      "balance_eth": 0.04357397733840788,
-      "balance_wei": "43573977338407877",
+      "balance_eth": 0.043573977340064345,
+      "balance_wei": "43573977340064345",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50138348789000000",
-          "weth_share": 0.04357397733840788
+          "weth_share": 0.043573977340064345
         }
       ]
     },
@@ -7745,37 +7727,37 @@
     },
     {
       "address": "0x0b7d83600ab723baea7a110a8d71e560f6e42be8",
-      "balance_eth": 0.04345374188705602,
-      "balance_wei": "43453741887056022",
+      "balance_eth": 0.04345374188870792,
+      "balance_wei": "43453741888707918",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50000000000000000",
-          "weth_share": 0.04345374188705602
+          "weth_share": 0.04345374188870792
         }
       ]
     },
     {
       "address": "0x6389014c944e1acddbbb70a93b160be47a95d15f",
-      "balance_eth": 0.04345374188705602,
-      "balance_wei": "43453741887056022",
+      "balance_eth": 0.04345374188870792,
+      "balance_wei": "43453741888707918",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "50000000000000000",
-          "weth_share": 0.04345374188705602
+          "weth_share": 0.04345374188870792
         }
       ]
     },
     {
       "address": "0x3302359eda12f317f28ac4bdb3362665c42a79fe",
-      "balance_eth": 0.043311189818397426,
-      "balance_wei": "43311189818397421",
+      "balance_eth": 0.043311189820043894,
+      "balance_wei": "43311189820043898",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "49835972620000000",
-          "weth_share": 0.043311189818397426
+          "weth_share": 0.043311189820043894
         }
       ]
     },
@@ -7892,18 +7874,18 @@
     },
     {
       "address": "0x78b3a256061ce71fa266c2442ed08c04a784a7dd",
-      "balance_eth": 0.041641170336677,
-      "balance_wei": "41641170336677002",
+      "balance_eth": 0.041641170254720576,
+      "balance_wei": "41641170254720578",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "23761456993500000",
-          "weth_share": 0.023520297548766268
+          "weth_share": 0.023520297466120978
         },
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "20850762214000000",
-          "weth_share": 0.018120872787910736
+          "weth_share": 0.0181208727885996
         }
       ]
     },
@@ -7920,7 +7902,7 @@
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
           "balance_raw": "9823170000000",
-          "weth_share": 0.000010078224115505
+          "weth_share": 1.0078224115505e-05
         }
       ]
     },
@@ -7955,13 +7937,13 @@
     },
     {
       "address": "0x5416151897d3e678990543fd8b61d94ca0a490b0",
-      "balance_eth": 0.03952625175917562,
-      "balance_wei": "39526251759175612",
+      "balance_eth": 0.039526251760678206,
+      "balance_wei": "39526251760678204",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "45480837832000000",
-          "weth_share": 0.03952625175917562
+          "weth_share": 0.039526251760678206
         }
       ]
     },
@@ -8003,13 +7985,13 @@
     },
     {
       "address": "0x3168ae3420dc834c74e8bb36d3b2ddf17c18448d",
-      "balance_eth": 0.03784052827579243,
-      "balance_wei": "37840528275792430",
+      "balance_eth": 0.037840528171448715,
+      "balance_wei": "37840528171448714",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "30000000000000000",
-          "weth_share": 0.02969552442242952
+          "weth_share": 0.02969552431808581
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -8025,13 +8007,13 @@
     },
     {
       "address": "0x88fc9a8eb97c530315f2e813bdc5aec1e7fc2824",
-      "balance_eth": 0.03783998147658378,
-      "balance_wei": "37839981476583782",
+      "balance_eth": 0.03783998147802227,
+      "balance_wei": "37839981478022272",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "43540532798000000",
-          "weth_share": 0.03783998147658378
+          "weth_share": 0.03783998147802227
         }
       ]
     },
@@ -8119,13 +8101,13 @@
     },
     {
       "address": "0x58010e72cae9a82f2b8313ebcdd5ae18c941568e",
-      "balance_eth": 0.036201462035567705,
-      "balance_wei": "36201462035567703",
+      "balance_eth": 0.0362014620369439,
+      "balance_wei": "36201462036943904",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "41655172217000000",
-          "weth_share": 0.036201462035567705
+          "weth_share": 0.0362014620369439
         }
       ]
     },
@@ -8285,13 +8267,13 @@
     },
     {
       "address": "0x186f44e67a589f1852669ee2ebd9e72c467a70bf",
-      "balance_eth": 0.03293712358812391,
-      "balance_wei": "32937123588123909",
+      "balance_eth": 0.03293712358937602,
+      "balance_wei": "32937123589376016",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "37899064796000000",
-          "weth_share": 0.03293712358812391
+          "weth_share": 0.03293712358937602
         }
       ]
     },
@@ -8309,13 +8291,13 @@
     },
     {
       "address": "0x108da630a545c5c5fc499af78cf6c78be372d9c0",
-      "balance_eth": 0.03269806381700851,
-      "balance_wei": "32698063817008511",
+      "balance_eth": 0.03269806381825153,
+      "balance_wei": "32698063818251530",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "37623990935000000",
-          "weth_share": 0.03269806381700851
+          "weth_share": 0.03269806381825153
         }
       ]
     },
@@ -8350,25 +8332,25 @@
     },
     {
       "address": "0xc874fc904fcff2f32453e6b190ffe056f82466d1",
-      "balance_eth": 0.03160496373441358,
-      "balance_wei": "31604963734413576",
+      "balance_eth": 0.03160496373561504,
+      "balance_wei": "31604963735615040",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "36366216535000000",
-          "weth_share": 0.03160496373441358
+          "weth_share": 0.03160496373561504
         }
       ]
     },
     {
       "address": "0xc48819e6623c8ffbfe8b1fe14157fee90f8246bf",
-      "balance_eth": 0.03156501637142669,
-      "balance_wei": "31565016371426693",
+      "balance_eth": 0.03156501637262664,
+      "balance_wei": "31565016372626639",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "36320251146000000",
-          "weth_share": 0.03156501637142669
+          "weth_share": 0.03156501637262664
         }
       ]
     },
@@ -8415,13 +8397,13 @@
     },
     {
       "address": "0xdef36d534f279317842445b690b1733cd28e3362",
-      "balance_eth": 0.03105569516370116,
-      "balance_wei": "31055695163701162",
+      "balance_eth": 0.03105569516436192,
+      "balance_wei": "31055695164361921",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "20000000000000000",
-          "weth_share": 0.01738149675482241
+          "weth_share": 0.01738149675548317
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -8449,18 +8431,18 @@
     },
     {
       "address": "0xd67689ba08a116d86b3f505e03363eb4f15d2fa6",
-      "balance_eth": 0.030959659576119423,
-      "balance_wei": "30959659576119422",
+      "balance_eth": 0.030959659577296267,
+      "balance_wei": "30959659577296267",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "35621030826000000",
-          "weth_share": 0.0309573415852774
+          "weth_share": 0.030957341586454246
         },
         {
           "rebalancing_set": "0x15822a64c8cb27d7828c45e0aafc3e6c5decd172",
           "balance_raw": "164152635900000000",
-          "weth_share": 0.000002317990842023
+          "weth_share": 2.317990842023e-06
         }
       ]
     },
@@ -8478,13 +8460,13 @@
     },
     {
       "address": "0x5097ed0c48c07da2c50f5ed13ddc43d314c31f25",
-      "balance_eth": 0.03074353362831331,
-      "balance_wei": "30743533628313311",
+      "balance_eth": 0.03074353362948203,
+      "balance_wei": "30743533629482028",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "35375012937000000",
-          "weth_share": 0.03074353362831331
+          "weth_share": 0.03074353362948203
         }
       ]
     },
@@ -8502,13 +8484,13 @@
     },
     {
       "address": "0xc4e948d5136a955a9522f00a622dc2db86073c6c",
-      "balance_eth": 0.030545567816663975,
-      "balance_wei": "30545567816663976",
+      "balance_eth": 0.030545567709333386,
+      "balance_wei": "30545567709333389",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "30858759100000000",
-          "weth_share": 0.030545567816663975
+          "weth_share": 0.030545567709333386
         }
       ]
     },
@@ -8608,25 +8590,25 @@
     },
     {
       "address": "0xcb83722c32a5c5650dfc5db12af9c408e9e17181",
-      "balance_eth": 0.03020643123352724,
-      "balance_wei": "30206431233527239",
+      "balance_eth": 0.03020643123467554,
+      "balance_wei": "30206431234675539",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "34756996661000000",
-          "weth_share": 0.03020643123352724
+          "weth_share": 0.03020643123467554
         }
       ]
     },
     {
       "address": "0x52a9f4b674980f53b81f68e936ed8e71d813cb99",
-      "balance_eth": 0.03005521637636691,
-      "balance_wei": "30055216376366907",
+      "balance_eth": 0.030055216377509457,
+      "balance_wei": "30055216377509458",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "34583001453000000",
-          "weth_share": 0.03005521637636691
+          "weth_share": 0.030055216377509457
         }
       ]
     },
@@ -8656,13 +8638,13 @@
     },
     {
       "address": "0x9da2eb184822d8cca5e773d70cbe815f623cc547",
-      "balance_eth": 0.029891005496622543,
-      "balance_wei": "29891005496622546",
+      "balance_eth": 0.029891005497758857,
+      "balance_wei": "29891005497758854",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "34394052386000000",
-          "weth_share": 0.029891005496622543
+          "weth_share": 0.029891005497758857
         }
       ]
     },
@@ -8714,8 +8696,8 @@
     },
     {
       "address": "0xe022bdf73d5c61b9d9392ad51a41cac0c666beb1",
-      "balance_eth": 0.029089509577469988,
-      "balance_wei": "29089509577469988",
+      "balance_eth": 0.02908950957763964,
+      "balance_wei": "29089509577639638",
       "set_positions": [
         {
           "rebalancing_set": "0xa6c040045d962e4b8efa00954c7d23ccd0a2b8ad",
@@ -8735,7 +8717,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5135004400000000",
-          "weth_share": 0.004462703115729939
+          "weth_share": 0.004462703115899589
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
@@ -8787,13 +8769,13 @@
     },
     {
       "address": "0x43af85c1a4704bba694c3526586265a21845a259",
-      "balance_eth": 0.02864047516052357,
-      "balance_wei": "28640475160523568",
+      "balance_eth": 0.028640475161563407,
+      "balance_wei": "28640475161563406",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "31474068879000000",
-          "weth_share": 0.027353321304069773
+          "weth_share": 0.02735332130510961
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -8804,37 +8786,37 @@
     },
     {
       "address": "0x3858cabc26239038c74ad6b03b78b441383364be",
-      "balance_eth": 0.028283897990401864,
-      "balance_wei": "28283897990401864",
+      "balance_eth": 0.02828389799147708,
+      "balance_wei": "28283897991477078",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "32544835913000000",
-          "weth_share": 0.028283897990401864
+          "weth_share": 0.02828389799147708
         }
       ]
     },
     {
       "address": "0x20edfe3112170f943ffd6e487adc83f3dd2bf238",
-      "balance_eth": 0.02826886713250517,
-      "balance_wei": "28268867132505170",
+      "balance_eth": 0.028268867133579813,
+      "balance_wei": "28268867133579813",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "32527540673000000",
-          "weth_share": 0.02826886713250517
+          "weth_share": 0.028268867133579813
         }
       ]
     },
     {
       "address": "0x71da29334682c7c38c277605ff251b08731777a1",
-      "balance_eth": 0.028233571100076297,
-      "balance_wei": "28233571100076295",
+      "balance_eth": 0.028233571023557568,
+      "balance_wei": "28233571023557570",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "22000000000000000",
-          "weth_share": 0.021776717909781647
+          "weth_share": 0.021776717833262925
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -8857,25 +8839,25 @@
     },
     {
       "address": "0x54a7a55fd043009105c1972cafced8124863e2a6",
-      "balance_eth": 0.027983420556236874,
-      "balance_wei": "27983420556236877",
+      "balance_eth": 0.02798342055730067,
+      "balance_wei": "27983420557300669",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "32199091886000000",
-          "weth_share": 0.027983420556236874
+          "weth_share": 0.02798342055730067
         }
       ]
     },
     {
       "address": "0x2b156c2be0f1d88f762d5d001b3475f35cf5ba84",
-      "balance_eth": 0.027720412969965084,
-      "balance_wei": "27720412969965083",
+      "balance_eth": 0.027720412971018876,
+      "balance_wei": "27720412971018876",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "31896462498000000",
-          "weth_share": 0.027720412969965084
+          "weth_share": 0.027720412971018876
         }
       ]
     },
@@ -8975,13 +8957,13 @@
     },
     {
       "address": "0x6f3880d41ec7a530dae28eeb61ad6afbbcbd715d",
-      "balance_eth": 0.02561448810010115,
-      "balance_wei": "25614488100101152",
+      "balance_eth": 0.025614488010097324,
+      "balance_wei": "25614488010097324",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "25877119800000000",
-          "weth_share": 0.02561448810010115
+          "weth_share": 0.025614488010097324
         }
       ]
     },
@@ -9105,13 +9087,13 @@
     },
     {
       "address": "0x9bdf8554a523dbcb5df4d071641ba17e74f91320",
-      "balance_eth": 0.024170029716850287,
-      "balance_wei": "24170029716850288",
+      "balance_eth": 0.02417002971776911,
+      "balance_wei": "24170029717769113",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "27811217938000000",
-          "weth_share": 0.024170029716850287
+          "weth_share": 0.02417002971776911
         }
       ]
     },
@@ -9258,7 +9240,7 @@
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "10000000000000000",
-          "weth_share": 9.9005982046e-8
+          "weth_share": 9.9005982046e-08
         }
       ]
     },
@@ -9383,19 +9365,19 @@
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
           "balance_raw": "15637063000000",
-          "weth_share": 0.000003255059732496
+          "weth_share": 3.255059732496e-06
         }
       ]
     },
     {
       "address": "0x8ea1ad1245baf533050c557320b13e012a539d5b",
-      "balance_eth": 0.02068708422372563,
-      "balance_wei": "20687084223725627",
+      "balance_eth": 0.02068708422451205,
+      "balance_wei": "20687084224512048",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "23803570485000000",
-          "weth_share": 0.020687084156910698
+          "weth_share": 0.02068708415769712
         },
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
@@ -9459,13 +9441,13 @@
     },
     {
       "address": "0x276f2bea4daa0232cda9889d21a65643ed5d0317",
-      "balance_eth": 0.01979701628161968,
-      "balance_wei": "19797016281619681",
+      "balance_eth": 0.019797016212057202,
+      "balance_wei": "19797016212057204",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "20000000000000000",
-          "weth_share": 0.01979701628161968
+          "weth_share": 0.019797016212057202
         }
       ]
     },
@@ -9558,13 +9540,13 @@
     },
     {
       "address": "0x5e7ebd5521e724bb4c7ea8663b71d64625bf6b4c",
-      "balance_eth": 0.018654504042990672,
-      "balance_wei": "18654504042990674",
+      "balance_eth": 0.01865450397744274,
+      "balance_wei": "18654503977442740",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "18845773300000000",
-          "weth_share": 0.018654504042990672
+          "weth_share": 0.01865450397744274
         }
       ]
     },
@@ -9582,13 +9564,13 @@
     },
     {
       "address": "0x4548ab5f691534fac2a8277ddcc7c36b1f8d9084",
-      "balance_eth": 0.018150975558799454,
-      "balance_wei": "18150975558799457",
+      "balance_eth": 0.01815097555948947,
+      "balance_wei": "18150975559489468",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "20885399934000000",
-          "weth_share": 0.018150975558799454
+          "weth_share": 0.01815097555948947
         }
       ]
     },
@@ -9616,13 +9598,13 @@
     },
     {
       "address": "0x9f69d79c5ca656f90845df4d7b2f717119627b30",
-      "balance_eth": 0.01783112682789936,
-      "balance_wei": "17831126827899361",
+      "balance_eth": 0.017831126784867517,
+      "balance_wei": "17831126784867516",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "12372142728500000",
-          "weth_share": 0.012246575551731852
+          "weth_share": 0.012246575508700008
         },
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -9657,13 +9639,13 @@
     },
     {
       "address": "0x3a0f43a81d837f30cd81fa83dbf8ba66cce38275",
-      "balance_eth": 0.01738149675482241,
-      "balance_wei": "17381496754822408",
+      "balance_eth": 0.01738149675548317,
+      "balance_wei": "17381496755483167",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "20000000000000000",
-          "weth_share": 0.01738149675482241
+          "weth_share": 0.01738149675548317
         }
       ]
     },
@@ -9681,25 +9663,25 @@
     },
     {
       "address": "0x54001ddaa35917899dbb5a4d77fd2f0b1c729943",
-      "balance_eth": 0.01721705096154218,
-      "balance_wei": "17217050961542181",
+      "balance_eth": 0.017217050962196688,
+      "balance_wei": "17217050962196689",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "19810780630000000",
-          "weth_share": 0.01721705096154218
+          "weth_share": 0.017217050962196688
         }
       ]
     },
     {
       "address": "0x3126bb6c6ae49e5ddeb99e22c2b941de823a9d99",
-      "balance_eth": 0.017185022691137634,
-      "balance_wei": "17185022691137634",
+      "balance_eth": 0.017185022691737696,
+      "balance_wei": "17185022691737695",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "18162809486000000",
-          "weth_share": 0.015784840706968332
+          "weth_share": 0.015784840707568394
         },
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
@@ -9726,7 +9708,7 @@
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
           "balance_raw": "36504402000000",
-          "weth_share": 0.000023570356451349
+          "weth_share": 2.3570356451349e-05
         }
       ]
     },
@@ -9809,8 +9791,8 @@
     },
     {
       "address": "0x83d836a5b96a886abc57f84775f6165614dcf8d6",
-      "balance_eth": 0.016500019050672003,
-      "balance_wei": "16500019050672003",
+      "balance_eth": 0.01650001905081603,
+      "balance_wei": "16500019050816029",
       "set_positions": [
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -9825,7 +9807,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4359413387000000",
-          "weth_share": 0.003788656481953493
+          "weth_share": 0.003788656482097519
         }
       ]
     },
@@ -9843,13 +9825,13 @@
     },
     {
       "address": "0x73bd3f727910f951ac7e4f56740b02a6f8d6b86c",
-      "balance_eth": 0.01631153834399328,
-      "balance_wei": "16311538343993279",
+      "balance_eth": 0.016311538344613363,
+      "balance_wei": "16311538344613363",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "18768853539000000",
-          "weth_share": 0.01631153834399328
+          "weth_share": 0.016311538344613363
         }
       ]
     },
@@ -9901,13 +9883,13 @@
     },
     {
       "address": "0x5d5720d49ff2aa22a91c621b1cdff129f186892b",
-      "balance_eth": 0.016089415767288957,
-      "balance_wei": "16089415767288955",
+      "balance_eth": 0.016089415767900597,
+      "balance_wei": "16089415767900595",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "18513268442000000",
-          "weth_share": 0.016089415767288957
+          "weth_share": 0.016089415767900597
         }
       ]
     },
@@ -9925,13 +9907,13 @@
     },
     {
       "address": "0x0b5df7e727019e988810a61a0ac52274098cf33c",
-      "balance_eth": 0.016005687063595713,
-      "balance_wei": "16005687063595711",
+      "balance_eth": 0.016005687064198096,
+      "balance_wei": "16005687064198096",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "18233119983000000",
-          "weth_share": 0.015845945790740106
+          "weth_share": 0.01584594579134249
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
@@ -9954,8 +9936,8 @@
     },
     {
       "address": "0xecf5b730638351a02368f1b1c64b587b1253097f",
-      "balance_eth": 0.015743419820985594,
-      "balance_wei": "15743419820985593",
+      "balance_eth": 0.015743419821186017,
+      "balance_wei": "15743419821186018",
       "set_positions": [
         {
           "rebalancing_set": "0x5cd487ce4db7091292f2e914f7b31445bd4a5e1b",
@@ -9965,7 +9947,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "6066496033000000",
-          "weth_share": 0.005272239055536625
+          "weth_share": 0.00527223905573705
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
@@ -10113,13 +10095,13 @@
     },
     {
       "address": "0x82c8fa6f46c40e50436102ca3f2a8277b895c064",
-      "balance_eth": 0.014260912094483552,
-      "balance_wei": "14260912094483552",
+      "balance_eth": 0.01426091209502568,
+      "balance_wei": "14260912095025681",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "16409302715000000",
-          "weth_share": 0.014260912094483552
+          "weth_share": 0.01426091209502568
         }
       ]
     },
@@ -10161,8 +10143,8 @@
     },
     {
       "address": "0xbd9f5f8d2f31cf26951cfe9b7f3cc11e68d075fc",
-      "balance_eth": 0.013919459862815377,
-      "balance_wei": "13919459862815377",
+      "balance_eth": 0.01391945986288622,
+      "balance_wei": "13919459862886220",
       "set_positions": [
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
@@ -10172,7 +10154,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2144281092000000",
-          "weth_share": 0.001863540742101252
+          "weth_share": 0.001863540742172095
         },
         {
           "rebalancing_set": "0x8ddc86dba7ad728012efc460b8a168aba60b403b",
@@ -10183,13 +10165,13 @@
     },
     {
       "address": "0x513d9f94272c36121adf4bece7ee8685e74305fa",
-      "balance_eth": 0.013749764000945333,
-      "balance_wei": "13749764000945334",
+      "balance_eth": 0.013749764001468032,
+      "balance_wei": "13749764001468032",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "15821150727000000",
-          "weth_share": 0.013749764000945333
+          "weth_share": 0.013749764001468032
         }
       ]
     },
@@ -10207,13 +10189,13 @@
     },
     {
       "address": "0xaad4d689fc0dd95765174733e88af9b4821746a7",
-      "balance_eth": 0.013674451655371357,
-      "balance_wei": "13674451655371356",
+      "balance_eth": 0.01367445160732226,
+      "balance_wei": "13674451607322260",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "13814659200000000",
-          "weth_share": 0.013674451655371357
+          "weth_share": 0.01367445160732226
         }
       ]
     },
@@ -10236,13 +10218,13 @@
     },
     {
       "address": "0x859b579d4dfea9d4c8f68e96e025b74ec0cb9313",
-      "balance_eth": 0.013552369143680496,
-      "balance_wei": "13552369143680496",
+      "balance_eth": 0.01355236914419569,
+      "balance_wei": "13552369144195690",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "15594018553000000",
-          "weth_share": 0.013552369143680496
+          "weth_share": 0.01355236914419569
         }
       ]
     },
@@ -10260,20 +10242,20 @@
     },
     {
       "address": "0xd857087ea8c3cccc17adbc882359ec0c43c4f67a",
-      "balance_eth": 0.013186809168304064,
-      "balance_wei": "13186809168304065",
+      "balance_eth": 0.013186809168805365,
+      "balance_wei": "13186809168805363",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "15173387372000000",
-          "weth_share": 0.013186809168304064
+          "weth_share": 0.013186809168805365
         }
       ]
     },
     {
       "address": "0x52fb91492000f2a900a6b75b37d588ab37378e59",
-      "balance_eth": 0.013180501171000742,
-      "balance_wei": "13180501171000742",
+      "balance_eth": 0.013180501171068589,
+      "balance_wei": "13180501171068589",
       "set_positions": [
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -10293,7 +10275,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2053589615000000",
-          "weth_share": 0.001784723061442974
+          "weth_share": 0.001784723061510821
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
@@ -10328,8 +10310,8 @@
     },
     {
       "address": "0x382ffce2287252f930e1c8dc9328dac5bf282ba1",
-      "balance_eth": 0.01302841974700291,
-      "balance_wei": "13028419747002910",
+      "balance_eth": 0.013028419747107412,
+      "balance_wei": "13028419747107413",
       "set_positions": [
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -10344,19 +10326,19 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3163117930920000",
-          "weth_share": 0.002748986202570327
+          "weth_share": 0.00274898620267483
         }
       ]
     },
     {
       "address": "0xdc9c880290803c6a07c723f6d4429acbb7c43867",
-      "balance_eth": 0.013028086601318095,
-      "balance_wei": "13028086601318095",
+      "balance_eth": 0.013028086601813357,
+      "balance_wei": "13028086601813358",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "14990753426000000",
-          "weth_share": 0.013028086601318095
+          "weth_share": 0.013028086601813357
         }
       ]
     },
@@ -10434,8 +10416,8 @@
     },
     {
       "address": "0xc541129edeafea5c67d2c935eea43ddd3adebb41",
-      "balance_eth": 0.012725216975044876,
-      "balance_wei": "12725216975044876",
+      "balance_eth": 0.012725216953287164,
+      "balance_wei": "12725216953287165",
       "set_positions": [
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -10445,14 +10427,14 @@
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "6255588300000000",
-          "weth_share": 0.006192099171310479
+          "weth_share": 0.006192099149552768
         }
       ]
     },
     {
       "address": "0x96c97c17daf85a97a849d34e0aef5f15532119d0",
-      "balance_eth": 0.01267476649981884,
-      "balance_wei": "12674766499818841",
+      "balance_eth": 0.012674766499870654,
+      "balance_wei": "12674766499870654",
       "set_positions": [
         {
           "rebalancing_set": "0xb8243b4eeca27a4191e879760b88fe2270561796",
@@ -10467,7 +10449,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1568272739000000",
-          "weth_share": 0.001362946376180247
+          "weth_share": 0.00136294637623206
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -10477,7 +10459,7 @@
         {
           "rebalancing_set": "0x15822a64c8cb27d7828c45e0aafc3e6c5decd172",
           "balance_raw": "3000000000000000",
-          "weth_share": 4.2362844117e-8
+          "weth_share": 4.2362844117e-08
         }
       ]
     },
@@ -10564,47 +10546,47 @@
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
           "balance_raw": "92549130000000",
-          "weth_share": 0.000062063868383035
+          "weth_share": 6.2063868383035e-05
         },
         {
           "rebalancing_set": "0xa360f2af3f957906468c0fd7526391aed08ae3db",
           "balance_raw": "77686788000000",
-          "weth_share": 0.000053350245653495
+          "weth_share": 5.3350245653495e-05
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
           "balance_raw": "32636432000000",
-          "weth_share": 0.000010720521293022
+          "weth_share": 1.0720521293022e-05
         },
         {
           "rebalancing_set": "0xbd0844314e6ddd20bcf796ad5b979da06d82c45c",
           "balance_raw": "95148324010010",
-          "weth_share": 0.000007779499996678
+          "weth_share": 7.779499996678e-06
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
           "balance_raw": "32006479000000",
-          "weth_share": 0.000006662568346236
+          "weth_share": 6.662568346236e-06
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
           "balance_raw": "28115975000000",
-          "weth_share": 0.00000658017587755
+          "weth_share": 6.58017587755e-06
         },
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
           "balance_raw": "19007935000000",
-          "weth_share": 0.000005711803080587
+          "weth_share": 5.711803080587e-06
         },
         {
           "rebalancing_set": "0xaaa4eb35d08dbb9b1b8760cb9ffe77b9023d7511",
           "balance_raw": "11043585975000",
-          "weth_share": 0.00000415879196303
+          "weth_share": 4.15879196303e-06
         },
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "10000000000000000",
-          "weth_share": 9.9005982046e-8
+          "weth_share": 9.9005982046e-08
         },
         {
           "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
@@ -10716,17 +10698,17 @@
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
           "balance_raw": "94027053000000",
-          "weth_share": 0.000028254726827717
+          "weth_share": 2.8254726827717e-05
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
           "balance_raw": "16581881000000",
-          "weth_share": 0.000005446870182955
+          "weth_share": 5.446870182955e-06
         },
         {
           "rebalancing_set": "0xf1e5f03086e1c0ce55e54cd8146bc9c28435346f",
           "balance_raw": "18886912000000",
-          "weth_share": 0.000004420234501695
+          "weth_share": 4.420234501695e-06
         },
         {
           "rebalancing_set": "0x33319fae07128119166476a4bcdd96e5c9401ca4",
@@ -10773,25 +10755,25 @@
     },
     {
       "address": "0xcff23648f1038b1e97e7b4ac0114916bd7eef814",
-      "balance_eth": 0.011431085284805256,
-      "balance_wei": "11431085284805257",
+      "balance_eth": 0.01143108528523981,
+      "balance_wei": "11431085285239810",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "13153165629000000",
-          "weth_share": 0.011431085284805256
+          "weth_share": 0.01143108528523981
         }
       ]
     },
     {
       "address": "0xe62d15dcc5a536df0fa07b24aaeccd789dece4f0",
-      "balance_eth": 0.011424697571711736,
-      "balance_wei": "11424697571711737",
+      "balance_eth": 0.011424697572146049,
+      "balance_wei": "11424697572146048",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "13145815614000000",
-          "weth_share": 0.011424697571711736
+          "weth_share": 0.011424697572146049
         }
       ]
     },
@@ -10833,37 +10815,37 @@
     },
     {
       "address": "0xdcdee66c55533eb8e4540e99f80ecf32091ecff7",
-      "balance_eth": 0.011041847768725294,
-      "balance_wei": "11041847768725294",
+      "balance_eth": 0.01104184776914505,
+      "balance_wei": "11041847769145050",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "12705289912000000",
-          "weth_share": 0.011041847768725294
+          "weth_share": 0.01104184776914505
         }
       ]
     },
     {
       "address": "0x5312c2e51512a256073bfcab6757d3865da5f169",
-      "balance_eth": 0.01100634659831716,
-      "balance_wei": "11006346598317161",
+      "balance_eth": 0.011006346559643216,
+      "balance_wei": "11006346559643215",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "11119197400000000",
-          "weth_share": 0.01100634659831716
+          "weth_share": 0.011006346559643216
         }
       ]
     },
     {
       "address": "0x0cbd9f679b7640dfa6c35088b899b652417296b6",
-      "balance_eth": 0.010914511524899253,
-      "balance_wei": "10914511524899253",
+      "balance_eth": 0.010914511525314167,
+      "balance_wei": "10914511525314169",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "12558770604000000",
-          "weth_share": 0.010914511524899253
+          "weth_share": 0.010914511525314167
         }
       ]
     },
@@ -10893,25 +10875,25 @@
     },
     {
       "address": "0xfa2c58416e564fc4c19f09747b7aadbcc94066a6",
-      "balance_eth": 0.010684356284142452,
-      "balance_wei": "10684356284142452",
+      "balance_eth": 0.010684356284548618,
+      "balance_wei": "10684356284548618",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "12293942731000000",
-          "weth_share": 0.010684356284142452
+          "weth_share": 0.010684356284548618
         }
       ]
     },
     {
       "address": "0xa2191c3d5a8197708410dc8a22a9e4a07df94ece",
-      "balance_eth": 0.010653329538958489,
-      "balance_wei": "10653329538958488",
+      "balance_eth": 0.010653329539363475,
+      "balance_wei": "10653329539363475",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "12258241841000000",
-          "weth_share": 0.010653329538958489
+          "weth_share": 0.010653329539363475
         }
       ]
     },
@@ -11010,7 +10992,7 @@
         {
           "rebalancing_set": "0x5cd487ce4db7091292f2e914f7b31445bd4a5e1b",
           "balance_raw": "105020183000000",
-          "weth_share": 0.000030090834789569
+          "weth_share": 3.0090834789569e-05
         },
         {
           "rebalancing_set": "0x7b8d9e95caa85d7905c3435da1ba9fa7f79bf4fa",
@@ -11045,13 +11027,13 @@
     },
     {
       "address": "0x39e7c1330e83a429f7cf2a367a4c6e6ec6e86f1e",
-      "balance_eth": 0.010161121531350655,
-      "balance_wei": "10161121531350654",
+      "balance_eth": 0.010161121531714072,
+      "balance_wei": "10161121531714072",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "11000000000000000",
-          "weth_share": 0.009559823215152323
+          "weth_share": 0.009559823215515743
         },
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
@@ -11061,7 +11043,7 @@
         {
           "rebalancing_set": "0x8e4dbf540bf814c044785218b58c930b20a56be1",
           "balance_raw": "10000000000000000",
-          "weth_share": 3.06879390627e-7
+          "weth_share": 3.06879390627e-07
         },
         {
           "rebalancing_set": "0xba8ea15b647f54d9ff849670fcaacf35df21a457",
@@ -11113,49 +11095,49 @@
     },
     {
       "address": "0x36360d1f457cc0145d1d8dfeb42ec90b9181e7b5",
-      "balance_eth": 0.00989850814080984,
-      "balance_wei": "9898508140809840",
+      "balance_eth": 0.009898508106028601,
+      "balance_wei": "9898508106028602",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.00989850814080984
+          "weth_share": 0.009898508106028601
         }
       ]
     },
     {
       "address": "0x4813a22bf25af47518a842b5ec5c732ab304b78f",
-      "balance_eth": 0.00989850814080984,
-      "balance_wei": "9898508140809840",
+      "balance_eth": 0.009898508106028601,
+      "balance_wei": "9898508106028602",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.00989850814080984
+          "weth_share": 0.009898508106028601
         }
       ]
     },
     {
       "address": "0x69ac8721759bae94ed4980f26f80a7b6ac709c34",
-      "balance_eth": 0.009855233153866994,
-      "balance_wei": "9855233153866994",
+      "balance_eth": 0.00985523315424164,
+      "balance_wei": "9855233154241641",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "11339913118969699",
-          "weth_share": 0.009855233153866994
+          "weth_share": 0.00985523315424164
         }
       ]
     },
     {
       "address": "0x82cd1c542862497b065edc896343c26ff5134792",
-      "balance_eth": 0.0096240508924223,
-      "balance_wei": "9624050892422299",
+      "balance_eth": 0.00962405089270444,
+      "balance_wei": "9624050892704440",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8539913951000000",
-          "weth_share": 0.007421824331288455
+          "weth_share": 0.007421824331570596
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -11166,13 +11148,13 @@
     },
     {
       "address": "0xcf2c52416298dae1286626da13e7f94e085a2775",
-      "balance_eth": 0.009603198934107672,
-      "balance_wei": "9603198934107673",
+      "balance_eth": 0.00960319893447274,
+      "balance_wei": "9603198934472739",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "11049910223000000",
-          "weth_share": 0.009603198934107672
+          "weth_share": 0.00960319893447274
         }
       ]
     },
@@ -11207,25 +11189,25 @@
     },
     {
       "address": "0xdf336087c653c7d02f2d88672e5c56d4d9b526b0",
-      "balance_eth": 0.009432239459749865,
-      "balance_wei": "9432239459749866",
+      "balance_eth": 0.009432239426606997,
+      "balance_wei": "9432239426606996",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "9528950550500000",
-          "weth_share": 0.009432239459749865
+          "weth_share": 0.009432239426606997
         }
       ]
     },
     {
       "address": "0x5fb11636418df8c004dec4cbba1a6db7cdaec7b8",
-      "balance_eth": 0.009392988409883583,
-      "balance_wei": "9392988409883583",
+      "balance_eth": 0.009392988410240659,
+      "balance_wei": "9392988410240658",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10808031716000000",
-          "weth_share": 0.009392988409883583
+          "weth_share": 0.009392988410240659
         }
       ]
     },
@@ -11248,13 +11230,13 @@
     },
     {
       "address": "0x8316bc9c166d5662cf5ad0f95fc8e671e74bb825",
-      "balance_eth": 0.009264407650889896,
-      "balance_wei": "9264407650889897",
+      "balance_eth": 0.009264407651242083,
+      "balance_wei": "9264407651242084",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10660080408000000",
-          "weth_share": 0.009264407650889896
+          "weth_share": 0.009264407651242083
         }
       ]
     },
@@ -11349,61 +11331,61 @@
     },
     {
       "address": "0x922eb45c27dbeeee1f39c4cc5b25d2d63613dc81",
-      "balance_eth": 0.00880583083269779,
-      "balance_wei": "8805830832697790",
+      "balance_eth": 0.008805830833032545,
+      "balance_wei": "8805830833032545",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10132419499781752",
-          "weth_share": 0.00880583083269779
+          "weth_share": 0.008805830833032545
         }
       ]
     },
     {
       "address": "0x10175dd92ef35298d0f2ef33cc43128070c1dcdb",
-      "balance_eth": 0.008690748377411205,
-      "balance_wei": "8690748377411204",
+      "balance_eth": 0.008690748377741583,
+      "balance_wei": "8690748377741583",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.008690748377411205
+          "weth_share": 0.008690748377741583
         }
       ]
     },
     {
       "address": "0x165fa22837967b7acdd80f4cacd17a504b1564ed",
-      "balance_eth": 0.008690748377411205,
-      "balance_wei": "8690748377411204",
+      "balance_eth": 0.008690748377741583,
+      "balance_wei": "8690748377741583",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.008690748377411205
+          "weth_share": 0.008690748377741583
         }
       ]
     },
     {
       "address": "0x1ee5a22fc932a9bd6162f0de6108726c7adba913",
-      "balance_eth": 0.008690748377411205,
-      "balance_wei": "8690748377411204",
+      "balance_eth": 0.008690748377741583,
+      "balance_wei": "8690748377741583",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.008690748377411205
+          "weth_share": 0.008690748377741583
         }
       ]
     },
     {
       "address": "0xecc996953e976a305ee585a9c7bbbcc85d1c467b",
-      "balance_eth": 0.008690748377411205,
-      "balance_wei": "8690748377411204",
+      "balance_eth": 0.008690748377741583,
+      "balance_wei": "8690748377741583",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "10000000000000000",
-          "weth_share": 0.008690748377411205
+          "weth_share": 0.008690748377741583
         }
       ]
     },
@@ -11537,13 +11519,13 @@
     },
     {
       "address": "0xc082ea53843c4e667b9bb8b9938f2f743e93dd29",
-      "balance_eth": 0.008313261256815507,
-      "balance_wei": "8313261256815507",
+      "balance_eth": 0.008313261227604486,
+      "balance_wei": "8313261227604487",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "8398499186500000",
-          "weth_share": 0.008313261256815507
+          "weth_share": 0.008313261227604486
         }
       ]
     },
@@ -11561,13 +11543,13 @@
     },
     {
       "address": "0xd6317dbd30c3c77b1b8831009569fa335234e0e9",
-      "balance_eth": 0.008268662217329685,
-      "balance_wei": "8268662217329685",
+      "balance_eth": 0.008268662188275376,
+      "balance_wei": "8268662188275376",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "8353442862000000",
-          "weth_share": 0.008268662217329685
+          "weth_share": 0.008268662188275376
         }
       ]
     },
@@ -11636,25 +11618,25 @@
     },
     {
       "address": "0x029cd461b62c00dc7c3afa1d82c609e60ab8228e",
-      "balance_eth": 0.007968864856697472,
-      "balance_wei": "7968864856697473",
+      "balance_eth": 0.00796886485700041,
+      "balance_wei": "7968864857000410",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "9169365526000000",
-          "weth_share": 0.007968864856697472
+          "weth_share": 0.00796886485700041
         }
       ]
     },
     {
       "address": "0xe7f581032d0937b0bd2b9ec6dfe1ecac86326ad4",
-      "balance_eth": 0.007785640633810631,
-      "balance_wei": "7785640633810631",
+      "balance_eth": 0.007785640633990896,
+      "balance_wei": "7785640633990896",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5456329116000000",
-          "weth_share": 0.004741958341149851
+          "weth_share": 0.004741958341330116
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
@@ -11712,31 +11694,31 @@
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "13320782100000000",
-          "weth_share": 1.31883711343e-7
+          "weth_share": 1.31883711343e-07
         }
       ]
     },
     {
       "address": "0x54542a5d642d99eef0416a51d321cc775f78165e",
-      "balance_eth": 0.007565354543359091,
-      "balance_wei": "7565354543359091",
+      "balance_eth": 0.007565354516776054,
+      "balance_wei": "7565354516776054",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "7642924000000000",
-          "weth_share": 0.007565354543359091
+          "weth_share": 0.007565354516776054
         }
       ]
     },
     {
       "address": "0xe2c25743be30c6b516c2446e747cbebb3b2c597f",
-      "balance_eth": 0.007511756391039745,
-      "balance_wei": "7511756391039745",
+      "balance_eth": 0.007511756391325305,
+      "balance_wei": "7511756391325305",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8643394176000000",
-          "weth_share": 0.007511756391039745
+          "weth_share": 0.007511756391325305
         }
       ]
     },
@@ -11778,8 +11760,8 @@
     },
     {
       "address": "0x5086468a09ec0341c8a98e687338a065a04e66e3",
-      "balance_eth": 0.007238266800612185,
-      "balance_wei": "7238266800612185",
+      "balance_eth": 0.007238266800614475,
+      "balance_wei": "7238266800614475",
       "set_positions": [
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -11789,36 +11771,36 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "69316468000000",
-          "weth_share": 0.000060241198179887
+          "weth_share": 6.0241198182177e-05
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
           "balance_raw": "42857142000000",
-          "weth_share": 0.000008921276148474
+          "weth_share": 8.921276148474e-06
         }
       ]
     },
     {
       "address": "0x778f9312da8e766bbad0cad73b6042ee0a73cb01",
-      "balance_eth": 0.007231660029799976,
-      "balance_wei": "7231660029799976",
+      "balance_eth": 0.007231660030074888,
+      "balance_wei": "7231660030074888",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8321101608000000",
-          "weth_share": 0.007231660029799976
+          "weth_share": 0.007231660030074888
         }
       ]
     },
     {
       "address": "0xc3608e238949fa912d3e30a16e8e646a193cd9d6",
-      "balance_eth": 0.007151941949370506,
-      "balance_wei": "7151941949370506",
+      "balance_eth": 0.007151941949642387,
+      "balance_wei": "7151941949642387",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8229374087000000",
-          "weth_share": 0.007151941949370506
+          "weth_share": 0.007151941949642387
         }
       ]
     },
@@ -11841,13 +11823,13 @@
     },
     {
       "address": "0xf019b3cc9003ae207ea8ea99117fd1f4e43b37bc",
-      "balance_eth": 0.007068616337551422,
-      "balance_wei": "7068616337551422",
+      "balance_eth": 0.007068616337820136,
+      "balance_wei": "7068616337820136",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8133495564000000",
-          "weth_share": 0.007068616337551422
+          "weth_share": 0.007068616337820136
         }
       ]
     },
@@ -11877,13 +11859,13 @@
     },
     {
       "address": "0x2ad0ff197f939822b6cd1f91d3e32b9c74382016",
-      "balance_eth": 0.006962459834259435,
-      "balance_wei": "6962459834259435",
+      "balance_eth": 0.006962459834524113,
+      "balance_wei": "6962459834524113",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8011346701000000",
-          "weth_share": 0.006962459834259435
+          "weth_share": 0.006962459834524113
         }
       ]
     },
@@ -11997,13 +11979,13 @@
     },
     {
       "address": "0x657264944ed9a8e30c14a0b33f753305ed885612",
-      "balance_eth": 0.006664736391359045,
-      "balance_wei": "6664736391359045",
+      "balance_eth": 0.006664736391612405,
+      "balance_wei": "6664736391612405",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "7668771551000000",
-          "weth_share": 0.006664736391359045
+          "weth_share": 0.006664736391612405
         }
       ]
     },
@@ -12033,13 +12015,13 @@
     },
     {
       "address": "0x2c945d1a4bafa5d4f581facaf0f1b16d1826ba8c",
-      "balance_eth": 0.006506873871261401,
-      "balance_wei": "6506873871261401",
+      "balance_eth": 0.00650687387150876,
+      "balance_wei": "6506873871508760",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "7487127217000000",
-          "weth_share": 0.006506873871261401
+          "weth_share": 0.00650687387150876
         }
       ]
     },
@@ -12146,13 +12128,13 @@
     },
     {
       "address": "0x697a6cd5b5e3eedc0e653f447423768e7e203201",
-      "balance_eth": 0.00617664536167488,
-      "balance_wei": "6176645361674880",
+      "balance_eth": 0.006176645361909685,
+      "balance_wei": "6176645361909685",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "7107150148000000",
-          "weth_share": 0.00617664536167488
+          "weth_share": 0.006176645361909685
         }
       ]
     },
@@ -12228,13 +12210,13 @@
     },
     {
       "address": "0xb86dfbc509bcef052f6feaa0ad0ff46aec5cd15f",
-      "balance_eth": 0.005795530112778659,
-      "balance_wei": "5795530112778659",
+      "balance_eth": 0.005795530112974888,
+      "balance_wei": "5795530112974888",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5939484365000000",
-          "weth_share": 0.005161856410778296
+          "weth_share": 0.005161856410974525
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
@@ -12310,13 +12292,13 @@
     },
     {
       "address": "0xee4d90a17a3289dfdba773949c3453f0a0feddfb",
-      "balance_eth": 0.005591599949401413,
-      "balance_wei": "5591599949401413",
+      "balance_eth": 0.005591599949613978,
+      "balance_wei": "5591599949613978",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "6433968292000000",
-          "weth_share": 0.005591599949401413
+          "weth_share": 0.005591599949613978
         }
       ]
     },
@@ -12358,25 +12340,25 @@
     },
     {
       "address": "0x72b52d969ab5491dcfc790bea5ff14a2e4870d45",
-      "balance_eth": 0.005498865999325845,
-      "balance_wei": "5498865999325845",
+      "balance_eth": 0.005498865999534885,
+      "balance_wei": "5498865999534885",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "6327264075000000",
-          "weth_share": 0.005498865999325845
+          "weth_share": 0.005498865999534885
         }
       ]
     },
     {
       "address": "0x563a8182f12d70e48ec83b269f33770a98aca161",
-      "balance_eth": 0.005489916719434777,
-      "balance_wei": "5489916719434777",
+      "balance_eth": 0.005489916719643477,
+      "balance_wei": "5489916719643477",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "6316966596000000",
-          "weth_share": 0.005489916719434777
+          "weth_share": 0.005489916719643477
         }
       ]
     },
@@ -12471,13 +12453,13 @@
     },
     {
       "address": "0x79a29553cf41368b2bbb82892ae820f18c1320f5",
-      "balance_eth": 0.00505776298946935,
-      "balance_wei": "5057762989469350",
+      "balance_eth": 0.005057762989661622,
+      "balance_wei": "5057762989661622",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5819709385000000",
-          "weth_share": 0.00505776298946935
+          "weth_share": 0.005057762989661622
         }
       ]
     },
@@ -12507,25 +12489,25 @@
     },
     {
       "address": "0xf9ee1ecccd81b6304e446c34a89bfe6b68fca92f",
-      "balance_eth": 0.004957202874475351,
-      "balance_wei": "4957202874475351",
+      "balance_eth": 0.004957202874663799,
+      "balance_wei": "4957202874663799",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5704000000000000",
-          "weth_share": 0.004957202874475351
+          "weth_share": 0.004957202874663799
         }
       ]
     },
     {
       "address": "0x7c5997a5623b7df041c71aa999d4cb1837ba4efd",
-      "balance_eth": 0.00494925407040492,
-      "balance_wei": "4949254070404920",
+      "balance_eth": 0.004949254053014301,
+      "balance_wei": "4949254053014301",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "5000000000000000",
-          "weth_share": 0.00494925407040492
+          "weth_share": 0.004949254053014301
         }
       ]
     },
@@ -12627,13 +12609,13 @@
     },
     {
       "address": "0xaa1de1ff443821cb697a370a655de9036fad51bb",
-      "balance_eth": 0.004805588953792874,
-      "balance_wei": "4805588953792874",
+      "balance_eth": 0.004805588953975559,
+      "balance_wei": "4805588953975559",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5529545610000000",
-          "weth_share": 0.004805588953792874
+          "weth_share": 0.004805588953975559
         }
       ]
     },
@@ -12675,13 +12657,13 @@
     },
     {
       "address": "0xa1952db7d21e45c49a768c7ca143167abda54660",
-      "balance_eth": 0.004700678677745963,
-      "balance_wei": "4700678677745963",
+      "balance_eth": 0.004700678677924659,
+      "balance_wei": "4700678677924659",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5408830717000000",
-          "weth_share": 0.004700678677745963
+          "weth_share": 0.004700678677924659
         }
       ]
     },
@@ -12771,13 +12753,13 @@
     },
     {
       "address": "0xf72fe1df1dc02650168bf6a8f1966fc002c6a694",
-      "balance_eth": 0.004498848064578294,
-      "balance_wei": "4498848064578294",
+      "balance_eth": 0.004498848064743902,
+      "balance_wei": "4498848064743902",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5012636857000000",
-          "weth_share": 0.004356356563152434
+          "weth_share": 0.004356356563318042
         },
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
@@ -12788,8 +12770,8 @@
     },
     {
       "address": "0xa3c59a1fa80e256a88a1851b3f82f6ff5a64780d",
-      "balance_eth": 0.004498231286442384,
-      "balance_wei": "4498231286442384",
+      "balance_eth": 0.00449823128070303,
+      "balance_wei": "4498231280703030",
       "set_positions": [
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
@@ -12799,7 +12781,7 @@
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1650129300000000",
-          "weth_share": 0.001633381830943884
+          "weth_share": 0.00163338182520453
         }
       ]
     },
@@ -12841,25 +12823,25 @@
     },
     {
       "address": "0x9d37a2d431b499437fb31c5feba4805a33c271c2",
-      "balance_eth": 0.004403443401134531,
-      "balance_wei": "4403443401134531",
+      "balance_eth": 0.004403443401301928,
+      "balance_wei": "4403443401301928",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5066817275000000",
-          "weth_share": 0.004403443401134531
+          "weth_share": 0.004403443401301928
         }
       ]
     },
     {
       "address": "0x7b3eac7f38272c1d78bfc7414c6352d39241694f",
-      "balance_eth": 0.004345374188705602,
-      "balance_wei": "4345374188705602",
+      "balance_eth": 0.004345374188870791,
+      "balance_wei": "4345374188870791",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "5000000000000000",
-          "weth_share": 0.004345374188705602
+          "weth_share": 0.004345374188870791
         }
       ]
     },
@@ -12961,8 +12943,8 @@
     },
     {
       "address": "0xd39208bfc786937295a83fb8dcf73c6ce35b2ddb",
-      "balance_eth": 0.00423851008178867,
-      "balance_wei": "4238510081788670",
+      "balance_eth": 0.004238510081789424,
+      "balance_wei": "4238510081789424",
       "set_positions": [
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -12972,7 +12954,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "22811153398887",
-          "weth_share": 0.000019824599438825
+          "weth_share": 1.9824599439579e-05
         },
         {
           "rebalancing_set": "0xb647a1d7633c6c4d434e22ee9756b36f2b219525",
@@ -12983,8 +12965,8 @@
     },
     {
       "address": "0x2bd52b84f39db6bc41eb1abd47fbe204f011b5d2",
-      "balance_eth": 0.004214182819716538,
-      "balance_wei": "4214182819716538",
+      "balance_eth": 0.004214182819716537,
+      "balance_wei": "4214182819716537",
       "set_positions": [
         {
           "rebalancing_set": "0x93e01899c10532d76c0e864537a1d26433dbbddb",
@@ -12994,7 +12976,7 @@
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "50500000",
-          "weth_share": 4.9987466e-11
+          "weth_share": 4.9987465e-11
         },
         {
           "rebalancing_set": "0xdbf5c7d8ac5007667617a15db2c1b1d616c9d302",
@@ -13022,13 +13004,13 @@
     },
     {
       "address": "0x8526b4b58dbe41529237e623ab5867cfb50b7ccf",
-      "balance_eth": 0.004206077727402744,
-      "balance_wei": "4206077727402744",
+      "balance_eth": 0.004206077727562638,
+      "balance_wei": "4206077727562638",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4839718681000000",
-          "weth_share": 0.004206077727402744
+          "weth_share": 0.004206077727562638
         }
       ]
     },
@@ -13082,37 +13064,37 @@
     },
     {
       "address": "0xcd4b7b3902811ec0fb67326639d2638d33149ca4",
-      "balance_eth": 0.004137090744943196,
-      "balance_wei": "4137090744943196",
+      "balance_eth": 0.004137090745100467,
+      "balance_wei": "4137090745100467",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4760338886000000",
-          "weth_share": 0.004137090744943196
+          "weth_share": 0.004137090745100467
         }
       ]
     },
     {
       "address": "0x8ef3c64fb59410bcaecf21fe83702a4418140603",
-      "balance_eth": 0.004081017343759493,
-      "balance_wei": "4081017343759493",
+      "balance_eth": 0.004081017343914633,
+      "balance_wei": "4081017343914633",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4695818089000000",
-          "weth_share": 0.004081017343759493
+          "weth_share": 0.004081017343914633
         }
       ]
     },
     {
       "address": "0x74aa01d162e6dc6a657cac857418c403d48e2d77",
-      "balance_eth": 0.004058858549574206,
-      "balance_wei": "4058858549574206",
+      "balance_eth": 0.004058858549728504,
+      "balance_wei": "4058858549728504",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4670321097000000",
-          "weth_share": 0.004058858549574206
+          "weth_share": 0.004058858549728504
         }
       ]
     },
@@ -13130,13 +13112,13 @@
     },
     {
       "address": "0xc561155032fb1ec5555dfe30f4c97c8f11bfae4c",
-      "balance_eth": 0.003997266314592886,
-      "balance_wei": "3997266314592886",
+      "balance_eth": 0.003997266314744843,
+      "balance_wei": "3997266314744843",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4599450060000000",
-          "weth_share": 0.003997266314592886
+          "weth_share": 0.003997266314744843
         }
       ]
     },
@@ -13154,13 +13136,13 @@
     },
     {
       "address": "0xfc5e91e87de5cf6d4622245d80d1c2b6296fb2c4",
-      "balance_eth": 0.00393346734564137,
-      "balance_wei": "3933467345641370",
+      "balance_eth": 0.003933467345790901,
+      "balance_wei": "3933467345790901",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4526039847000000",
-          "weth_share": 0.00393346734564137
+          "weth_share": 0.003933467345790901
         }
       ]
     },
@@ -13183,13 +13165,13 @@
     },
     {
       "address": "0x20b9c53be9b9acb8001d2fc38bf3eb7d83cb149a",
-      "balance_eth": 0.003880208397258726,
-      "balance_wei": "3880208397258726",
+      "balance_eth": 0.003880208397406232,
+      "balance_wei": "3880208397406232",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4464757497000000",
-          "weth_share": 0.003880208397258726
+          "weth_share": 0.003880208397406232
         }
       ]
     },
@@ -13207,13 +13189,13 @@
     },
     {
       "address": "0x5098854b276c0819f7ce13972041ffb6358a923a",
-      "balance_eth": 0.003844068008776894,
-      "balance_wei": "3844068008776894",
+      "balance_eth": 0.003844068008923027,
+      "balance_wei": "3844068008923027",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4423172599000000",
-          "weth_share": 0.003844068008776894
+          "weth_share": 0.003844068008923027
         }
       ]
     },
@@ -13284,13 +13266,13 @@
     },
     {
       "address": "0x1af5a76a17928412046985ea96ba23511d9e4641",
-      "balance_eth": 0.003520537377271809,
-      "balance_wei": "3520537377271809",
+      "balance_eth": 0.003520537377405642,
+      "balance_wei": "3520537377405642",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "4050902436000000",
-          "weth_share": 0.003520537377271809
+          "weth_share": 0.003520537377405642
         }
       ]
     },
@@ -13356,13 +13338,13 @@
     },
     {
       "address": "0x7d33a161db5b1e7fb910ce124b347555d90bf59e",
-      "balance_eth": 0.003394304615148744,
-      "balance_wei": "3394304615148744",
+      "balance_eth": 0.003394304615277779,
+      "balance_wei": "3394304615277779",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3905652848000000",
-          "weth_share": 0.003394304615148744
+          "weth_share": 0.003394304615277779
         }
       ]
     },
@@ -13416,13 +13398,13 @@
     },
     {
       "address": "0x6820a946787fef85aa06055312bfe5b075620637",
-      "balance_eth": 0.003294712468756422,
-      "balance_wei": "3294712468756422",
+      "balance_eth": 0.003294712468881671,
+      "balance_wei": "3294712468881671",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3791057255000000",
-          "weth_share": 0.003294712468756422
+          "weth_share": 0.003294712468881671
         }
       ]
     },
@@ -13464,13 +13446,13 @@
     },
     {
       "address": "0x89fc9cd5668448962c69637aea6277430caec983",
-      "balance_eth": 0.003239197522896404,
-      "balance_wei": "3239197522896404",
+      "balance_eth": 0.003239197523019542,
+      "balance_wei": "3239197523019542",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3727179044000000",
-          "weth_share": 0.003239197522896404
+          "weth_share": 0.003239197523019542
         }
       ]
     },
@@ -13522,13 +13504,13 @@
     },
     {
       "address": "0x3e7e2695ff66224ea36a0ff7f5cc579bdd223b50",
-      "balance_eth": 0.003116004377828734,
-      "balance_wei": "3116004377828734",
+      "balance_eth": 0.003116004377947189,
+      "balance_wei": "3116004377947189",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3585426988000000",
-          "weth_share": 0.003116004377828734
+          "weth_share": 0.003116004377947189
         }
       ]
     },
@@ -13581,12 +13563,12 @@
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
           "balance_raw": "38707578000000",
-          "weth_share": 0.000025957478221762
+          "weth_share": 2.5957478221762e-05
         },
         {
           "rebalancing_set": "0x585c2cf94c41b528ec7329cbc3cde3c4f8d268db",
           "balance_raw": "54484161000000",
-          "weth_share": 0.000016372257093842
+          "weth_share": 1.6372257093842e-05
         }
       ]
     },
@@ -13747,7 +13729,7 @@
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
           "balance_raw": "49493385000000",
-          "weth_share": 0.0000225594122139
+          "weth_share": 2.25594122139e-05
         }
       ]
     },
@@ -13825,13 +13807,13 @@
     },
     {
       "address": "0x7b81c6fa422ff0e6b06a63bb01018eb9387e3b93",
-      "balance_eth": 0.002720413936009984,
-      "balance_wei": "2720413936009984",
+      "balance_eth": 0.002720413930835895,
+      "balance_wei": "2720413930835895",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1487609300000000",
-          "weth_share": 0.001472511276639442
+          "weth_share": 0.001472511271465353
         },
         {
           "rebalancing_set": "0xa6c040045d962e4b8efa00954c7d23ccd0a2b8ad",
@@ -13841,7 +13823,7 @@
         {
           "rebalancing_set": "0x614857c755739354d68ae0abd53849cf45d6a41d",
           "balance_raw": "28506028000000",
-          "weth_share": 0.000018405923783442
+          "weth_share": 1.8405923783442e-05
         }
       ]
     },
@@ -13859,13 +13841,13 @@
     },
     {
       "address": "0x9aa757048bdf14f9ae60bdaef07f30f4651558d7",
-      "balance_eth": 0.00269312024105912,
-      "balance_wei": "2693120241059120",
+      "balance_eth": 0.00269312023697448,
+      "balance_wei": "2693120236974480",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1174380400000000",
-          "weth_share": 0.001162461394980751
+          "weth_share": 0.001162461390896111
         },
         {
           "rebalancing_set": "0x8933ea1ce67b946bdf2436ce860ffbb53ce814d2",
@@ -13880,7 +13862,7 @@
         {
           "rebalancing_set": "0x8abf3a95862619a55fa00cb3e4eedbe113ff468c",
           "balance_raw": "1495123600000000",
-          "weth_share": 1.4802618029e-8
+          "weth_share": 1.4802618029e-08
         },
         {
           "rebalancing_set": "0x3e6941521c85c7233632bf76e3adb05db8e2f1db",
@@ -13903,37 +13885,37 @@
     },
     {
       "address": "0x4a0be23880278b526c63b6e7602fc42ce6ff0682",
-      "balance_eth": 0.002661105659223664,
-      "balance_wei": "2661105659223664",
+      "balance_eth": 0.002661105659324826,
+      "balance_wei": "2661105659324826",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3061998281000000",
-          "weth_share": 0.002661105659223664
+          "weth_share": 0.002661105659324826
         }
       ]
     },
     {
       "address": "0xd3cc03c1d1e9d46f28aebc4ba26c5990c7ffbc3e",
-      "balance_eth": 0.002625536750021036,
-      "balance_wei": "2625536750021036",
+      "balance_eth": 0.002625536750120846,
+      "balance_wei": "2625536750120846",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "3021070955000000",
-          "weth_share": 0.002625536750021036
+          "weth_share": 0.002625536750120846
         }
       ]
     },
     {
       "address": "0xb62af3e65f7a088fc969911f9989877df5731096",
-      "balance_eth": 0.002583951710252906,
-      "balance_wei": "2583951710252906",
+      "balance_eth": 0.002583951710327224,
+      "balance_wei": "2583951710327224",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2249487220000000",
-          "weth_share": 0.001954972740722224
+          "weth_share": 0.001954972740796542
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
@@ -14014,13 +13996,13 @@
     },
     {
       "address": "0x5dc12131e65b8f395ab11a2c4e6af717e1b179ba",
-      "balance_eth": 0.002436864805593354,
-      "balance_wei": "2436864805593354",
+      "balance_eth": 0.002436864805685992,
+      "balance_wei": "2436864805685992",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2803975791000000",
-          "weth_share": 0.002436864805593354
+          "weth_share": 0.002436864805685992
         }
       ]
     },
@@ -14050,23 +14032,23 @@
     },
     {
       "address": "0xbc83dac40b46878e01c9e051ddcb376ff15594d0",
-      "balance_eth": 0.002365969369624945,
-      "balance_wei": "2365969369624945",
+      "balance_eth": 0.002365969369713392,
+      "balance_wei": "2365969369713392",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2677136892000000",
-          "weth_share": 0.002326632310025667
+          "weth_share": 0.002326632310114114
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
           "balance_raw": "48978759000000",
-          "weth_share": 0.000022324842279555
+          "weth_share": 2.2324842279555e-05
         },
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
           "balance_raw": "81725417000000",
-          "weth_share": 0.000017012217319723
+          "weth_share": 1.7012217319723e-05
         }
       ]
     },
@@ -14108,13 +14090,13 @@
     },
     {
       "address": "0xec73c2ead99ab7da77e0b1f8c42d22f5381dd70f",
-      "balance_eth": 0.002259594578126913,
-      "balance_wei": "2259594578126913",
+      "balance_eth": 0.002259594578212811,
+      "balance_wei": "2259594578212811",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2600000000000000",
-          "weth_share": 0.002259594578126913
+          "weth_share": 0.002259594578212811
         }
       ]
     },
@@ -14144,25 +14126,25 @@
     },
     {
       "address": "0x2b45ae9ad969404fba3011f51f7ce8e02ab512e7",
-      "balance_eth": 0.002194011240361894,
-      "balance_wei": "2194011240361894",
+      "balance_eth": 0.002194011240445299,
+      "balance_wei": "2194011240445299",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2524536605000000",
-          "weth_share": 0.002194011240361894
+          "weth_share": 0.002194011240445299
         }
       ]
     },
     {
       "address": "0x12a705ed8a56ccc4dd693de23ef327e1ac020743",
-      "balance_eth": 0.00217817828114168,
-      "balance_wei": "2178178281141680",
+      "balance_eth": 0.002178178281224483,
+      "balance_wei": "2178178281224483",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2506318428000000",
-          "weth_share": 0.00217817828114168
+          "weth_share": 0.002178178281224483
         }
       ]
     },
@@ -14252,13 +14234,13 @@
     },
     {
       "address": "0xdfb7c696be8fddf3e605a0bbed71cf8c229b7221",
-      "balance_eth": 0.002026173505348902,
-      "balance_wei": "2026173505348902",
+      "balance_eth": 0.002026173505425927,
+      "balance_wei": "2026173505425927",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2331414301000000",
-          "weth_share": 0.002026173505348902
+          "weth_share": 0.002026173505425927
         }
       ]
     },
@@ -14319,36 +14301,36 @@
         {
           "rebalancing_set": "0x28c6a58c2a5d8c5f6681e07bfa0ada4bea14c9ee",
           "balance_raw": "838479809200000",
-          "weth_share": 0.0000729199544727
+          "weth_share": 7.29199544727e-05
         },
         {
           "rebalancing_set": "0xdc5bbcf8189a69337f693a9f3f63ae37789ede92",
           "balance_raw": "52620829200000",
-          "weth_share": 0.000030951626312856
+          "weth_share": 3.0951626312856e-05
         }
       ]
     },
     {
       "address": "0x15a2e6b85fc26e185c6811b20f8ad6bccd5d0c4c",
-      "balance_eth": 0.001968157142229931,
-      "balance_wei": "1968157142229931",
+      "balance_eth": 0.001968157142304751,
+      "balance_wei": "1968157142304751",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2264657837000000",
-          "weth_share": 0.001968157142229931
+          "weth_share": 0.001968157142304751
         }
       ]
     },
     {
       "address": "0xc64751899adefb94b297e5b50cb9f7d54b6e9d32",
-      "balance_eth": 0.001963282345031571,
-      "balance_wei": "1963282345031571",
+      "balance_eth": 0.001963282345106205,
+      "balance_wei": "1963282345106205",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2259048657000000",
-          "weth_share": 0.001963282345031571
+          "weth_share": 0.001963282345106205
         }
       ]
     },
@@ -14366,37 +14348,37 @@
     },
     {
       "address": "0xa3ae519321a48d5d62f05bd45a88f71d412009d1",
-      "balance_eth": 0.001932088959092844,
-      "balance_wei": "1932088959092844",
+      "balance_eth": 0.001932088959166293,
+      "balance_wei": "1932088959166293",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2223156022000000",
-          "weth_share": 0.001932088959092844
+          "weth_share": 0.001932088959166293
         }
       ]
     },
     {
       "address": "0x992b8d3ab9e2eb7b6b7e1577f5cc89796c155e49",
-      "balance_eth": 0.001893992016345283,
-      "balance_wei": "1893992016345283",
+      "balance_eth": 0.001893992016417283,
+      "balance_wei": "1893992016417283",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2179319817000000",
-          "weth_share": 0.001893992016345283
+          "weth_share": 0.001893992016417283
         }
       ]
     },
     {
       "address": "0xa79f2586a0a200dd956313cfccf77edbbf561657",
-      "balance_eth": 0.001858291153771891,
-      "balance_wei": "1858291153771891",
+      "balance_eth": 0.001858291153842534,
+      "balance_wei": "1858291153842534",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "2138240659000000",
-          "weth_share": 0.001858291153771891
+          "weth_share": 0.001858291153842534
         }
       ]
     },
@@ -14414,13 +14396,13 @@
     },
     {
       "address": "0xd348b87d4d65e5985a2059c51ceca58cf85b5120",
-      "balance_eth": 0.001832529025363104,
-      "balance_wei": "1832529025363104",
+      "balance_eth": 0.00183252901892399,
+      "balance_wei": "1832529018923990",
       "set_positions": [
         {
           "rebalancing_set": "0x542156d51d10db5accb99f9db7e7c91b74e80a2c",
           "balance_raw": "1851318400000000",
-          "weth_share": 0.001832529025363104
+          "weth_share": 0.00183252901892399
         }
       ]
     },
@@ -14450,13 +14432,13 @@
     },
     {
       "address": "0x863ded9aa7292ff272d96a48ffd84110e9eb22f5",
-      "balance_eth": 0.001698283847358485,
-      "balance_wei": "1698283847358485",
+      "balance_eth": 0.001698283847423045,
+      "balance_wei": "1698283847423045",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1954128429000000",
-          "weth_share": 0.001698283847358485
+          "weth_share": 0.001698283847423045
         }
       ]
     },
@@ -14486,8 +14468,8 @@
     },
     {
       "address": "0x3d89d2653636eecdd286b7399c194d885ac1a159",
-      "balance_eth": 0.001638512544582722,
-      "balance_wei": "1638512544582722",
+      "balance_eth": 0.001638512544583016,
+      "balance_wei": "1638512544583016",
       "set_positions": [
         {
           "rebalancing_set": "0xbf70a33a13fbe8d0106df321da0cf654d2e9ab50",
@@ -14497,7 +14479,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "8883169627832",
-          "weth_share": 0.000007720139202934
+          "weth_share": 7.720139203228e-06
         }
       ]
     },
@@ -14579,7 +14561,7 @@
         {
           "rebalancing_set": "0x316b13b951efe25aad1cb565385b23869a7d4c48",
           "balance_raw": "10786960000",
-          "weth_share": 7.55479334e-9
+          "weth_share": 7.55479334e-09
         }
       ]
     },
@@ -14597,13 +14579,13 @@
     },
     {
       "address": "0x55cb951a85092c8c9c2ca08beaea0013984d61a4",
-      "balance_eth": 0.001500482815801181,
-      "balance_wei": "1500482815801181",
+      "balance_eth": 0.001500482815858222,
+      "balance_wei": "1500482815858222",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1726528891000000",
-          "weth_share": 0.001500482815801181
+          "weth_share": 0.001500482815858222
         }
       ]
     },
@@ -14669,8 +14651,8 @@
     },
     {
       "address": "0x82e5345c7a6355b3ba0e34d26ac3340ea1b4b91f",
-      "balance_eth": 0.001360001846113726,
-      "balance_wei": "1360001846113726",
+      "balance_eth": 0.001360001846125051,
+      "balance_wei": "1360001846125051",
       "set_positions": [
         {
           "rebalancing_set": "0xa6c040045d962e4b8efa00954c7d23ccd0a2b8ad",
@@ -14685,7 +14667,7 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "342792934000000",
-          "weth_share": 0.000297912713494852
+          "weth_share": 0.000297912713506177
         },
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
@@ -14700,19 +14682,19 @@
         {
           "rebalancing_set": "0xa35fc5019c4dc509394bd4d74591a0bf8852c195",
           "balance_raw": "130308877000000",
-          "weth_share": 0.000027125501656517
+          "weth_share": 2.7125501656517e-05
         }
       ]
     },
     {
       "address": "0x0a43e7446c7dcdc79f97e2dc0e414614e3465ac9",
-      "balance_eth": 0.001345347356077062,
-      "balance_wei": "1345347356077062",
+      "balance_eth": 0.001345347356128205,
+      "balance_wei": "1345347356128205",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1548022446000000",
-          "weth_share": 0.001345347356077062
+          "weth_share": 0.001345347356128205
         }
       ]
     },
@@ -14747,18 +14729,18 @@
     },
     {
       "address": "0x4a2f30126141e60365cec780a5a47a9be6ead505",
-      "balance_eth": 0.001280114421089075,
-      "balance_wei": "1280114421089075",
+      "balance_eth": 0.001280114421137739,
+      "balance_wei": "1280114421137739",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1472955471000000",
-          "weth_share": 0.00128010853695922
+          "weth_share": 0.001280108537007884
         },
         {
           "rebalancing_set": "0x15822a64c8cb27d7828c45e0aafc3e6c5decd172",
           "balance_raw": "416695100000000",
-          "weth_share": 5.884129855e-9
+          "weth_share": 5.884129855e-09
         }
       ]
     },
@@ -14793,25 +14775,25 @@
     },
     {
       "address": "0x966120d5e7343c2c32643fa366d74ba13d5519da",
-      "balance_eth": 0.001264627038555987,
-      "balance_wei": "1264627038555987",
+      "balance_eth": 0.001264627038604062,
+      "balance_wei": "1264627038604062",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1455141702000000",
-          "weth_share": 0.001264627038555987
+          "weth_share": 0.001264627038604062
         }
       ]
     },
     {
       "address": "0x19360799a15730fac556088793895aa7650ee442",
-      "balance_eth": 0.001191617447101705,
-      "balance_wei": "1191617447101705",
+      "balance_eth": 0.001191617447118586,
+      "balance_wei": "1191617447118586",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "510931231000000",
-          "weth_share": 0.000444037476678195
+          "weth_share": 0.000444037476695076
         },
         {
           "rebalancing_set": "0xa360f2af3f957906468c0fd7526391aed08ae3db",
@@ -14826,7 +14808,7 @@
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
           "balance_raw": "174718146000000",
-          "weth_share": 0.00005739198465293
+          "weth_share": 5.739198465293e-05
         }
       ]
     },
@@ -14856,49 +14838,49 @@
     },
     {
       "address": "0x03ff607519b5d99e93e05bc0e94fd101c797c6b5",
-      "balance_eth": 0.001109679831739696,
-      "balance_wei": "1109679831739696",
+      "balance_eth": 0.00110967983178188,
+      "balance_wei": "1109679831781880",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1276851870000000",
-          "weth_share": 0.001109679831739696
+          "weth_share": 0.00110967983178188
         }
       ]
     },
     {
       "address": "0xd4893b12f80e87b237816bc6642db6d5e51bd6bc",
-      "balance_eth": 0.00108522200696737,
-      "balance_wei": "1085222006967370",
+      "balance_eth": 0.001085222007008625,
+      "balance_wei": "1085222007008625",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1248709501000000",
-          "weth_share": 0.00108522200696737
+          "weth_share": 0.001085222007008625
         }
       ]
     },
     {
       "address": "0x1d31a643a886abcf4337181fd47cda769406abc0",
-      "balance_eth": 0.001083591838758198,
-      "balance_wei": "1083591838758198",
+      "balance_eth": 0.001083591838797844,
+      "balance_wei": "1083591838797844",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1199987764000000",
-          "weth_share": 0.001042879171289629
+          "weth_share": 0.001042879171329275
         },
         {
           "rebalancing_set": "0x2c5a9980b41861d91d30d0e0271d1c093452dca5",
           "balance_raw": "123941380000000",
-          "weth_share": 0.000040712667468569
+          "weth_share": 4.0712667468569e-05
         }
       ]
     },
     {
       "address": "0x7d0b75ea1f7eeea9e7a061e03a75784df4432a92",
-      "balance_eth": 0.001058902092278727,
-      "balance_wei": "1058902092278727",
+      "balance_eth": 0.001058902092281329,
+      "balance_wei": "1058902092281329",
       "set_positions": [
         {
           "rebalancing_set": "0xef0fda1d4bd73ddc2f93a4e46e2e5adbc2d668f4",
@@ -14908,29 +14890,29 @@
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "78740778000000",
-          "weth_share": 0.000068431628863959
+          "weth_share": 6.8431628866561e-05
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
           "balance_raw": "105706297000000",
-          "weth_share": 0.000048181629274862
+          "weth_share": 4.8181629274862e-05
         },
         {
           "rebalancing_set": "0xc06aec5191be16b94ffc97b6fc01393527367365",
           "balance_raw": "18949542000000",
-          "weth_share": 0.000012707649230271
+          "weth_share": 1.2707649230271e-05
         }
       ]
     },
     {
       "address": "0xac4ee300adb38272d3d43d5a9ecc07615acba0f8",
-      "balance_eth": 0.001053870048468239,
-      "balance_wei": "1053870048468239",
+      "balance_eth": 0.001053870048488687,
+      "balance_wei": "1053870048488687",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "618929734000000",
-          "weth_share": 0.000537896258149204
+          "weth_share": 0.000537896258169652
         },
         {
           "rebalancing_set": "0x136fae4333ea36a24bb751e2d505d6ca4fd9f00b",
@@ -14946,13 +14928,13 @@
     },
     {
       "address": "0xf38a6ff67496ae0b53b671c1e0bac3a8ac0362f8",
-      "balance_eth": 0.001044931853923162,
-      "balance_wei": "1044931853923162",
+      "balance_eth": 0.001044931853962886,
+      "balance_wei": "1044931853962886",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1202349681000000",
-          "weth_share": 0.001044931853923162
+          "weth_share": 0.001044931853962886
         }
       ]
     },
@@ -15004,16 +14986,15 @@
     },
     {
       "address": "0x84133b011fe4ed6c7e5008ffc786f6626069df4b",
-      "balance_eth": 0.001000441517808942,
-      "balance_wei": "1000441517808942",
+      "balance_eth": 0.001000441517846974,
+      "balance_wei": "1000441517846974",
       "set_positions": [
         {
           "rebalancing_set": "0x9ea463ec4ce9e9e5bc9cfd0187c4ac3a70dd951d",
           "balance_raw": "1151156925000000",
-          "weth_share": 0.001000441517808942
+          "weth_share": 0.001000441517846974
         }
       ]
     }
-  ],
-  "last_event_refresh": "2026-11-22 01:23:06 UTC"
+  ]
 }

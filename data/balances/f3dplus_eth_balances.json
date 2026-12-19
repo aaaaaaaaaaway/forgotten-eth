@@ -1,9 +1,9 @@
 {
   "contract": "0x0f90ef4e2526e3d1791862574f9fb26a0f39ec86",
   "balance_source": "eth",
-  "contract_eth_balance": 35.042457,
-  "total_eth_in_balances": 34.950926,
-  "addresses_with_balance": 656,
+  "contract_eth_balance": 34.884875,
+  "total_eth_in_balances": 34.793344,
+  "addresses_with_balance": 652,
   "coverage_pct": 99.74,
   "scan_date": "2026-05-08 10:54:10 UTC",
   "description": "ETH balances in defunct F3DPLUS contract",
@@ -21,21 +21,21 @@
       "total_eth": 10.172938
     },
     "0.1-1 ETH": {
-      "count": 30,
-      "total_eth": 8.054022
+      "count": 29,
+      "total_eth": 7.896575
     },
     "0.01-0.1 ETH": {
       "count": 123,
       "total_eth": 3.92119
     },
     "<0.01 ETH": {
-      "count": 498,
-      "total_eth": 0.649745
+      "count": 495,
+      "total_eth": 0.649611
     }
   },
   "token_checked": "0x0000000000000000000000000000000000000000",
   "total_addresses_scanned": 1554,
-  "last_event_refresh": "2026-11-26 04:23:05 UTC",
+  "last_event_refresh": "2026-12-19 10:23:07 UTC",
   "balances": [
     {
       "rank": 1,
@@ -166,8 +166,9 @@
     {
       "rank": 22,
       "address": "0x1f2479ee1b4afe789e19d257d2d50810ac90fa59",
-      "balance_wei": "157446552835417022",
-      "balance_eth": 0.15744655283541703
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 23,
@@ -3341,8 +3342,9 @@
     {
       "rank": 548,
       "address": "0x7a272bba4be5d9ccd29daf8a16bb1d5c5332cba3",
-      "balance_wei": "65793071226042",
-      "balance_eth": 0.000065793071226042
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 549,
@@ -3559,8 +3561,9 @@
     {
       "rank": 584,
       "address": "0x64c319d9fccb4561eb5492bc0db702b48e3fe3e1",
-      "balance_wei": "37686108995887",
-      "balance_eth": 0.000037686108995887
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 585,
@@ -3667,8 +3670,9 @@
     {
       "rank": 602,
       "address": "0x14fe1614037f8816326a8fd07095bc1fdf209fa4",
-      "balance_wei": "31489476533280",
-      "balance_eth": 0.00003148947653328
+      "balance_wei": "0",
+      "balance_eth": 0,
+      "claimed": true
     },
     {
       "rank": 603,
